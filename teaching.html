@@ -1,0 +1,19 @@
+---
+layout: page
+title: Teaching
+permalink: /teaching/
+---
+{% for g in site.data.teaching %}
+<section class="teach-group">
+  <p class="teach-title"><b>{{ g.title }}</b></p>
+  <ul class="teach-list">
+    {% for it in g.items %}
+      {% if it.semester and it.semester != "" %}
+      <li><b>{{ it.semester }}</b>
+        <ul>{% for c in it.courses %}<li>{{ c }}</li>{% endfor %}</ul>
+      </li>
+      {% else %}<li>{{ it.course }}</li>{% endif %}
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

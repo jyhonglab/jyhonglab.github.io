@@ -1,0 +1,43 @@
+# 메인 화면 설정
+# - Recent News: _data/news.yml 의 최신 소식이 자동으로 나옵니다. 개수는 recent_news_count 로 정합니다.
+# - Recent Publications: 아래 publications 맨 위에 그림(image)과 글(text)을 추가하세요. 화살표로 넘겨 볼 수 있습니다.
+# - Seminar Series: _data/seminars.yml 의 세미나가 자동으로 나옵니다.
+
+hero: /images/home/hero.jpg
+logo: /images/home/logo.png
+intro:
+- '충남대학교 인간 중심 건축-도시 환경 음향 연구실 (Human-centered Architectural-Urban Acoustics Lab: HAUA) 방문을 환영합니다.  HAUA는 지속가능한 도시를 위한 인간 중심의 건축 도시 환경이 무엇인지 고민하고 상상합니다. 특히, 인지-물리적 환경 데이터 분석을 통해서 친환경적이고 쾌적한 건축 도시 음환경을 구현할 수 있는 방법을 연구하고 있습니다.'
+- Welcome to the Human-centered Architectural-Urban Acoustics Lab (HAUA). The HAUA Lab is dedicated to research for human perception-driven acoustic design solutions for sustainable cities through a multi-disciplinary approach. Particularly, we aim to design sustainable buildings and urban environments based on holistic analyses of psycho-physical environmental data.
+links: <a href="/professor/">Professor</a> | <a href="/research/">Research</a> | <a href="/publications/">Publication</a> | <a href="/news/">News</a>
+recent_news_count: 9
+publications:
+- image: /images/home/pub-01.png
+  text: 'Kim et al., Topic modeling of inter-floor noise complaints in apartment buildings: Behavioral and contextual analysis, <i>Applied Acoustics</i>, 111204, Mar./2026. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2025.111204">DOI</a>'
+- image: /images/home/pub-02.png
+  text: Jeon et al., Impact of visual environment on soundscape in urban commercial spaces, <i>Building and Environment</i>, 11303, Mar./2026. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2025.113903">DOI</a>
+- image: /images/home/pub-03.png
+  text: Hong et al., Perceptual and psychoacoustical characteristics of birdsongs, <i>Applied Acoustics</i>, Vol. 239, 110869, Nov./2025. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2025.110869">DOI</a>
+- image: /images/home/pub-04.png
+  text: 'Kim et al., Exploring associations between urban soundscape and contextual factors based on a textual data-driven analysis and mapping approach: A case study in Daejeon, Korea, <i>Applied Acoustics</i>, Vol. 228, 110319, Jan./2025. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2024.110319">DOI</a>'
+- image: /images/home/pub-05.jpg
+  text: 'Lam et al., Automating Urban Soundscape Enhancements with AI : In-Situ Assessment of Quality and Restorativeness in Traffic-Exposed Residential Areas. <i>Building and Environment,</i> Vol. 266, 112106, Dec./2024. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2024.112106">DOI</a>'
+- image: /images/home/pub-06.jpg
+  text: 'Aletta et al., Soundscape descriptors in eighteen languages: Translation and validation through listening experiments,<i> Applied Acoustics,</i> Vol. 224, 110109, Sep./2024. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2024.110109">DOI</a>'
+- image: /images/home/pub-07.jpg
+  text: Kim et al., Translating Perceived Affective Quality Attributes of Soundscape from English into Korean, <i>Applied Acoustics</i>, Vol. 222, 110051, Jun./2024. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2024.110051">DOI</a>
+- image: /images/home/pub-08.png
+  text: 'Ooi et al., ARAUS: A Large-Scale Dataset and Baseline Models of Affective Responses to Augmented Urban Soundscapes, <i>IEEE Transactions on Affective Computing,</i> Vol. 15(1), 105-120, Jan./2024. (SCIE). <a href="https://doi.org/10.1109/taffc.2023.3247914">DOI</a>'
+- image: /images/home/pub-09.jpg
+  text: 'Lam et al., Crossing the linguistic causeway: Ethnonational differences on soundscape attributes in Bahasa Melayu, <i>Applied Acoustics,</i> Vol. 214, 109675, Nov./2023. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2023.109675">DOI</a>'
+- image: /images/home/pub-10.jpg
+  text: 'Hong and Chong, Designing Public Soundscapes through Social Architecture and Soundscape Approaches: Reflective Review of Architectural Design Studio, <i>Sustainability</i>, 15(16), 12399, 1-24, Aug./2023. (SCIE). <a href="https://doi.org/10.3390/su151612399">DOI</a>'
+- image: /images/home/pub-11.jpg
+  text: 'Lam et al., Crossing the linguistic causeway: A binational approach for translating soundscape attributes to Bahasa Melayu, <i>Applied Acoustics,</i> Vol. 199, 108976, Oct./2022. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2022.108976">DOI</a>'
+- image: /images/home/pub-12.jpg
+  text: Lam et al., Assessing the perceived indoor acoustic environment quality across building occupants in a tertiary-care public hospital in Singapore, <i>Building and Environment,</i> Vol. 222, 109403, Aug./2022. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2022.109403">DOI</a>
+- image: /images/home/pub-13.png
+  text: Hong et al., A multidimensional assessment of construction machinery noises based on perceptual attributes and psychoacoustic parameters, <i>Automation in Construction</i>, Vol. 140, 104295, Aug., 2022. (SCIE). <a href="https://doi.org/10.1016/j.autcon.2022.104295">DOI</a>
+- image: /images/home/pub-14.png
+  text: 'Ooi et al., Singapore Soundscape Site Selection Survey (S5): Identification of Characteristic Soundscapes of Singapore via Weighted k-mean Clustering, <i>Sustainability</i>, Vol. 14(12), 1-22, Jun. 2022. (SCIE). <a href="https://doi.org/10.3390/su14127485">DOI</a>'
+- image: /images/home/pub-15.png
+  text: Hong et al., A mixed-reality approach to soundscape assessment of outdoor urban environments augmented with natural sounds, <i>Building and Environment</i>, Vol. 194, 107688, May. 2021. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2021.107688">DOI</a>

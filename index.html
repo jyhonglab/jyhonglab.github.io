@@ -1,0 +1,70 @@
+---
+layout: default
+title: Home
+permalink: /
+---
+{% assign h = site.data.home %}
+<div class="hero" style="background-image:url('{{ h.hero | relative_url }}')"></div>
+<div class="page home">
+  <section class="intro">
+    <div class="intro-logo"><img src="{{ h.logo | relative_url }}" alt="HAUA Lab"></div>
+    <div class="intro-text">
+      {% for p in h.intro %}<p>{{ p }}</p>{% endfor %}
+      <p class="quick-links">{{ h.links }}</p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  {% comment %} ── Recent News: news.yml 의 최신 소식이 자동으로 나옵니다 ── {% endcomment %}
+  <section>
+    <p class="block-title"><b>Recent News</b> <span class="sep">|</span> <a href="{{ '/news/' | relative_url }}">+ read more</a></p>
+    <div class="hcar" data-per="3">
+      <div class="hcar-track">
+        {% assign count = 0 %}
+        {% for y in site.data.news %}{% for n in y.items %}
+          {% if count < h.recent_news_count %}
+          <a class="news-card" href="{{ '/news/' | relative_url }}#n-{{ y.year }}-{{ forloop.index }}">
+            <div class="news-card-img">{% if n.images and n.images.size > 0 %}<img src="{{ n.images[0] | relative_url }}" alt="" loading="lazy">{% endif %}</div>
+            <p>{{ n.title }}</p>
+          </a>
+          {% assign count = count | plus: 1 %}
+          {% endif %}
+        {% endfor %}{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <p class="block-title"><b>Recent Publications</b> <span class="sep">|</span> <a href="{{ '/publications/' | relative_url }}">+ read more</a></p>
+    <div class="hcar" data-per="3">
+      <div class="hcar-track">
+        {% for p in h.publications %}
+        <figure class="thumb">
+          <div class="thumb-img"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"></div>
+          <figcaption>{{ p.text }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  {% comment %} ── Seminar Series: seminars.yml 의 세미나가 최신순으로 자동으로 나옵니다 ── {% endcomment %}
+  <section>
+    <p class="block-title"><b>Seminar Series</b> <span class="sep">|</span> <a href="{{ '/seminars/' | relative_url }}">+ read more</a></p>
+    <div class="hcar" data-per="4">
+      <div class="hcar-track">
+        {% for y in site.data.seminars %}{% for s in y.items %}
+        <a class="poster" href="{{ '/seminars/' | relative_url }}">
+          <img src="{{ s.poster | relative_url }}" alt="{{ s.title }}" loading="lazy">
+          <span class="poster-cap">{{ s.label | split: "(" | last | remove: ")" }}</span>
+        </a>
+        {% endfor %}{% endfor %}
+      </div>
+    </div>
+  </section>
+</div>

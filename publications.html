@@ -1,0 +1,68 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+---
+{% assign pub = site.data.publications %}
+<section class="px" id="explorer">
+  <!-- 구분 바로가기 (누르면 아래 목록의 해당 구역으로 이동) -->
+  <div class="pub-buttons" id="px-jump"></div>
+
+  <div class="covers">{% for c in pub.covers %}<img src="{{ c | relative_url }}" alt="" loading="lazy">{% endfor %}</div>
+
+  <!-- Analysis · Search : 버튼을 누르면 펼쳐집니다 -->
+  <div class="px-toggle-wrap"><button type="button" id="px-toggle" class="px-toggle" aria-expanded="false">Analysis &amp; Search <span class="arr">▾</span></button></div>
+  <div id="px-panel" hidden>
+  <div class="px-box" id="px-analysis">
+    <p class="px-h"><b>Publication Analysis</b></p>
+
+    <div class="px-chart-head">
+      <p class="px-subh">연도별 논문 수</p>
+      <div class="px-series" id="px-series"></div>
+    </div>
+    <div id="px-chart" class="px-chart" aria-label="연도별 논문 수 막대그래프"></div>
+
+    <div class="px-maphead">
+      <p class="px-subh">Keyword Map <span class="px-sub">연구 주제 지도입니다. 원의 크기는 논문 수, 선은 같은 논문에 함께 다뤄진 주제입니다. 원을 누르면 그 주제의 논문만 아래 목록에 남습니다.</span></p>
+    </div>
+    <div id="px-map" class="px-map" aria-label="키워드 연결 지도"></div>
+  </div>
+
+  <!-- 검색 -->
+  <div class="px-box">
+    <p class="px-h"><b>Search</b></p>
+    <div class="px-search">
+      <select id="px-field" aria-label="검색 범위">
+        <option value="all">전체</option>
+        <option value="title">제목</option>
+        <option value="authors">저자</option>
+        <option value="venue">저널·학회</option>
+        <option value="keywords">키워드</option>
+      </select>
+      <input id="px-q" type="search" placeholder="제목, 저자, 저널, 키워드로 검색  (예: soundscape, Hong, Applied Acoustics, 층간소음)" autocomplete="off">
+      <button id="px-reset" class="gbtn" type="button">초기화</button>
+    </div>
+    <div class="px-filters">
+      <div class="px-cats" id="px-cats"></div>
+      <label class="px-year">연도
+        <select id="px-from"></select> – <select id="px-to"></select>
+      </label>
+    </div>
+    <div><p class="px-kwtitle">연구 주제</p><div id="px-kw-topic" class="px-kwchips"></div></div>
+  </div>
+
+  <!-- 결과 -->
+  <div class="px-resulthead">
+    <p id="px-count" class="px-count"></p>
+    <div id="px-active" class="px-active"></div>
+  </div>
+  </div>
+  <div id="px-results" class="px-results"></div>
+</section>
+
+<script>
+  window.PUB_DATA = {{ pub.sections | jsonify }};
+  window.PUB_KEYWORDS = {{ site.data.keywords | jsonify }};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="{{ '/assets/js/pubs.js' | relative_url }}"></script>

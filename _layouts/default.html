@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}{% if page.title and page.title != "Home" %} - {{ page.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Roboto+Condensed:wght@300;700&family=Asap:wght@600&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="{{ '/images/home/logo.png' | relative_url }}">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" aria-label="메뉴" onclick="document.body.classList.toggle('nav-open')">
+      <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="currentColor"/></svg>
+    </button>
+    <a class="topbar-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  </header>
+
+  <nav class="sidenav">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <ul>
+      {% for item in site.data.navigation %}
+        {% assign active = false %}
+        {% if item.url == "/" %}
+          {% if page.url == "/" or page.url == "/index.html" %}{% assign active = true %}{% endif %}
+        {% elsif page.url contains item.url %}{% assign active = true %}{% endif %}
+        {% assign sub_active = false %}
+        {% for c in item.children %}{% if page.url contains c.url %}{% assign sub_active = true %}{% endif %}{% endfor %}
+        <li><a href="{{ item.url | relative_url }}"{% if active and sub_active == false %} class="active"{% endif %}>{{ item.title }}</a>
+          {% if item.children and item.children.size > 0 %}<ul class="subnav">{% for c in item.children %}<li><a href="{{ c.url | relative_url }}"{% if page.url contains c.url %} class="active"{% endif %}>{{ c.title }}</a></li>{% endfor %}</ul>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <div class="nav-scrim" onclick="document.body.classList.remove('nav-open')"></div>
+
+  <div class="main">
+    {{ content }}
+    <footer class="footer">{{ site.copyright }}</footer>
+  </div>
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

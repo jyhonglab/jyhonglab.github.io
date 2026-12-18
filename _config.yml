@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────
+#  HAUA Lab 홈페이지 기본 설정
+# ─────────────────────────────────────────────
+title: "HAUA"
+description: "Human-centered Architectural-Urban Acoustics Lab, Chungnam National University"
+copyright: "Copyright © 2021 HAUA Lab.  All Rights Reserved."
+
+# 저장소 이름이 "아이디.github.io" 가 아니면  baseurl: "/저장소이름"  으로 바꾸세요.
+baseurl: ""
+url: ""
+
+markdown: kramdown
+timezone: Asia/Seoul
+
+collections:
+  essays:
+    output: true
+    permalink: /essays/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: essays
+    values:
+      layout: essay
+
+exclude:
+  - README.md

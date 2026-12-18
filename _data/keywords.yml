@@ -1,0 +1,164 @@
+# ─────────────────────────────────────────────
+#  논문 키워드 사전 (Publications 페이지의 검색·키워드 지도에 쓰입니다)
+#
+#  type: topic  → 연구 주제 (지도에서 초록색 원)
+#        method → 분석·연구 방법 (지도에서 파란색 원)
+#  match: 논문 제목·저널명에 이 단어가 들어 있으면 자동으로 이 키워드가 붙습니다.
+#         영어는 대소문자를 가리지 않습니다. 한국어 단어도 함께 적어 두세요.
+#
+#  새 키워드를 만들려면 아래 틀을 복사해 맨 아래에 붙이세요.
+#  - name: Sound masking
+#    ko: 음향 마스킹
+#    type: topic
+#    match: [masking, 마스킹]
+#
+#  자동으로 안 잡히는 논문은 publications.yml 에서 그 논문에 keywords 를 직접 달 수 있습니다.
+#  (README 의 "논문에 키워드 직접 달기" 참고)
+# ─────────────────────────────────────────────
+
+# ===== 연구 주제 (topic) =====
+- name: Soundscape
+  ko: 사운드스케이프
+  type: topic
+  match: [soundscape, 사운드스케이프, 음풍경, soundwalk, 사운드워크]
+
+- name: Urban space
+  ko: 도시 공간
+  type: topic
+  match: [urban, city, cities, street, 도시, 상점가, 상업공간, commercial space, public space, public soundscape, residential area, precinct, park]
+
+- name: Indoor acoustic environment
+  ko: 실내 음환경
+  type: topic
+  match: [indoor, office, 오피스, 사무실, hospital, occupant, 재실자, cafe, café, 카페, classroom]
+
+- name: Natural sounds
+  ko: 자연음
+  type: topic
+  match: [natural sound, birdsong, water sound, 물소리, 자연음, 새소리, vegetation]
+
+- name: Sound masking
+  ko: 음향 마스킹
+  type: topic
+  match: [masking, masker, 마스킹]
+
+- name: Traffic noise
+  ko: 교통 소음
+  type: topic
+  match: [traffic, road noise, 도로교통, 로드노이즈, 교통소음, high-speed train, high speed train, transport noise, 고속철도]
+
+- name: Construction noise
+  ko: 건설 소음
+  type: topic
+  match: [construction noise, construction machinery, construction site, 건설소음, 공사장]
+
+- name: Floor impact noise
+  ko: 층간소음
+  type: topic
+  match: [floor impact, inter-floor, 층간소음, 바닥충격음]
+
+- name: Electric vehicle sound
+  ko: 전기차 사운드
+  type: topic
+  match: [electric vehicle, electric-vehicle, AVAS, alerting sound, 전기차, 가상엔진]
+
+- name: Vehicle cabin
+  ko: 차량 실내
+  type: topic
+  match: [cabin, passenger car, 차량 실내, 자동차 실내]
+
+- name: Speech privacy
+  ko: 스피치 프라이버시
+  type: topic
+  match: [speech privacy, 스피치 프라이버시, 음성 명료]
+
+- name: Room acoustics
+  ko: 실내음향
+  type: topic
+  match: [room acoustic, concert hall, absorption, 흡음, 잔향, 공연장, reverberation, 실내음향, 플라이타워, 음향 성능]
+
+- name: Building energy
+  ko: 건물 에너지
+  type: topic
+  match: [energy, photovoltaic, heat pump, 에너지, 태양광, 히트펌프, 냉난방, thermal system]
+
+- name: Virtual / mixed reality
+  ko: 가상·혼합현실
+  type: topic
+  match: [virtual reality, mixed-reality, mixed reality, augmented, VR, 가상현실, 확장현실, spatial audio, reproduction, auralization, 가청화]
+
+- name: Audio-visual interaction
+  ko: 시청각 상호작용
+  type: topic
+  match: [visual, audio–visual, audio-visual, 시각, 시청각]
+
+- name: Soundscape descriptors & translation
+  ko: 사운드스케이프 지표·번역
+  type: topic
+  match: [translat, language, linguistic, descriptor, soundscape attribute, affective quality, 번역, 감각지표]
+
+- name: Health & annoyance
+  ko: 건강·성가심
+  type: topic
+  match: [annoyance, health, adverse impact, pleasantness, restorative, 성가심, 건강, 심혈관, 쾌적]
+
+# ===== 분석·연구 방법 (method) =====
+- name: Perceptual evaluation
+  ko: 지각·청감 평가
+  type: method
+  match: [listening experiment, laboratory experiment, perceptual, perceived, perception, 청감, 지각, 주관평가]
+
+- name: Field survey & soundwalk
+  ko: 현장 조사·사운드워크
+  type: method
+  match: [soundwalk, social survey, in-situ, survey, field, 현장, 사운드워크, 측정자]
+
+- name: Psychoacoustics
+  ko: 심리음향 분석
+  type: method
+  match: [psychoacoustic, loudness, 심리음향, acoustic feature, 음향 특징]
+
+- name: Acoustic simulation
+  ko: 음향 시뮬레이션
+  type: method
+  match: [simulation, geometrical-acoustics, 시뮬레이션, 예측]
+
+- name: Acoustic measurement
+  ko: 음향 측정
+  type: method
+  match: [measurement, binaural, microphone, recording, 측정, 바이노럴, 마이크로폰]
+
+- name: Machine learning & AI
+  ko: 머신러닝·AI
+  type: method
+  match: [machine learning, deep learning, AI, artificial intelligence, data-driven, baseline model, dataset, 인공지능, 딥러닝]
+
+- name: Clustering & classification
+  ko: 군집·분류 분석
+  type: method
+  match: [cluster, classification, classif, 군집, 분류]
+
+- name: Text mining & topic modeling
+  ko: 텍스트 마이닝
+  type: method
+  match: [topic modeling, textual, text mining, complaint, 텍스트]
+
+- name: Statistical modeling
+  ko: 통계 모델링
+  type: method
+  match: [structural equation, regression, predictor, prediction model, statistical, multidimensional, dimension, 통계, 영향도]
+
+- name: Spatial analysis & mapping
+  ko: 공간 분석·매핑
+  type: method
+  match: [mapping, spatial statistic, spatial relationship, spatiotemporal, urban morphology, 공간적, 지도, GIS]
+
+- name: Literature review
+  ko: 문헌 고찰
+  type: method
+  match: [review, 문헌고찰, 문헌 고찰]
+
+- name: Cross-cultural comparison
+  ko: 국가·언어 간 비교
+  type: method
+  match: [cross-national, ethnonational, binational, eighteen languages, "France, Korea, and Sweden"]

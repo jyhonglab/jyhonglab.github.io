@@ -1,0 +1,71 @@
+photo: /images/professor/professor.jpg
+name: 홍주영 Jooyoung Hong | Ph.D.
+info:
+- 부교수 Associate Professor
+- 충남대학교 공과대학 건축공학과
+- 대전광역시 유성구 대학로 99, 공학2호관 213호
+- Department of Architectural Engineering, Chungnam National University
+- Room 213, College of Engineering II (E2),  99, Daehak-ro, Yuseong-gu, Daejeon, 34134, Republic of Korea
+- 'Tel: +82-(0)42-821-5619 | E-mail: <a href="mailto:jyhong@cnu.ac.kr">jyhong@cnu.ac.kr</a>'
+- <a href="https://scholar.google.com/citations?user=lsa7SVUAAAAJ&hl=en">Google Scholar</a> | <a href="https://www.researchgate.net/profile/Jooyoung-Hong">ResearchGate</a> | <a href="https://orcid.org/0000-0002-0109-5975">ORCID</a>
+sections:
+- title: 학력 | Education
+  items:
+  - text: 공학박사, 한양대학교 건축환경공학과, Ph.D. Architectural Environmental Engineering, Hanyang University, Korea, 2015
+  - text: 공학사, 한양대학교 건축공학과, B.Sc. Architectural Engineering, Hanyang University, Korea, 2010 (Graduation Summa Cum Laude)
+- title: 경력 | Employment Records
+  items:
+  - text: 부교수, 충남대학교 스마트시티건축공학과, Associate Professor, Chungnam National University, Korea (2026.03 - Present)
+  - text: 조교수, 충남대학교 스마트시티건축공학과, Assistant Professor, Chungnam National University, Korea (2021.03 - 2026.02)
+  - text: 조교수, 싱가포르기술디자인대학교 건축학과, Assistant Professor, Singapore University of Technology and Design, Singapore (2020.04 - 2021.02)
+  - text: 리콴유 리서치 펠로우, 난양이공대학교 전기전자공학과, Lee Kuan Yew Research Fellow, Nanyang Technological University, Singapore (2016.11 - 2020.03)
+  - text: 박사후 연구원, 한양대학교 건축공학과, Post-doc Researcher, Hanyang University, Korea (2015.03 - 2016.10)
+- title: 수상 | Awards
+  items:
+  - text: 충남대학교 공과대학 우수연구자상 (2025)
+    sub: Outstanding Researcher Award, Chungnam National University
+  - text: 한국소음진동공학회 우수지도상 (2025)
+    sub: Best Contribution Award, Korean Society of Noise and Vibration Engineering, Conference in Jeju
+  - text: 대한건축학회 이원상 기금상 (2024)
+    sub: Lee-Won Prize (Fund Award), The Architectural Institute of Korea, Conference in Seoul
+  - text: 대한건축학회 우수발표상 (2017)
+    sub: Prize of Excellent Presentation, Busan-Ulsan-Gyeongnam Chapter of the Architectural Institute of Korea, Conference in Busan
+  - text: 세종우수학술도서, 도시사운드케이프 디자인, 집문당 (2017)
+    sub: Sejong Excellent Scientific Book Award 2017, Urban Soundscape Design, Jipmoondang, Ministry of Culture, Sports and Tourism of Korea
+  - text: GYSS 2015 한국대표 (2015)
+    sub: Korean Young Researcher, Global Young Scientist Summit 2015, National Research Foundation of Korea and Singapore
+  - text: Internoise 2015 우수논문상 (2015)
+    sub: Best Paper Award, Internoise 2015, San Francisco, USA, The International Institute of Noise Control Engineering
+  - text: 우수 박사학위 논문상, 한양대학교 (2015)
+    sub: Prize of Excellent Ph.D. Thesis, Hanyang University, Korea
+- title: 학회활동 | Membership
+  items:
+  - text: 미국 음향학회 회원, Member of the Acoustical Society of America (ASA)
+  - text: 국제 음향학회 회원, Member of the International Institute of Noise Control Engineering of the USA (I-INCE)
+  - text: 한국 건축친환경설비학회 회원, Member of Korean Institute of Architectural Sustainable Environment and Building System (KIAEBS)
+  - text: 한국 소음진동공학회 회원, Member of the Korean Society for Noise and Vibration Engineering (KSNVE)
+  - text: 대한건축학회 회원, Member of the Architectural Institute of Korea (AIK)
+  - text: 한국생활환경학회 회원, Member of the Architectural Institute of Korea (AIK)
+- title: 학술활동 | Academic Activities
+  items:
+  - text: 대한건축학회 학회지 논문 편집위원 (2024.05.01-2026.04.30), Member of Editorial Board, Journal of AIK
+  - text: 대한건축학회 건축음향위원회 위원 (2024.05.01-2026.04.30), Member of Architectural Acoustics Committee, AIK
+  - text: 한국건축친환경설비학회 학회지 편집위원, Associate Editor, Journal of KIAEBS
+  - text: 한국소음진동공학회 학회지 편집위원, Associate Editor, Journal of KSNVE
+  - text: Frontiers in Psychology 부편집위원, Associate Editor, Frontiers in Psychology
+- title: 국제 저널 심사위원 | Journal Reviewers
+  items:
+  - text: Environmental Impact Assessment (SCIE)
+  - text: Science of the Total Environment (SCI)
+  - text: Acta Acustica united with Acustica (SCI)
+  - text: Applied Acoustics (SCIE)
+  - text: Building and Environment (SCIE)
+  - text: Building Acoustics (SCIE)
+  - text: Landscape and Urban Planning (SCIE)
+  - text: Journal of Acoustical Society of America (SCI)
+  - text: Journal of Environmental Informatics (SCIE)
+  - text: Journal of Environmental Planning and Management (SCIE)
+  - text: Urban Forestry & Urban Greening (SCIE)
+  - text: Noise Control Engineering Journal (SCIE)
+  - text: Frontiers in Psychology (SCIE)
+  - text: Sustainability (SCIE)

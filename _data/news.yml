@@ -1,0 +1,1375 @@
+# 소식. 새 소식은 해당 연도 items 의 맨 위에 추가하세요.
+# 사진은 images/news/연도/ 폴더에 올리고 images 아래에 경로를 한 줄씩 적습니다(여러 장이면 슬라이드로 넘겨집니다).
+
+- year: 2026
+  items:
+  - title: 2026년 한국생활환경학회 추계 학술발표대회 참석 (2026.12.11)
+    images:
+    - /images/news/2026/n001.jpg
+    - /images/news/2026/n002.jpg
+    text:
+    - 우리 연구실은 2026년 12월 11일에 열린 한국생활환경학회 추계 학술발표대회에 참석하였습니다. 김건희 연구원은 딥러닝 기반 시청각 구성비를 이용한 도시 사운드스케이프 지각 예측에 대해 발표하였고, 필명화 연구원은 오픈플랜 오피스 음풍경 디자인에 대해 발표하였습니다.
+    en:
+    - Our laboratory attended the Autumn Academic Conference of the Korean Society of Human Settlements, held on 11 December 2026. Researcher Kim Geon-hee gave a presentation on predicting the perception of urban soundscapes using deep learning-based audiovisual ratios, whilst Researcher Pil Myeong-hwa gave a presentation on the design of soundscapes in open-plan offices.
+  - title: 2026년 건축친환경설비기술 공모전 대상 수상 (2026.12.04)
+    images:
+    - /images/news/2026/n003.jpg
+    text:
+    - 우리 연구실 논문반 엄지윤, 노현진 학생이 2026년 건축친환경설비기술공모전에 제출한 "AI 기반 사운드스케이프 분석 및 실사용자 쾌적성 평가를 통한 음환경 개선 방향 제안 플랫폼"으로  대상을 수상하였습니다. 큰 상을 수상한 두 학생과 함께 프로젝트를 잘 이끌어준 김건희 연구원 축하합니다!
+    en:
+    - Eom Ji-Yoon and Noh Hyun-Jin, FYI students in our lab, won the Grand Prize for their entry, "A Platform Proposing Directions for Improving the Acoustic Environment through AI-based Soundscape Analysis and End-User Comfort Assessment", submitted to the 2026 Architectural Green Building Services Technology Competition. Congratulations!
+  - title: 2026년 한국소음진동공학회 추계 학술발표대회 참석 (2026.11.25-28)
+    images:
+    - /images/news/2026/n004.jpg
+    - /images/news/2026/n005.jpg
+    - /images/news/2026/n006.jpg
+    text:
+    - 우리 연구실은 2026년 11월 25-28일 여수에서 열린 한국소음진동공학회 추계 학술발표대회에 참석하였습니다. 김건희 연구원은 도시 사운드스케이프의 지각적 품질에 대한 음향·시각적 컨텍스트 요인 영향 분석에 대해서 발표하였고, 전재윤 연구원은 음환경 평가 문헌 기반 온톨로지 구축에 대해서 발표하였습니다.
+    en:
+    - Our laboratory attended the Autumn Conference of the KSNVE, held in Yeosu from 25 to 28 November 2026. Kim Geon-Hee gave a presentation on the analysis of the influence of acoustic and visual contextual factors on the perceptual quality of urban soundscapes, whilst Jeon Jae-Yun presented on the construction of a literature-based ontology for the assessment of acoustic environments.
+  - title: 2026년 한국음향학회 추계 학술발표대회 참석 (2026.11.11)
+    images:
+    - /images/news/2026/n007.jpg
+    text:
+    - 우리 연구실 김호준 박사과정이 부산에서 개최된 한국음향학회 추계 학술대회(2026.11.11)에서 다목적 공연장 플라이타워 그리드 플로어의 흡음조건 적용에 따른 객석 잔향시간 예측 정확도 분석 연구를 발표하였습니다. 이번 발표로 우수 발표상도 수상하였습니다. 축하합니다!
+    en:
+    - Kim Hojun, a PhD student in our laboratory, presented a study analysing the accuracy of predicting audience reverberation times based on the application of sound absorption conditions to the flytower grid floor of a multi-purpose performance venue at the Autumn Conference of the Acoustical Society of Korea, held in Busan on 11 November 2026. He received the Outstanding Presentation Award for this presentation. Congratulations!
+  - title: 2026년 박사 및 석사 학위 발표 (2026.11.9-10)
+    images:
+    - /images/news/2026/n008.jpg
+    - /images/news/2026/n009.jpg
+    - /images/news/2026/n010.png
+    - /images/news/2026/n011.png
+    - /images/news/2026/n012.jpg
+    text:
+    - 연구실 박사과정(김건희) 및 석사과정(필명화, 박태호, 김수비) 연구원들이 학위 발표를 성공적으로 마쳤습니다. 학위과정 동안 각자 맡은 연구 주제에 애정을 쏟으며 고군분투하던 모습들이 떠오릅니다. 지도 교수의 연구년 중에도, 쉽지 않은 과정을 끝까지 완주한 연구원들이 대견하고 고맙습니다.
+    en:
+    - Our Ph.D. candidate (Geon-Hee Kim) and Master's students (Minghe Be, Tae-Ho Park, and Su-Bi Kim) have successfully completed their thesis defences. Their dedication and tireless efforts throughout their degree programs have led to truly meaningful outcomes. We are proud of their achievements and grateful for their hard work in seeing these challenging projects through to the end.
+  - title: 2026년 BK21 한-일 도시 건축 건축환경 연구 교류회 (2026.10.23)
+    images:
+    - /images/news/2026/n013.jpg
+    - /images/news/2026/n014.jpg
+    text:
+    - 나라여대 허재영 교수 연구실과 한-일 건축환경 연구 교류회를 2016.10.23에 충남대학교에서 열었습니다. 이번 교류회가 향후에 한-일 공동 연구 과제로 이어져, 2027년에는 일본에서 만나길 기대합니다.
+    en:
+    - A Korea-Japan Architectural Environment Research Exchange Meeting was held on October 23, 2016, at Chungnam National University, hosted by Professor Heo Jae-young’s laboratory at Nara Women’s University. We hope this exchange will lead to future joint research projects between Korea and Japan, and we look forward to meeting in Japan in 2027.
+  - title: 2026년 ISAIA 국제학술대회 참석 (2026.10.22)
+    images:
+    - /images/news/2026/n015.jpg
+    text:
+    - 우리 연구실 전재윤 연구원이 2026.10.21에 대전에서 개최된 ISAIA 국제학회에서 웹 기반 사운드스케이프 지도 활용의 도심 음환경 평가 AI 예측 모델 연구를 발표하였습니다. 이 연구는 2026년 한국여성과학기술인육성재단 과제 후원으로 진행되었습니다.
+    en:
+    - Jea-Yun Jeon presented a study on a web-based soundscape mapping platform for urban acoustics environment evaluation and analysis at the ISAIA International Conference held in Daejeon. Her research has been supported by the Women in Science, Engineering and Technology Foundation.
+  - title: '2026년 Applied Acoustics 논문 게재 #4'
+    images:
+    - /images/news/2026/n016.jpg
+    text:
+    - 2026년 연구실 네 번째 논문이 Building and Environment 2027년 1월호에 게재되었습니다. 조현인 박사와 전재윤 연구원이 참여한 이 논문은 전기자동차(EV) 실내 AVAS의 쾌적도 모델을 제안하는 내용을 담고 있습니다. 내연기관 자동차에서 EV로 전환되어 가는 시점에 승객의 쾌적성 향상을 위한 AVAS 사운드 디자인 연구에 기여하는 논문이 되길 바랍니다.
+    en:
+    - Jo et al., Acoustic and perceptual predictors of occupant pleasantness in the cabin acoustic environment of electric-vehicle alerting sounds, <i>Building and Environment</i>, Vol. 307, 115392, Jan./2027. (SCIE). <a href="https://www.sciencedirect.com/science/article/pii/S0360132326011935?via%3Dihub"><b>Link</b></a>
+  - title: '2026년 Applied Acoustics 논문 게재 #3'
+    images:
+    - /images/news/2026/n017.png
+    text:
+    - 2026년 연구실 세 번째 논문이 Applied Acoustics 2027년 1월호에 게재되었습니다. 전재윤 연구원이 1저자로 참여한 이 논문은 전기자동차(EV)의 AVAS 사운드 감성 모델을 개발하고, 이 모델을 바탕으로 한 AVAS 디자인 방법론을 제안하는 내용을 담고 있습니다. 이 논문은 2024년부터 현대자동차 산학 과제를 진행하면서 AVAS라는 새로운 분야에 첫발을 디딘 의미 있는 논문입니다. 전재윤 연구원이 화성 남양연구소에서 밤늦게까지 레코딩을 하고 청감 실험을 한 시간이 담긴 논문이기도 합니다.
+    en:
+    - Jeon et al., Perceptual dimensions of acoustic vehicle alerting systems of electric vehicles, <i>Applied Acoustics</i>, Vol. 256, 111595, Jan./2027. (SCIE). <a href="https://www.sciencedirect.com/science/article/pii/S0003682X26003774?via%3Dihub"><b>Link</b></a>
+  - title: 2026년 BK21 국제화 리버풀 대학교 방문 연구 (2026.09.03-24)
+    images:
+    - /images/news/2026/n018.jpg
+    - /images/news/2026/n019.jpg
+    - /images/news/2026/n020.jpg
+    text:
+    - BK21 Plus 지원을 받아 우리 연구실 전재윤 연구원은 2026년 10월 3일부터 24일까지 영국 리버풀 대학교 건축음향 연구실에 방문하여 공동연구 프로젝트를 진행하였습니다. 이 기간 동안 건기원 김경우 박사님과 신혜경 박사님도 방문하셔서 리버풀 대학교 연구실이 한국 연구실 분위기가 된 기간이었습니다.
+    en:
+    - Supported by the BK21 Program, Jaeyun Jeon in our lab visited the Acoustic Research Unit at the University of Liverpool, the UK, from 3 to 24 October 2026 to carry out a joint research project. During her visit, Dr. Kim Kyung-Woo and Dr. Shin Hye-Kyung from KICT also visited, creating an atmosphere reminiscent of a Korean research lab.
+  - title: 2026년 EKC 2026 국제학술대회 참석 (2026.07.20-23)
+    images:
+    - /images/news/2026/n021.jpg
+    - /images/news/2026/n022.jpg
+    - /images/news/2026/n023.jpg
+    text:
+    - 우리 연구실은 2026년 7월 20-23일 프랑스 툴루즈에서 열린 Europe-Korea Conference on Science and Technology 2026에 참석하였습니다. 홍교수는 Built Environment and Engineering Design 세션에서 사운드스케이프 디자인에 대한 발표를 하였습니다.
+    en:
+    - Our laboratory attended the ‘Europe-Korea Conference on Science and Technology 2026’, which took place in Toulouse, France, from 20 to 23 July 2026. Prof. Hong gave a presentation on soundscape design during the ‘Built Environment and Engineering Design’ session.
+  - title: 2026년 ICSV32 국제학술대회 참석 (2026.07.05-09)
+    images:
+    - /images/news/2026/n024.jpg
+    - /images/news/2026/n025.jpg
+    - /images/news/2026/n026.jpg
+    - /images/news/2026/n027.jpg
+    - /images/news/2026/n028.jpg
+    text:
+    - 우리 연구실은 2026년 7월 5-9일 튀르키예 이스탄불에서 열린 ICSV32에 참석하였습니다. 필명화(오피스 내 개인화 물소리 마스킹 시스템), 김수비(카페 음풍경 분석), 김건희(도로교통 소음 감각지표), 전재윤(자동차 주행소음 음질 분류),  박태호(바닥충격음 차단성능 WTP 분석) 모두 성공적으로 발표를 마쳤습니다. 내년에 한국에서 봅시다.
+    en:
+    - Our laboratory attended the ICSV32, held in Istanbul, Türkiye, from 5 to 9 July 2026. Be Ming-he(Personalised water sound masking system for offices), Kim Su-bi (Analysis of acoustic landscapes in cafés), Kim Geon-hee (Sensory indicators of road traffic noise), Jeon Jaeyun (Classification of automotive driving noise quality), and Park Tae-ho (WTP analysis of impact sound insulation performance) all successfully delivered their presentations. See you next year in Korea.
+  - title: 2026년 한국소음진동공학회 춘계 학술발표대회 참석 (2026.05.27-29)
+    images:
+    - /images/news/2026/n029.jpg
+    - /images/news/2026/n030.jpg
+    - /images/news/2026/n031.jpg
+    text:
+    - 우리 연구실은 2026년 5월 27-29일 삼척 쏠비치에서 열린 한국소음진동공학회 춘계 학술발표대회에 참석하였습니다. 김건희 연구원은 도시 음환경의 컨텍스트 기반 예측 모델 및 공간 지도화 연구를 발표하였고, 박태호 연구원은 층간 소음 개선 지불의사추정(WTP) 연구를 발표하였습니다.  김건희 연구원은 학생 우수 논문상을 수상하였습니다. 축하합니다!
+    en:
+    - Our laboratory attended the Spring Conference of the Korean Society for Noise and Vibration Engineering, held at Sol-Beach in Samcheok from 27 to 29 May 2026. Kim Geon-hee presented research on context-based prediction models and spatial mapping of the urban acoustic environment, whilst Park Tae-ho presented research on the willingness to pay for the mitigation of inter-floor noise. Thankfully, Kim Geon-hee received the Outstanding Presentation Award. Congratulations!
+  - title: 2026년 한국생활환경 춘계 학술발표대회 참석 (2026.05.22)
+    images:
+    - /images/news/2026/n032.jpg
+    - /images/news/2026/n033.jpg
+    - /images/news/2026/n034.jpg
+    text:
+    - 우리 연구실은 2026년 5월 22일 세종대에서 열린 한국생활환경학회 춘계 학술발표대회에 참석하였습니다. 김건희 연구원은 AI 기반 도시 소음지도 연구를 발표하였고, 박태호 연구원은 AI 음원 분류 기술을 적용한 음풍경 평가 연구를 발표하였습니다.
+    en:
+    - Our laboratory attended the Spring Academic Conference of the Korean Society of Human Settlements, held at Sejong University on 22 May 2026. Kim Geon-Hee presented research on AI-based urban noise mapping, whilst Park Tae-Ho presented research on soundscape assessment using AI-based sound source classification technology.
+  - title: 2026년 한국음향학회 춘계 학술발표대회 참석 (2026.05.20-22)
+    images:
+    - /images/news/2026/n035.jpg
+    - /images/news/2026/n036.jpg
+    - /images/news/2026/n037.jpg
+    text:
+    - 우리 연구실은 2026년 5월 20-22일 제주도 부영호텔에서 열린 한국음향학회 춘계 학술발표대회에 참석하였습니다. 전재윤  연구원은 도로주행소음 분류 연구를 발표하였고, 김수비 연구원은 카페 음풍경 평가 연구, 그리고 필명화 연구원은 오피스 마스킹 연구를 발표하였습니다.
+    en:
+    - Our laboratory attended the Spring Conference of the Acoustical Society of Korea, held at the Booyoung Hotel on Jeju Island from 20 to 22 May 2026. Jeon Jaeyun made a presentation on the classification of road traffic noise, Kim Su-Bi presented research on the evaluation of café soundscapes, and Be Minghe shared findings of office masking research.
+  - title: 2026년 WISET 여대학원생 공학연구팀제 지원사업 선정 (2026.03.27)
+    images:
+    - /images/news/2026/n038.png
+    text:
+    - 우리 연구실 전재윤 연구원이 한국여성과학기술인육성재단 (WISET)이 지원하는 여대학원생 공학연구팀제 지원사업에 선정되었습니다. 학부생들과 팀을 이뤄서 [웹 기반 사운드스케이프 지도 활용의 도심 음환경 평가 AI 예측 모델 연구]를 6개월간 진행할 예정입니다. 축하합니다!
+    en:
+    - Jea-Yun Jeon has been selected for the ‘Engineering Research Team Programme for Female Postgraduate Students’, supported by the Women in Science, Engineering and Technology Foundation. She will be working in a team with undergraduate students on a six-month project entitled ‘Research into an AI Prediction Model for Urban Acoustic Environment Assessment Using Web-Based Soundscape Maps’. Congratulations!
+  - title: 2026년 리버풀 대학교 연구년 (2026.03.01)
+    images:
+    - /images/news/2026/n039.jpg
+    - /images/news/2026/n040.jpg
+    - /images/news/2026/n041.jpg
+    - /images/news/2026/n042.jpg
+    text:
+    - 2026년 3월부터 1년간 영국 리버풀 대학교에서 연구년을 보내게 되었습니다. 감사하게도 리버풀 대학교 이평직 교수님께서 리버풀에 빠르게 정착하는 데 많은 도움을 주셨습니다. 새로운 환경에서 학술적으로 그리고 삶적으로 한 단계 성장할 수 있는 1년이 되기를 바랍니다.
+    en:
+    - Prof. Hong will be spending a one-year sabbatical at the University of Liverpool in the UK from March 2026. I am grateful to Prof. Lee Pyoung-Jik of the University of Liverpool for his invaluable assistance in helping me settle in Liverpool. I hope this year will be one of academic and personal growth in this new environment.
+  - title: 2026년 대학원 졸업식 (2026.02.25)
+    images:
+    - /images/news/2026/n043.jpg
+    - /images/news/2026/n044.jpg
+    text:
+    - 2026년 대학원 졸업식이 있었습니다. 우리 연구실 문완기 연구원이 공학 석사 학위를 받았습니다. 문완기 연구원은 우리 연구실에서 2023년부터 2026년까지 학부 연구생부터 석사과정까지 3년간 함께 지냈습니다. 조용한 성격이지만 연구실 분위기를 둥글둥글하게 만들어 준 멤버였습니다. 헤어짐이 아쉽지만, 앞으로 학회나 세미나에서 종종 만나길 바랍니다.
+    en:
+    - The 2026 postgraduate graduation ceremony took place. Wan-Ki Moon graduated with a Master's degree. He spent three years with us from 2023 to 2026 as an undergraduate research student as well as a postgraduate student. Though quiet in nature, he was a student who helped create a warm and welcoming atmosphere in our lab. We are sad to see him go, but hope to meet him often at conferences and seminars in the future!
+  - title: '2026년 Building and Environment 논문 게재 #2'
+    images:
+    - /images/news/2026/n045.jpg
+    text:
+    - 2026년 연구실 두 번째 논문이 Building and Environment 2026년 3월호에 게재되었습니다. 전재윤 연구원이 1저자로 작성한 이 논문은 일본 나라여자대학교 허재영 교수 연구실과 공동 연구로 수행한 연구 결과입니다. 한국과 일본의 대표적 상업 공간에서 직접 3D-VR 레코딩을 하여 시각환경과 음환경의 상호작용을 실험적으로 검증하였습니다. 유니티로 VR 실험 인터페이스를 만들고, 피험자들을 모아 한 명 한 명 실험한 데이터를 분석하느라 고생한 전재윤 연구원의 시간과 노력이 많이 들어간 논문입니다. 또한 VR 레코딩에 참여한 일본 나라여대 학생들과 허재영 교수님께도 감사한 마음을 전합니다.
+    en:
+    - Jeon et al., Impact of visual environment on soundscape in urban commercial spaces, <i>Building and Environment</i>, 11303, Mar./2026. (SCIE). <a href="https://www.sciencedirect.com/science/article/pii/S0360132325013733?via%3Dihub"><b>Link</b></a>
+  - title: 2026년 성균관대학교 윤성민 교수님 세미나 (2026.01.27)
+    images:
+    - /images/news/2026/n046.jpg
+    - /images/news/2026/n047.jpg
+    - /images/news/2026/n048.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 성균관대학교 윤성민 교수님이 "온톨로지와 AI엔지니어링 접근을 통한 건설산업의 서비스 혁신"을 주제로 강연해 주셨습니다. AI 에이전트 기술이 어떻게 건설 산업을 혁신시키고 서비스로 발전할 수 있을 지에 대한 깊은 담론을 들을 수 있었던 시간이었습니다. 단편적인 유행으로써의 디지털 트윈 개념이 아닌 원론적이고 확장적인 개념으로써의 디지털 트윈과 온톨로지에 대한 내용을 이해할 수 있었습니다.
+    en:
+    - Prof. Seongmin Yoon from Sungkyunkwan University delivered a lecture titled “Service Innovation in the Construction Industry through Ontology and AI Engineering Approaches” at the BK21 Plus Expert Invitation Seminar. It was an opportunity to hear a deep discourse on how AI agents can innovate the construction industry and evolve into services. We gained an understanding of digital twins and ontologies not as a fleeting trend, but as foundational and expandable concepts.
+  - title: 2026년 한국환경연구원 이병권 박사님 세미나 (2026.01.19)
+    images:
+    - /images/news/2026/n049.jpg
+    - /images/news/2026/n050.jpg
+    - /images/news/2026/n051.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 한국환경연구원 이병권 박사님이 "실시간 도시소음 계획을 위한 물리기반 3D음향 월드모델"을 주제로 강연해 주셨습니다. 딥러닝 알고리즘을 이용해 실시간으로 소음지도 그리는 연구가 흥미로웠습니다. 특히 월드모델이라는 개념을 쉽게 이해할 수 있도록 설명해주셨습니다.
+    en:
+    - At the BK21 Plus Expert Invitation Seminar, Dr. Lee Byung-kwon from the Korea Environment Institute delivered a lecture titled “Physics-Based 3D Acoustic World Model for Real-Time Urban Noise Planning.” The research on generating real-time noise maps using deep learning algorithms was fascinating. He particularly explained the concept of a world model in an easy-to-understand manner.
+  - title: '2026년 Applied Acoustics 논문 게재 #1'
+    images:
+    - /images/news/2026/n052.jpg
+    text:
+    - 2026년 연구실 첫 번째 논문이 Applied Acoustics 2026년 3월호에 게재되었습니다.  김건희 연구원이 1저자로 작성한 이 논문은 실제 층간소음 민원 텍스트 데이터를 이용하여 층간 소음과 관련된 세대들 간의 주요 토픽이 무엇이고 시간이 지남에 따라 토픽들의 양상이 어떻게 변화해 나가는지 분석한 내용을 담고 있습니다. 층간소음 민원이라는 어려운 주제를 논문으로 작성하느라 김건희 연구원이 고생이 많았습니다. 이렇게 논문이라는 결실로 맺을 수 있어서 뿌듯합니다.
+    en:
+    - 'Kim et al., Topic modeling of inter-floor noise complaints in apartment buildings: Behavioral and contextual analysis, <i>Applied Acoustics</i>, Vol. 245, 111204, Mar./2026. (SCIE). <a href="https://www.sciencedirect.com/science/article/pii/S0003682X25006760?dgcid=author"><b>Link</b></a>'
+- year: 2025
+  items:
+  - title: 2025년 한 해를 정리해 봅니다.
+    images:
+    - /images/news/2025/n053.png
+    text:
+    - 2025년 우리가 한 해 동안 이룬 것들을 정리해 봅니다. 올해는 SCIE 논문 6편(주저자 3편, 공저자 3편)을 게재하였고, 국내외 학술대회에서 29편의 프로시딩을 발표하였습니다. 김건희 연구원은 Applied Acoustics에 전재윤 연구원은 Building and Environment에 논문을 게재하였습니다. 두 논문 모두 많은 사람들이 읽고 인용하는 좋은 논문이 되길 바랍니다. 연구 프로젝트로는 환경공단 소음감각지표 과제와 LH AI-리빙랩 과제와 같이 새로 수주한 프로젝트 뿐만 아니라 현대차 AVAS 및 주행소음 평가 2차년도 과제도 진행하였습니다. 마지막으로 문완기 연구원이 한국조선해양기자재연구원(KOMERI)에 취업하였고, 동시에 석사 학위 발표를 성공적으로 마쳤습니다. 이로써 세 번째 석사 졸업생을 배출하게 되었습니다. 올 한 해 모두들 각자 맡은 연구 프로젝트를 수행하느라 정말 수고 많았습니다. 2026년은 우리 연구실에게는 굉장히 실험적인 해가 될 것 입니다. 새롭고 재미있는 프로젝트를 기획하는 2026년이 되길 기원합니다.
+  - title: '2025년 16회 건축음향 워크샵: 도시와 건축 세미나 (2025.12.30)'
+    images:
+    - /images/news/2025/n054.jpg
+    - /images/news/2025/n055.jpg
+    - /images/news/2025/n056.jpg
+    - /images/news/2025/n057.jpg
+    text:
+    - '2025년 12월 30일에 16회 건축음향 워크샵: 도시와 건축 세미나가 강남대학교에서 열렸습니다. 나라여대 허재영 교수님은 도시의 시각적 시그널과 지각심리학을 주제로 강연을 해주셨고, 중앙대학교 황세원 교수님은 경성의 아파트를 주제로 흥미로운 강연을 해주셨습니다. 충남대 홍주영 교수는 소셜아키텍처와 사운드스케이프 접근법을 기반으로한 도시 공공공간 설계 스튜디오를 주제로 발표를 진행했습니다. 2025년 마지막 행사라 학생들 그리고 교수님들 모두 즐겁게 연말 분위기를 느끼며 행사를 마쳤습니다.'
+    en:
+    - 'The 16th AAAK Workshop: Urban and Architecture Seminar was held at Kangnam University on December 30, 2025. Prof. Jaeyoung Heo from Nara Women''s University gave a lecture on the topic of visual signals in cities and perceptual psychology, while Prof. Seowon Hwang from Chung-Ang University delivered a lecture on the topic of apartments in Gyeongseong. Prof. Hong Jooyoung from Chungnam National University presented on the soundscape design studio for urban public spaces. As the final event of 2025, all enjoyed the festive year-end atmosphere and concluded the event happily.'
+  - title: 2025년 한양대 지승열 교수님 세미나 (2025.12.17)
+    images:
+    - /images/news/2025/n058.jpg
+    - /images/news/2025/n059.jpg
+    - /images/news/2025/n060.jpg
+    text:
+    - 'BK21 Plus 전문가 초청 세미나에서 한양대학교 건축학과 지승열 교수님이 "감성건축: 적응형-포용적 EEG 기반 디자인"을 주제로 강연해 주셨습니다. 초기 뇌파 연구부터 AI를 이용한 최근 연구까지 흥미진진한 강연을 들었습니다. 수많은 시행착오를 겪으며 하나하나씩 문제를 해결해 오신 모습이 대단하게 느껴졌습니다. 또한 신경건축학 장비에 대한 여러 조언을 해주셔서 많은 도움이 되었습니다.'
+    en:
+    - 'Professor Ji Seung-Yeol from Hanyang University delivered a lecture titled “Emotional Architecture: Adaptive and Inclusive EEG-Based Design” at the BK21 Plus Expert Invitation Seminar. We listened to a fascinating lecture spanning from early EEG research to recent studies utilizing AI. It was truly impressive to hear about how he tackled problems one by one through numerous trials and errors. His various pieces of advice regarding neuroarchitecture equipment were also very helpful.'
+  - title: 2025년 대한건축학회 대전-세종-충남지회 학술발표대회 참석 (2025.12.12)
+    images:
+    - /images/news/2025/n061.jpg
+    - /images/news/2025/n062.png
+    - /images/news/2025/n063.jpg
+    - /images/news/2025/n064.jpg
+    text:
+    - 우리 연구실은 2025년 12월 12일 한밭대학교에서 열린 2025 대전세종충남 대한건축학회 학술발표대회에 참석하였습니다. 이번 학회에서는 학부연구생 (정예진, 장서희, 이연)팀과 (정진식, 허랴윤, 양은영)팀이 우수상을 수상하였습니다. (이규훈, 김형준, 김서연) 팀은 장려상을 수상하였습니다. 축하합니다!
+    en:
+    - Our lab attended the 2025 Daejeon Sejong Chungnam Korean Architectural Association Conference held at HanbatUniversity on December 12, 2025, where a team of undergraduate research students won the second prizes. Congratulations!
+  - title: 2025년 한국생활환경학회 참석 (2025.12.05)
+    images:
+    - /images/news/2025/n065.jpg
+    - /images/news/2025/n066.jpg
+    - /images/news/2025/n067.jpg
+    text:
+    - 우리 연구실은 2025년 12월 5일 가천대학교에서 열린 한국생활환경학회 추계학술대회에 참석하였습니다. 박태호 연구원은  AI 리빙랩 연구를 발표하였고, 김수비 연구원은 소음심혈관건강 지표 연구 발표하였습니다. 김수비 연구원은 우수 발표상을 수상하였습니다. 축하합니다!
+    en:
+    - Our lab attended the Fall Conference of the Korean Society of Living Environmental System at Gachon University on December 5, 2025. Park Tae-Ho presented on AI Living Lab project, and Kim Su-Bi presented on noise-related cardiovascular health indicators. Thankfully, Kim Su-bi received the Outstanding Presentation Award. Congratulations!
+  - title: 2025년 충남대학교 우수연구자상 수상 (2025.12.04)
+    images:
+    - /images/news/2025/n068.jpg
+    text:
+    - 홍주영 교수가 충남대학교 공과대학 올해의 공학인상 우수 연구자상을 수상하였습니다. 연말에 뜻밖의 상을 받아 감사한 마음이 듭니다. 올 한 해 열심히 연구해준 연구실 학생들 그리고 동료 연구자분들께 감사드립니다.
+    en:
+    - Professor Hong has been awarded the Outstanding Researcher Award in the College of Engineering's Engineer of the Year Awards at Chungnam National University. I am deeply grateful to receive this unexpected award at year's end. I extend my heartfelt thanks to the graduate students in my lab who worked diligently on research this year, and to my fellow researchers.
+  - title: 2025년 세종대 정봉찬 교수님 세미나 (2025.12.02)
+    images:
+    - /images/news/2025/n069.jpg
+    text:
+    - 'BK21 Plus 전문가 초청 세미나에서 세종대학교 건축학과 정봉찬 교수님이 "열쾌적 모델: PMV 모델과 Adaptive 모델의 개발과 활용"을 주제로 강연해 주셨습니다. 정 교수님이 PVM의 개념을 잘 설명해주셔서 우리 연구실이 고민하고 있는 음향 쾌적지표 모델을 도출하는 데에 많은 인사이트를 준 강연이었습니다.'
+    en:
+    - 'At the BK21 Plus Expert Invitation Seminar, Prof. Bong-Chan Jeong at School of Architecture, Sejong University delivered a lecture titled "Thermal Comfort Models: Development and Application of the PMV model and Adaptive Model". Professor Jeong provided a clear explanation of the PMV concept, offering valuable insights for our lab''s ongoing work on deriving an acoustic comfort index model.'
+  - title: 2025년 한국소음진동공학회 추계학술대회 참석 (2025.11.26-28)
+    images:
+    - /images/news/2025/n070.jpg
+    - /images/news/2025/n071.jpg
+    - /images/news/2025/n072.jpg
+    - /images/news/2025/n073.jpg
+    - /images/news/2025/n074.jpg
+    - /images/news/2025/n075.jpg
+    text:
+    - 우리 연구실은 2025년 11월 26-28일 경주에서 열린 한국소음진동공학회 추계학술대회에 참석하였습니다. 박태호 연구원은 바닥충격음의 WTP 연구를 발표하였고, 김수비 연구원은 카페 음풍경 분류에 관련 연구, 그리고 필명화 연구원은 물소리 마스킹 연구를 발표하였습니다. 마지막으로 김건희 연구원은 소음감각지표 연구를 발표하였습니다.
+    en:
+    - Our lab attended the Korean Society for Noise and Vibration Engineering Fall Conference held in Gyeongju from November 26-28, 2025. Park Tae-Ho presented a study on the WTP of impact sound, Kim Su-Bi presented research related to the classification of café soundscapes, and Bi Ming-He presented a study on water sound masking. Finally, Kim Geon-Hee presented research on noise perception indicators.
+  - title: 2025년 한국음향학회 추계학술대회 참석 (2025.11.20-21)
+    images:
+    - /images/news/2025/n076.jpg
+    - /images/news/2025/n077.jpg
+    - /images/news/2025/n078.jpg
+    - /images/news/2025/n079.jpg
+    text:
+    - 우리 연구실은 2025년 11월 20-21일 여수에서 열린 한국음향학회 추계학술대회에 참석하였습니다. 전재윤 연구원은 주행소음 클러스터링 연구를 발표하였고, 김건희 연구원은 문완기 연구원을 대신해 논문상을 수상하였습니다. 축하합니다!
+    en:
+    - Our lab attended the Korean Acoustical Society Fall Conference held in Yeosu on November 20-21, 2025. Jae-Yun Jeon presented research on driving noise clustering, and Geon-Hee Kim received the best paper award on behalf of Researcher Wanki Moon. Congratulations!
+  - title: 2025년 건축친환경설비학회 참석 (2025.11.14)
+    images:
+    - /images/news/2025/n080.jpg
+    - /images/news/2025/n081.jpg
+    - /images/news/2025/n082.jpg
+    - /images/news/2025/n083.jpg
+    - /images/news/2025/n084.jpg
+    text:
+    - 우리 연구실은 2025년 11월 14일 충북대학교에서 열린 건축친환경설비학회에 참석하였습니다. 김수비 석사과정은 카페 사운드스케이프 연구를 발표하였고, 필명화 석사과정은 오피스 마스킹 연구를 발표하였습니다. 김건희 박사과정은 층간소음 민원 LDA 분석 연구를 발표하였습니다. 또한 바닥충격음 과제 기획을 위한 특별 기획 세션도 마련되었습니다. 마지막으로 김수비 연구원은 우수 발표상을 수상하였습니다. 축하합니다!
+    en:
+    - Our laboratory attended the KIAEBS Conference held at Chungbuk National University on November 14, 2025. Kim Su-Bi presented research on café soundscapes. Be Ming-He presented research on office masking. Doctoral candidate Kim Geon-Hee presented research on LDA analysis of inter-floor noise complaints. A special session on the floor impact noise research has also been arranged in the conference. Lastly, Kim Su-Bi won a Best Presentation Award. Congratulations!
+  - title: 2025년 석사학위 발표 (2025.11.10)
+    images:
+    - /images/news/2025/n085.jpg
+    text:
+    - 우리 연구실 문완기 연구원이 2025년 11월 10일에 석사 학위 논문 발표를 무사히 잘 마쳤습니다. 석사 학위 주제는 바닥충격음 현장 측정 결과를 바탕으로 시공중 간이 측정법과 차음 성능을 예측하는 모델을 제안 하는 것 입니다. 문완기 연구원은 KOMERI에서 적응하는 기간에도 일과 후 학위 논문을 착실히 준비했습니다. 심사위원 교수님들께서 해주신 커멘트를 잘 반영하면 석사 학위 논문을 무사히 마칠 수 있을 것 같습니다.
+    en:
+    - Wan-Ki Moon successfully defended their master's thesis on November 10, 2025. The thesis topic is to propose a survey measurement method during construction and a model for predicting floor impact noise insulation performance, based on floor impact sound measurement results in situ. He diligently prepared his thesis after work at KOMERI. By thoroughly incorporating the comments provided by the examining professors, he should be able to finalize his master's thesis.
+  - title: 2025년 문고리 건축사사무소 문성우 소장님 강연 (2025.10.27)
+    images:
+    - /images/news/2025/n086.jpg
+    - /images/news/2025/n087.jpg
+    - /images/news/2025/n088.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 문고리 건축사사무소 문성우 소장님이 "공연장 설계에서의 디지털 디자인 기술의 활용"을 주제로 강연해 주셨습니다. 디지털 설계 기술을 이용한 공연장 설계 개념과 실제 사례를 두 시간에 걸쳐 강의해 주셨습니다. 흥미로운 내용과 함께 앞으로 건축 음향 컨설턴트로서의 역할에 대한 고민을 하게 되었던 시간이었습니다.
+    en:
+    - At the BK21 Plus Expert Invitation Seminar, Director Moon Sung-woo of Moonkolee Architects delivered a lecture titled “Utilizing Digital Design Technology in Performance Venue Design.” Over two hours, he presented concepts and practical case studies of performance venue design employing digital design technology. It was an engaging session that prompted reflection on the future role of architectural acoustics consultants.
+  - title: 2025년 Prof. Nazli 교수 방문 교류 (2025.10.21)
+    images:
+    - /images/news/2025/n089.jpg
+    - /images/news/2025/n090.jpg
+    - /images/news/2025/n091.jpg
+    text:
+    - 2025년 10월 21일 말라야 대학교 (University Malaya) 건축학과 Prof. Nazli 교수님이 충남대에 방문하였습니다. 말라야 대학은 말레이시아의 최고 종합대학입니다. Prof. Nazli 교수님은 종교 공간의 음향과 사운드스케이프에 대해서 세미나 발표를 해주셨습니다. 이어서 충남대 대학원생들이 함께 연구실 소개 및 연구실 투어를 진행하였습니다. 앞으로 말라야 대학과의 교류가 더욱 확대되길 기대합니다.
+    en:
+    - Professor Nazli from the Department of Architecture at the University of Malaya visited Chungnam National University on 21 October 2025. The University of Malaya is one of the best universities in Malaysia. Prof. Nazli gave a talk on worship space acoustics and soundscapes. We also conducted a laboratory introduction and tour. We look forward to further expanding exchanges with the University of Malaya.
+  - title: 2025년 KOMERI 및 부산 콘서트홀 견학 (2025.10.20)
+    images:
+    - /images/news/2025/n092.jpg
+    - /images/news/2025/n093.jpg
+    - /images/news/2025/n094.jpg
+    text:
+    - 우리 연구실은 2025년 10월 20일에 한국조선해양연구소(KOMERI)와 부산 컨서트홀 견학을 다녀왔습니다. KOMERI의 음향 장비와 측정시설들을 둘러보고, 부산 콘서트홀 스테이지 투어에 참석하였습니다. 2025년에 개관한 부산 콘서트홀의 곳곳을 살펴볼 수 있었고, 음향을 들어 볼 수 있었던 시간이었습니다.
+    en:
+    - Our lab visited the Korea Marine Engineering Research Institute (KOMERI) and the Busan Concert Hall on October 20, 2025. We toured KOMERI's acoustic equipment and measurement facilities and participated in a stage tour of the Busan Concert Hall. It was an opportunity to explore Busan Concert Hall, which opened in 2025, and to experience its architectural acoustics.
+  - title: 2025년 CNU-KAIST 교류 세미나 (2025.09.23)
+    images:
+    - /images/news/2025/n095.jpg
+    text:
+    - 충남대 HAUA 연구실과 카이스트 문화기술대학원 AIRIS 연구실 (김성영 교수님) 간 연구 교류회가 2025년 09월 24일 충남대학교에서 열렸습니다. 두 번째 연구 교류회라 서로 친숙하게 연구 프로젝트 이야기를 나누었습니다. 두 연구실 모두 성장하고 있는 모습을 공유할 수 있어서 뜻 깊은 시간이었습니다.
+    en:
+    - A joint research seminar between our HAUA lab at CNU and AIRIS lab (led by Prof. Kim Sung-Young) at KAIST was held at Chungnam National University on September 23, 2025. As this was the second exchange meeting, participants shared stories about their research projects in a friendly atmosphere. It was a meaningful time as both labs were able to share their progress and growth.
+  - title: 2025년 World's Top2% 연구자 선정 (2025.09.19)
+    images:
+    - /images/news/2025/n096.jpg
+    - /images/news/2025/n097.jpg
+    - /images/news/2025/n098.jpg
+    text:
+    - 홍주영 교수는 스탠퍼드대학교와 엘스비어가 SCOPUS 기반 논문을 바탕으로 논문 수 및 피인용도, H-index, 학문 분야 랭킹 등 다양한 지표를 활용해 선정하는 2025년도 Acoustics 분야 전세계 상위 2%의 연구자에 리스트 되었습니다. <a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/8"><b>Link</b></a>
+    en:
+    - Prof. Hong is ranked in the top 2% of researchers worldwide in the field of Acoustics by Stanford University and Elsevier based on SCOPUS-based various metrics such as publications, number of citations, H-index, and discipline ranking.
+  - title: 2025년 문완기 연구원 송별 점심 식사 (2025.08.27)
+    images:
+    - /images/news/2025/n099.jpg
+    text:
+    - 감사하게도 문완기 연구원이 2025년 9월부로 한국조선해양기자재연구원(KOMERI)에서 새로운 시작을 하게 되었습니다. 문완기 연구원은 2023년 학부 연구생부터 석사 과정까지 약 3년간 우리 연구실과 함께 하였습니다. 많은 고민 끝에 석사 과정에 지원한 만큼 성실하고 묵묵히 연구실 생활을 해왔습니다. 특히나 LH 바닥충격음 측정과 분석을 주도적으로 진행하며 춥고 더운 현장에서 고생이 많았습니다. 그 노력 덕분에 좋은 결과가 있어 감사와 안도의 마음이 듭니다.
+    - 문완기 연구원이 연구실을 떠나기 전 연구실 인원들과 공식적으로 마지막 점심 식사를 했습니다. 지난 연구실 생활이 문완기 연구원에게 좋은 사람들과 함께한 소중한 시간으로 기억되길 바랍니다. 그리고 앞으로 새로운 공간에서 좋은 분들과 즐겁게 일하길 응원합니다.
+  - title: '2025년 전문가 초청 세미나: 가톨릭대학교 김나연 교수님 (2025.08.27)'
+    images:
+    - /images/news/2025/n100.jpg
+    - /images/news/2025/n101.jpg
+    - /images/news/2025/n102.jpg
+    text:
+    - 'BK21 Plus 전문가 초청 세미나에서 가톨릭대학교 김나연 교수님이 "생체신호로 읽는 공간디자인: 신경건축학적 관점"을 주제로 강연해 주셨습니다. 본 특강을 통해 신경건축학 개념을 적용한 근거기반 디자인 사례들을 살펴볼 수 있어서 유익한 시간이었습니다. 우리 연구실도 신경건축학 연구를 시작해봐야겠다는 생각도 들었습니다.'
+    en:
+    - 'Professor Kim Na-yeon from Catholic University delivered a lecture titled “Understanding Spatial Design Through Biosignals: A Neuroarchitecture Perspective” at the BK21 Plus Expert Invitation Seminar. This special lecture provided a valuable opportunity to examine evidence-based design cases applying neuroarchitecture concepts. It also inspired our lab to consider initiating neuroarchitecture research.'
+  - title: 2025년 후기 학부-대학원 졸업식 (2025.08.04)
+    images:
+    - /images/news/2025/n103.jpg
+    - /images/news/2025/n104.jpg
+    text:
+    - 2025년 후기 학부 및 대학원 졸업식이 있었습니다. 우리 연구실 김수비 연구원의 공학사 학위 취득을 축하합니다. 김수비 연구원은 우리 연구실에서 2024-2025년 동안 학부 연구생으로 함께 했습니다. 그리고 다시 대학원에서 학석사통합 과정으로 함께 합니다. 앞으로 남은 기간 동안 밝은 에너지로 재밌는 대학원생활 하기를 기원합니다.
+    en:
+    - The undergraduate and graduate commencement ceremonies were held in the second half of 2025. We congratulate Kim Su-bi on obtaining her bachelor's degree in engineering. She worked as an undergraduate researcher in our lab from 2024 to 2025. She will continue to work with us in the integrated master's and doctoral program at the graduate school. We wish her a fun and energetic graduate school life for the rest of her studies.
+  - title: '2025년 전문가 초청 세미나: 한국환경연구원 박태호 박사님 (2025.08.04)'
+    images:
+    - /images/news/2025/n105.jpg
+    - /images/news/2025/n106.jpg
+    - /images/news/2025/n107.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 한국환경연구원 박태호 박사님이 "인공지능을 이용한 소음지도 작성"을 주제로 강연해 주셨습니다. 본 특강을 통해 딥러닝을 활용해서 소음지도를 효율적으로 작성할 수 있는 기술을 배울 수 있었습니다. 더불어 미지의 분야를 개척하는 마음과 자세에 대한 부분도 흥미롭게 들었습니다.
+    en:
+    - At the BK21 Plus expert seminar, Dr. Taeho Park from the Korea Environment Institute gave a lecture on "Noise mapping using artificial intelligence." Through this lecture, we were able to learn how to efficiently create noise maps using deep learning techniques. It was also interesting to hear about the mindset and attitude of pioneering unknown fields.
+  - title: '2025년 전문가 초청 세미나: 서울대 김영선 교수님 (2025.07.31)'
+    images:
+    - /images/news/2025/n108.jpg
+    - /images/news/2025/n109.jpg
+    - /images/news/2025/n110.jpg
+    text:
+    - 'BK21 Plus 전문가 초청 세미나에서 서울대학교 음악대학 김영선 교수님이 "공연장 음향: 어쿠스틱과 전기음향-서로 다른 길 하나의 지향"을 주제로 강연해 주셨습니다. 본 특강을 통해 시간 공간 문화에 따라 음악과 음향이 어떻게 진화해 나갔는지 알 수 있었던 귀중한 시간이었습니다.'
+    en:
+    - 'At the BK21 Plus Expert Invitational Seminar, Professor Young-Sun Kim from Seoul National University College of Music gave a lecture on "Performance Hall Acoustics: Acoustics and Electroacoustics - Different Paths to the Same Goal." It was a valuable time to learn about how music and acoustics have evolved over time and culture.'
+  - title: 2025년 ICSV31, Songdo, Korea 참석 (2025.07.7-10)
+    images:
+    - /images/news/2025/n111.jpg
+    - /images/news/2025/n112.jpg
+    - /images/news/2025/n113.jpg
+    - /images/news/2025/n114.jpg
+    - /images/news/2025/n115.jpg
+    text:
+    - 우리 연구실은 2025년 07월 7-10일 인천 송도에서 열린 ICSV31 국제학술대회에 참석하였습니다. 박태호 석사과정은 바닥충격음 등급 간 지불용의 추정을 주제로 발표하였고, 전재윤 석사과정은 AVAS 감성평가 모델에 대해서 발표하였습니다. 필명화 석사과정은 오픈플랜 오피스에서의 적응형 마스킹 연구를 발표하였습니다.
+    en:
+    - Our lab attended the ICSV31 International Conference held on July 7-10, 2025, in Songdo, Incheon, Korea. Tae-Ho Park presented on the topic of estimation of payment among floor impact sound classes, and Jae-Yun Jae presented on the AVAS emotional evaluation model. Ming-He Bi presented her research on adaptive masking in open-plan offices.
+  - title: 2025년 Euronoise 2025, Spain, Malaga 참석 (2025.06.20-26)
+    images:
+    - /images/news/2025/n116.jpg
+    - /images/news/2025/n117.jpg
+    - /images/news/2025/n118.jpg
+    - /images/news/2025/n119.jpg
+    text:
+    - 우리 연구실은 2025년 06월 20-26일 스페인 말라가에서 열린 Euronoise 2025 국제학술대회에 참석하였습니다. 김건희 박사과정은 "Comparison between perceived acoustic and visual elements in urban environments through mental mapping approach"을 주제로 발표하였고, 전재윤 석사과정은 "Effects of audio-visual interactions on the soundscape in urban shopping streets"에 대해서 발표하였습니다. 홍주영 교수는 "Clustering analysis of human perceptual responses to birdsongs" 연구를 발표하였습니다.
+    en:
+    - Our lab attended the Euronoise 2025 International Conference, held from June 20 to 26, 2025, in Málaga, Spain. Geon-Hee Kim presented “Comparison between perceived acoustic and visual elements in urban environments through mental mapping approach”, and Jae-Yun Jeon presented “Effects of audio-visual interactions on the soundscape in urban shopping streets”. Prof. Hong presented his research on “Clustering analysis of human perceptual responses to birdsongs”.
+  - title: 2025년 소음 진동 정책의 국민 체감도 향상을 위한 관리방안 연구 (2025.06.10)
+    images:
+    - /images/news/2025/n120.jpg
+    - /images/news/2025/n121.jpg
+    text:
+    - 2025년 한국환경공단 "소음 진동 정책의 국민 체감도 향상을 위한 관리방안 마련 연구" 용역의 착수보고회를 2025.06.10에 개최하였습니다. 철도기술연구원과 함께 지하철 객차 소음 관리 방안과 소음 감각지수 개발 관련 연구를 6개월 간 수행할 예정입니다.
+    en:
+    - On June 10, 2025, we held the launch report of the Korea Environment Agency's "Research on Management Plan for Improving Public Perception of Noise and Vibration Policy" project. We will conduct research on subway cabin noise management plan and noise sensation index development with the Korea Institute of Railroad Technology.
+  - title: '2025년 Applied Acoustics 논문 게재 #1'
+    images:
+    - /images/news/2025/n122.jpg
+    text:
+    - 2025년 연구실 첫 번째 논문이 Applied Acoustics 2025년 11월호에 게재 되었습니다.  이 논문은 사운드스케이프 디자인을 위한 새소리의 감성 및 심리음향 특성을 분석한 내용을 담고 있습니다. 싱가포르 난양공대 Augmenting Urban Soundscape (AUS) Phase 1 프로젝트의 일환으로 2018년에 시작한 실험이 2025년에 논문으로 마무리 되었습니다. 이로써 제가 AUS 프로젝트에서 3년간 진행한 마지막 연구 결과가 마무리 되었습니다. 지금까지 총 7편의 AUS 논문을 작성하였고, 그 중 마지막 논문이라 더욱 감회가 새롭습니다. AUS Phase 1 프로젝트에 참여한 동료들 그리고 Gan 교수님께 감사드립니다.
+    en:
+    - Hong et al., Perceptual and psychoacoustical characteristics of birdsongs, <i>Applied Acoustics</i>, Vol. 239, 110869, Nov./2025. (SCIE). <a href="https://www.sciencedirect.com/science/article/pii/S0003682X2500341X?dgcid=author"><b>Link</b></a>
+  - title: 2025년 한국소음진동공학회 춘계학술대회 (2025.05.21-23)
+    images:
+    - /images/news/2025/n123.jpg
+    - /images/news/2025/n124.jpg
+    - /images/news/2025/n125.jpg
+    - /images/news/2025/n126.jpg
+    - /images/news/2025/n127.jpg
+    - /images/news/2025/n128.jpg
+    - /images/news/2025/n129.jpg
+    - /images/news/2025/n130.jpg
+    text:
+    - 우리 연구실은 2025년 05월 21-23일 제주에서 열린 한국소음진동공학회 춘계학술발표대회에 참석하였습니다. 김건희 박사과정은 심상지도 연구를 발표하였고, 전재윤 석사과정은 AVAS 청감실험 결과, 문완기 석사과정은 층간소음 간이 측정법, 박태호 석사과정은 바닥충격음 등급 간 지불의사 연구에 대해서 발표하였습니다. 홍주영 교수는 ISO 12913 시리즈와 자연소리 마스킹 연구 결과에 대해서 발표하였고 감사하게도 우수지도상을 수상하였습니다.
+    en:
+    - Our lab attended the Korean Society of Noise and Vibration Engineering Spring Conference on May 21-23, 2025 in Jeju, Korea. Dr. Geon-Hee Kim presented her research on mental image map, Jae-Yun Jeon presented the results of AVAS evaluation, Wan-Ki Moon presented a simple measurement method for interfloor noise, and Tae-Ho Park presented a study on willingness to pay among floor impact noise classes. Prof. Hong presented the ISO 12913 series and natural sound masking research.
+  - title: 2025년 한국생활환경학회 춘계학술대회 (2025.05.17)
+    images:
+    - /images/news/2025/n131.jpg
+    - /images/news/2025/n132.jpg
+    - /images/news/2025/n133.jpg
+    - /images/news/2025/n134.jpg
+    text:
+    - 우리 연구실은 2025년 05월 17일 서울시립대에서 열린 한국생활환경학회 춘계학술발표대회에 참석하였습니다. 필명화 석사과정은 "작업 공간에서 인지 능력 향상을 위한 적응형 사운드 마스킹" 연구를 발표하였고, 김수비 석사과정은 "소리 크기와 공간 어울림 인지가 가페 음향 만족도에 미치는 영향", 전재윤 석사과정은 "사운드스케이프 평가 품질 향상을 위한 바이노럴 변환"에 대해서 발표하였습니다.
+    en:
+    - Our lab attended the Spring Conference of the Korean Society of Living Environment on May 17, 2025, at the University of Seoul. Myeong-Hwa Pil presented her research on “Adaptive Sound Masking for Cognitive Enhancement in Workspace”, Soo-Bi Kim presented her research on “Influence of Sound Loudness and Spatial Compatibility Perception on Gape Acoustic Satisfaction”, and Jae-Yun Jeon presented his research on “Binaural Transformation for Improving Soundscape Evaluation Quality”.
+  - title: 2025년 대한건축학회 춘계학술발표대회 (2025.04.24-25)
+    images:
+    - /images/news/2025/n135.jpg
+    - /images/news/2025/n136.jpg
+    - /images/news/2025/n137.jpg
+    - /images/news/2025/n138.jpg
+    - /images/news/2025/n139.jpg
+    - /images/news/2025/n140.jpg
+    - /images/news/2025/n141.jpg
+    text:
+    - 우리 연구실은 2025년 04월 24-25일 서울대에서 열린 대한건축학회 춘계학술발표대회에 참석하였습니다. 김건희 박사과정은 "주거공간의 시청각 디자인 요소가 생리적 반응 및 업무 수행에 미치는 영향" 연구를 발표하였고, 문완기 석사과정은 "열분해 부산물(WPB) 혼입 콘크리트의 흡음 성능 평가 및 건축 자재로서의 활용 가능성 연구", 박태호 석사과정은 "표준 충격원 음원을 이용한 바닥충격음 성능등급 간 WTP 평가"에 대해서 발표하였습니다. 또한 홍주영 교수는 <층간소음 종합전략 및 기술혁신 세미나> 그리고 <공동주택 바닥충격음 현황 및 미래방향 세미나>에 발표자와 사회자로 참여하였습니다.
+    en:
+    - Our lab participated in the Spring Conference of the Korean Institute of Architects held on April 24-25, 2025, at Seoul National University. Geon-Hee Kim presented “Effects of audiovisual design elements in residential spaces on physiological responses and work performance”, Wan-Ki Moon presented “Evaluation of sound absorption performance of pyrolysis by-product (WPB) admixed concrete and its potential utilization as a building material”, and Taeho Park presented “WTP evaluation between floor impact sound performance classes using standard impact source sound sources”.
+  - title: 2025년 말라야 대학교 방문 교류 (2025.02.27-28)
+    images:
+    - /images/news/2025/n142.jpg
+    - /images/news/2025/n143.jpg
+    - /images/news/2025/n144.jpg
+    - /images/news/2025/n145.jpg
+    text:
+    - 홍주영 교수는 2025년 2월 27-28일 동안 말라에시아 쿠알라룸프루에 위치한 말라야 대학교 건축학과에 방문하였습니다. 건축학과의 Prof. Nazli 교수님 및 연구원들과 우리 연구실에서 진행하고 있는 프로젝트들과 향후 연구 교류 방안에 대해서 이야기 나누었습니다. 앞으로 함께 공동 연구 프로젝트를 진행하였으면 하는 바람입니다.
+    en:
+    - Professor Hong visited the Department of Architecture at the University of Malaya, Kuala Lumpur, Malaysia on 27-28 February 2025. We talked with Prof. Nazli and his researchers about the projects we are working on in our lab. We are looking forward to doing future research collaboration.
+  - title: 2025년 학부-대학원 졸업식 (2025.02.25)
+    images:
+    - /images/news/2025/n146.jpg
+    - /images/news/2025/n147.jpg
+    text:
+    - 2025년 학부 및 대학원 졸업식이 있었습니다. 우리 연구실 박태호 연구원의 공학사 학위 취득을 축하합니다. 박태호 연구원은 우리 연구실에서 2023-2024년 동안 학부 연구생으로 함께 했습니다. 그리고 다시 대학원에서 석사 과정으로 함께 합니다. 앞으로 2년 동안 좋은 결실을 맺기를 기원합니다.
+    en:
+    - The undergraduate and graduate graduation ceremonies for the class of 2025 were held. Congratulations to Tae-Ho Park for earning a BSc degree. We wish you a fruitful time in graduate school for the next two years.
+  - title: 2025년 환경음향 평가 표준을 활용한 자동차 실내 음환경 연구  최종발표회 (2025.02.19)
+    images:
+    - /images/news/2025/n148.jpg
+    - /images/news/2025/n149.jpg
+    text:
+    - 2025년 현대엔지비 "환경 음향 평가 표준을 활용한 자동차 실내 음환경 연구" 용역의 최종 보고회를 2025.02.19에 가졌습니다. 현대자동차와 처음으로 협업하는 과제라서 흥미롭게 연구를 진행하였습니다. 처음 해보는 전기차 소음 연구라 어려움도 있었지만 잘 마무리할 수 있어서 뿌듯한 마음입니다.  전재윤 연구원 1년 동안 실험하고 분석하느라 고생 많았습니다.
+    en:
+    - On February 19, 2025, we held the final report of the Hyundai NGB “Automotive Interior Sound Environment Research Using Environmental Acoustic Evaluation Standards” project. It was our first collaboration with Hyundai Motor Company. We had some difficulties because it was our first electric vehicle noise research project, but it was rewarding to finish it well.  Thanks, Jae-Yun Jeon for taking experimentation and analysis during the project.
+  - title: 2025년 건축음향협회 학술교류회 (2025.02.12)
+    images:
+    - /images/news/2025/n150.jpg
+    - /images/news/2025/n151.jpg
+    - /images/news/2025/n152.jpg
+    - /images/news/2025/n153.jpg
+    - /images/news/2025/n154.jpg
+    - /images/news/2025/n155.jpg
+    text:
+    - 우리 연구실은 전남대학교에서 열린 제 14회 건축음향워크샵에 참석하였습니다. 전남대 류종관 교수님은 웰빙과 음풍경에 대해서 깊이 있는 세미나를 해주셨고, 전남대 정윤남 교수님께서는 도시와 음풍경과의 관계에 대해서 재미있는 강연을 해주셨습니다. 또한 올해 공학박사를 받은 이송미 박사님이 박사 학위 논문을 주제로 발표하는 시간도 가졌습니다. 마지막으로 감사하게도 건축음향협회장님께서 홍주영 교수님에게 공로패를 전달해주셨습니다.
+    en:
+    - Our lab participated in the 14th Architectural Acoustics Workshop held in Chonnam National University. Prof. Jong-Kwan Ryu gave an in-depth seminar on well-being and acoustics, Prof. Yoon-Nam Jeong gave an interesting lecture on the relationship between cities and acoustics, and Dr. Song-Mi Lee, who received her doctorate in engineering this year, presented her doctoral thesis. Lastly, the president of the Architectural Acoustics Association presented a plaque of merit to Prof. Joo-Young Hong.
+- year: 2024
+  items:
+  - title: 2024년 한 해를 정리해 봅니다.
+    images:
+    - /images/news/2024/n156.png
+    text:
+    - 2024년 우리가 한 해 동안 이룬 것들을 정리해 봅니다. 연구 성과로는 SCIE 논문 5편(주저자 2편, 공저자 3편)과 국내논문 2편(주저자 1편, 공저자 1편)을 게재하였고, 국내외 학술대회에서 28편의 프로시딩을 발표하였습니다. 연구실에서 수행한 연구 결과가 처음으로 SCIE 저널에 게재된 것은 올 해의 가장 의미 있는 성과입니다. 연구 프로젝트로는 총 5개의 과제를 수행하였습니다. 특히, 환경부 음풍경 연구 용역과 현대차 AVAS 평가 과제를 새로 수주하고 성공적으로 프로젝트를 진행하였습니다. 마지막으로 연구실 구성원들도 기존 3명에서 6명으로 양적으로도 성장한 한 해가 되었습니다. 연구실 구성원 모두 수고 많았습니다. 2025년에는 우리에게 또 어떤 변화와 성장이 있을지 기대해 봅니다.
+  - title: 2024년 환경부 음풍경 적용 시범사업 관리기반 마련 연구 최종 보고회 (2024.12.18)
+    images:
+    - /images/news/2024/n157.jpg
+    - /images/news/2024/n158.jpg
+    - /images/news/2024/n159.jpg
+    - /images/news/2024/n160.jpg
+    text:
+    - 2024년 환경부 "음풍경 적용 도시소음 저감 시범사업 관리기반 마련 연구" 용역의 최종 보고회를 2024.12.18일에 개최하였습니다. 처음 수행하는 유형의 용역이라 까다로웠던 과제였습니다. 그럼에도 불구하고 잘 마무리할 수 있어서 뿌듯한 마음입니다. 김건희 연구원과 학부연구생(유의상, 김수비, 오현아)들 너무 고생 많았습니다.
+    en:
+    - On December 18, 2024, we held the final report meeting of the research on the "Urban Soundscape Design Project Guideline" supported by the Ministry of Environment. It was a challenging project because it was the first time we conducted this type of project, but we are proud that we could successfully finish it with the hard work of Geon-Hee Kim and the undergraduate research students.
+  - title: 2024년 대한건축학회 대전-세종-충남지회 학술발표대회 참석 (2024.12.06)
+    images:
+    - /images/news/2024/n161.jpg
+    - /images/news/2024/n162.jpg
+    - /images/news/2024/n163.jpg
+    - /images/news/2024/n164.jpg
+    text:
+    - 우리 연구실은 2024년 12월 6일 한남대학교에서 열린 2024 대전세종충남 대한건축학회 학술발표대회에 참석하였습니다. 이번 학회에서는 학부연구생팀(김수비, 정이랑, 김예원)이 우수상을 수상하였고 학부연구생팀(신예빈, 최원종, 이헌민)이 최우수상을 수상하였습니다. 축하합니다!
+    en:
+    - Our lab attended the 2024 Daejeon Sejong Chungnam Korean Architectural Association Conference held at Hannam University on December 6, 2024, where a team of undergraduate research students (Kim Soobi, Jung Yirang, and Kim Yeowon) won the second prize and a team of undergraduate research students (Shin Yebin, Choi Wonjong, and Lee Heonmin) won the first prize. Congratulations!
+  - title: 2024년 한국생활환경학회 학술대회 (2024.12.06)
+    images:
+    - /images/news/2024/n165.jpg
+    - /images/news/2024/n166.jpg
+    - /images/news/2024/n167.jpg
+    - /images/news/2024/n168.jpg
+    text:
+    - 우리 연구실은 2024년 12월 06일 한양대에서 열린 한국생활환경학회 학술발표대회에 참석하였습니다. 김건희 박사과정과 서수정 석사과정은 "주거 공간에서의 시청각 요인에 따른 신체신호 영향" 연구를 발표하였고, 문완기 석사과정은 "타공 천장형 냉방 복사패널의 음향성능 평가" 연구를 그리고 전재윤 석사과정은 "대형 카페 음향 특성 개선을 위한 모델링 및 시뮬레이션 결과 분석" 연구를 발표하였습니다.
+    en:
+    - On December 6, 2024, our lab participated in the Korean Society of Living Environment Conference held at Hanyang University. Geonhee Kim and Soo-Jung Seo presented their research on “Influence of body signals on audiovisual factors in residential spaces”, Wanki Moon presented his research on “Acoustic performance evaluation of perforated ceiling cooling radiant panels”, and Jae-Yun Jeon presented her research on “Modeling and simulation results analysis for improving acoustic characteristics of large cafes”.
+  - title: '2024년 전문가 초청 세미나: 카이스트 김성영 교수님 (2024.11.11)'
+    images:
+    - /images/news/2024/n169.jpg
+    - /images/news/2024/n170.jpg
+    - /images/news/2024/n171.jpg
+    - /images/news/2024/n172.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 KAIST 김성영 교수님이 "Immersive Audio Technologies with AI"을 주제로 강연을 하였습니다. 본 강연을 통해 AI 기술이 가상현실 공간 음향기술에 어떻게 접목될 수 있는지 배울 수 있었습니다.
+    en:
+    - At the BK21 Plus Expert Invitational Seminar, Prof. Sungyoung Kim from KAIST gave a talk on “Immersive Audio Technologies with AI.” Through this talk, we learned how AI technology can be applied to virtual reality space acoustics.
+  - title: 2024년 World's Top2% 연구자 선정 (2024.09.17)
+    images:
+    - /images/news/2024/n173.jpg
+    - /images/news/2024/n174.jpg
+    text:
+    - 홍주영 교수는 스탠퍼드대학교와 엘스비어가 SCOPUS 기반 논문을 바탕으로 논문 수 및 피인용도, H-index, 학문 분야 랭킹 등 다양한 지표를 활용해 선정하는 2024년도 Acoustics 분야 전세계 상위 2%의 연구자에 리스트 되었습니다. <a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/7"><b>Link</b></a>
+    en:
+    - Prof. Hong is ranked in the top 2% of researchers worldwide in the field of Acoustics by Stanford University and Elsevier based on SCOPUS-based various metrics such as publications, number of citations, H-index, and discipline ranking.
+  - title: 2024년 한국음향학회 추계학술대회 (2024.10.30-11.01)
+    images:
+    - /images/news/2024/n175.jpg
+    - /images/news/2024/n176.jpg
+    - /images/news/2024/n177.jpg
+    - /images/news/2024/n178.jpg
+    - /images/news/2024/n179.jpg
+    text:
+    - 우리 연구실은 2024년 10월 30-11.01일 부산에서 열린 한국음향학회 추계학술대회에 참석하였습니다. 김건희 박사과정은 "시청각 자극의 생리적 및 심리적 반응 분서을 통한 최적 자극원 도출" 연구를 발표하였고, 문완기 석사과정은 "카페 사운드스케이프 영향 요인 평가" 연구를 그리고 전재윤 석사과정은 "전기차의 주행조건에 따른 AVAS 사운드스케이프 평가" 연구를 발표하였습니다.
+    en:
+    - Our lab participated in the Korean Acoustical Society Fall Conference held on October 30-11.01, 2024 in Busan, Korea. Goen-Hee Kim presented her research on “Deriving optimum stimulus source through physiological and psychological response categorization of audiovisual jogs”, Master's student Wan Ki Moon presented his research on “Evaluation of cafe soundscape influence factors”, and Master's student Jae-Yoon Jeon presented his research on “Evaluation of AVAS soundscape according to driving conditions of electric vehicles”.
+  - title: 2024년 대한건축학회 추계학술대회 (2024.10.23-25)
+    images:
+    - /images/news/2024/n180.jpg
+    - /images/news/2024/n181.jpg
+    - /images/news/2024/n182.jpg
+    - /images/news/2024/n183.jpg
+    text:
+    - 우리 연구실은 2024년 10월 23-25일 경주에서 열린 대한건축학회 추계학술대회에 참석하였습니다. 김건희 박사과정은 "야외 복합문화공간의 소음저감을 위한 모듈형 방음벽" 연구를 발표하였고, 문완기 석사과정은 "바닥충격음 등급 기준 설정을 위한 Willingness to pay 적용방법 고찰" 연구를 그리고 전재윤 석사과정은 "대형 카페 공간 모델링을 통한 음향특성 시뮬레이션" 연구를 발표하였습니다.
+    en:
+    - Our lab participated in the Autumn Conference of the Korean Institute of Architects held on October 23-25, 2024 in Gyeongju. Geon-Hee Kim presented her research on “Modular Sound Barrier for Noise Reduction in Outdoor Complex Cultural Space”, Wan-Ki Moon presented his research on “Willingness to pay application method for setting floor impact sound rating standard”, and Jae-Yoon Jeon presented his research on “Simulation of acoustic characteristics through modeling of large cafe space”.
+  - title: '2024년 전문가 초청 세미나: 건설기술연구원 임한솔 박사님 (2024.10.22)'
+    images:
+    - /images/news/2024/n184.jpg
+    - /images/news/2024/n185.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 건설기술연구원 임한솔 박사님이 "실내음향 개선과 건물 에너지 효율화를 위한 천장 복사 냉난방 패널의 이해"을 주제로 강연을 하였습니다. 본 강연을 통해 복사 패널의 타공 특성과 흡음재 간의 관계를 살펴볼 수 있는 재미있는 아이디어를 얻을 수 있었던 시간이었습니다.
+    en:
+    - At the BK21 Plus Expert Invitational Seminar, Dr. Hansol Lim from the KICT gave a lecture on “Understanding Ceiling Radiant Heating and Cooling Panels for Improving Indoor Acoustics and Building Energy Efficiency.” It was an interesting idea to look at the relationship between the perforation characteristics of radiant panels and sound absorption materials.
+  - title: '2024년 Applied Acoustics 논문 게재 #2'
+    images:
+    - /images/news/2024/n186.png
+    text:
+    - 2024년 연구실 두 번째 논문이 Applied Acoustics 2025년 1월호에 게재 되었습니다.  이 논문은 텍스트 데이터 기반으로 사운드스케이프와 다양한 컨텍스트를 평가하고 시각화하는 TD-CAMM 방법론을 제안함과 동시에 사례 연구를 통해 검증하는 연구입니다. 김건희 연구원 축하합니다!
+    en:
+    - 'Kim et al., Exploring associations between urban soundscape and contextual factors based on a textual data-driven analysis and mapping approach: A case study in Daejeon, Korea, <i>Applied Acoustics</i>, Vol. 228, 110319, Jan./2025. (SCIE). <a href="https://www.sciencedirect.com/science/article/pii/S0003682X24004705?via%3Dihub"><b>Link</b></a>'
+  - title: 2024년 IEA 2024 제주 참석 (2024.08.25-29)
+    images:
+    - /images/news/2024/n187.jpg
+    - /images/news/2024/n188.jpg
+    - /images/news/2024/n189.jpg
+    - /images/news/2024/n190.jpg
+    - /images/news/2024/n191.jpg
+    text:
+    - '우리 연구실은 2024년 08월 25-29일 제주에서 열린 IEA 2024에 참석하였습니다. 김건희 박사과정은 "Exploring Inter-floor Noise Complaints: Customized Resolution Strategies Using Text Mining Analysis" 연구를 발표하였고, 문완기 석사과정은 "Effects of Soundscapes on Indoor Environmental Quality and User Satisfaction in Cafés"를 그리고 전재윤 석사과정은 "Soundscape Assessment for Indoor Acoustic Environments in Electric Vehicle Cabins"를 발표하였습니다.'
+    en:
+    - 'Our lab attended IEA 2024 in Jeju, Korea on August 25-29, 2024. Geon-Hee Kim presented her research "Exploring Inter-floor Noise Complaints: Customized Resolution Strategies Using Text Mining Analysis ", Wan-Ki Moon presented "Effects of Soundscapes on Indoor Environmental Quality and User Satisfaction in Cafés ", and Jae-Yun Jeon, presented "Soundscape Assessment for Indoor Acoustic Environments in Electric Vehicle Cabins".'
+  - title: 2024년 충남대 나라여대 CNU-NWU 공동 학술 세미나 (2024.08.20)
+    images:
+    - /images/news/2024/n192.jpg
+    - /images/news/2024/n193.jpg
+    - /images/news/2024/n194.jpg
+    - /images/news/2024/n195.jpg
+    text:
+    - 우리 연구실은 나라여자대학교 허재영 교수님 연구실(Jingru Shen, Mami Kondo, Siho Takeuchi, Yurine Minaoka)과 제 2회 CNU-NWS 공동 세미나를 충남대학교에서 가졌습니다. 세미나에서 양국 학생들은 현재 진행하고 있는 과제에 대해서 발표하고 토의하였습니다. 향후에도 이런 학술 세미나가 지속되길 바랍니다.
+    en:
+    - The 2nd CNU-NWS joint seminar with Prof. Heo's lab at Nara Women's University was held at Chungnam National University. During the seminar, students from both labs presented and discussed their current projects. We hope to continue these joint seminars in the future.
+  - title: 2024년 ICSV30 Amsterdam, Netherlands 참석 (2024.07.07-11)
+    images:
+    - /images/news/2024/n196.jpg
+    - /images/news/2024/n197.jpg
+    - /images/news/2024/n198.jpg
+    - /images/news/2024/n199.jpg
+    text:
+    - 우리 연구실은 2024년 07월 07-11일 네덜랜드 암스테르담에서 열린 ICSV30에 참석하였습니다. 김건희 박사과정은 "A mental mapping technique for urban soundscape representation " 연구를 발표하였고, 문완기 석사과정은 "Evaluation of indoor soundscapes of cafe environments"를 그리고 전재윤 석사과정은 "Influence of Visual Elements on Commercial Space Soundscape Evaluation"를 발표하였습니다.
+    en:
+    - Our lab attended ICSV30 in Amsterdam, the Netherlands on July 07-11, 2024. Geon-Hee Kim presented her research "A mental mapping technique for urban soundscape representation", Wan-Ki Moon presented "Evaluation of indoor soundscapes of cafe environments", and Jae-Yun Jeon, presented "Influence of Visual Elements on Commercial Space Soundscape Evaluation".
+  - title: 2024년 University College London 건축음향연구실 방문 (2024.07.05)
+    images:
+    - /images/news/2024/n200.jpg
+    - /images/news/2024/n201.jpg
+    - /images/news/2024/n202.jpg
+    - /images/news/2024/n203.jpg
+    - /images/news/2024/n204.jpg
+    text:
+    - 우리 연구실은 영국 University College London (UCL) 건축음향 연구실을 방문하였습니다. Jian Kang 교수님과 Francesco Aletta 교수님 Tin Oberman  박사님 그리고 연구원들과 함께 연구 토의를 하는 시간을 갖었습니다. Francesco와 홍주영 교수는 7년 전에 함께 Internoise 좌장을 했던 사진 앞에서 기념 사진을 찍었습니다. 몇몇 학생들은 UCL에서 진행 중인 청감실험에 참여하였습니다.
+    en:
+    - Our lab visited the Architectural Acoustics Lab at University College London (UCL) in the UK. We had the opportunity to discuss our research with Prof. Jian Kang, Prof. Francesco Aletta, Dr. Tin Oberman, and lab members. Francesco and Prof. Hong took a photo in front of the photo where they chaired Internoise together seven years ago. Some students participated in an ongoing auditory experiment at UCL.
+  - title: 2024년 University of Huddersfield 응용 심리음향 연구실 방문 (2024.07.04)
+    images:
+    - /images/news/2024/n205.jpg
+    - /images/news/2024/n206.jpg
+    - /images/news/2024/n207.jpg
+    - /images/news/2024/n208.jpg
+    text:
+    - 우리 연구실은 영국 허더스필드 대학교 응용 심리 음향 연구실(Applied Psychoacoustics Lab, APL)을 방문하였습니다. 이현국 교수님이 APL 내에 입체음향 시설과 다양한 레코딩 시설을 견학시켜 주셨습니다. 특히 VIRTUOSO를 이용하여 입체 음향을 시현해 주셨습니다. 허더스필드 대학교의 우수한 시설에 놀라는 시간이었습니다. 홍주영 교수도 대학원생을 대상으로 사운드스케이프를 주제 강연을 하였습니다.
+    en:
+    - Our lab visited the Applied Psychoacoustic Lab (APL) at the University of Huddersfield in the UK. Prof. Hyunkook Lee showed us the 3D acoustic recording and reproduction facilities in the APL, especially the 3D acoustic demonstration using VIRTUOSO. We were amazed by the excellent facilities at the University of Huddersfield. Prof. Hong also gave a lecture to graduate students on the topic of soundscapes.
+  - title: 2024년 University of Liverpool Acoustics Research Unit  방문 (2024.07.03)
+    images:
+    - /images/news/2024/n209.jpg
+    - /images/news/2024/n210.jpg
+    - /images/news/2024/n211.jpg
+    - /images/news/2024/n212.jpg
+    text:
+    - 우리 연구실은 영국 리버풀 대학교 건축음향 연구실(Acoustics Research Unit, ARU)을 방문하였습니다. Carl Hopkins 교수님과 이평직 교수님이 ARU 내에 있는 무향실과 잔향실 시설을 견학시켜 주셨습니다. 연구실의 긴 역사가 느껴지는 시간이었습니다.
+    en:
+    - Our lab visited the Acoustics Research Unit (ARU) at the University of Liverpool, UK. Prof. Carl Hopkins and Prof. Pyeong-Jik Lee gave us a tour of the anechoic chamber and reverberation chamber facilities at ARU, and we could see the lab's long history.
+  - title: '2024년 전문가 초청 세미나: 허더스필드 대학교 이현국 교수님 (2024.06.26)'
+    images:
+    - /images/news/2024/n213.jpg
+    - /images/news/2024/n214.jpg
+    - /images/news/2024/n215.jpg
+    - /images/news/2024/n216.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 University of Huddersfield 이현국 교수님이 "Dimensions of Immersive Audio Experience"을 주제로 강연을 하였습니다. 본 강연을 통해 물리적 측면에서의 3D 음향 레코딩과 인지적 측면에서의 몰입형 오디오의 개념에 대해서 깊게 배울 수 있었습니다.
+    en:
+    - At the BK21 Plus Expert Invitational Seminar, Prof. Hyunkook Lee from the University of Huddersfield gave a lecture on "Dimensions of Immersive Audio Experience." It was a great opportunity to learn more about 3D sound recording and the concept of immersive audio from a cognitive perspective.
+  - title: '2024년 Applied Acoustics 6월호 논문 게재 #1'
+    images:
+    - /images/news/2024/n217.jpg
+    text:
+    - 2024년 연구실 첫 논문이 Applied Acoustics 게재 되었습니다.  이 논문은 ISO TS 12313-2 사운드스케이프 평가 어휘 척도(영어)를 체계적이고 과학적인 절차로 한국어 어휘로 번역한 연구 결과를 정리하였습니다. 김태희 연구원 축하합니다!
+    en:
+    - Kim et al., Translating Perceived Affective Quality Attributes of Soundscape from English into Korean, <i>Applied Acoustics</i>, Vol. 222, 110051, Jun./2024. (SCIE). <a href="https://www.sciencedirect.com/science/article/pii/S0003682X24002020?dgcid=author"><b>Link</b></a>
+  - title: 2024년 20th International Conference on Environmental Ergonomics (2024.06.03)
+    images:
+    - /images/news/2024/n218.jpg
+    - /images/news/2024/n219.jpg
+    text:
+    - 우리 전재윤 학생은 2024년 6월 3일 제주에서 열린 20th ICEE  International Conference on Environmental Ergonomics 에 참석하였습니다. 전재윤 학생은 "Assessment of Soundscape in Urban Commercial Streets using Virtual Reality-based Soundwalks " 연구를 발표하였습니다.
+    en:
+    - Jae-Yun Jeon attended the 20th ICEE International Conference on Environmental Ergonomics on 3 June 2024 in Jeju, Korea. JaeYoon presented the research "Assessment of Soundscape in Urban Commercial Streets using Virtual Reality-based Soundwalks".
+  - title: 2024년 한국소음진동공학회 춘계학술대회 참석 (2024.05.22-24)
+    images:
+    - /images/news/2024/n220.jpg
+    - /images/news/2024/n221.jpg
+    - /images/news/2024/n222.jpg
+    text:
+    - 우리 연구실은 2024년 5월 22-26일 제주에서 열린 한국소음진동공학회 춘계학술발표대회에 참석하였습니다.
+    en:
+    - We participated in the Spring Annual Conference of the Korean Society for Noise and Vibration Engineering (KSNVE) held in Jeju on May 22-25, 2024.
+  - title: 2024년 ODEON 기본 교육 및 실내음향 설계 교육 (2024.05.02)
+    images:
+    - /images/news/2024/n223.jpg
+    - /images/news/2024/n224.jpg
+    - /images/news/2024/n225.jpg
+    - /images/news/2024/n226.png
+    text:
+    - 한국건축음향협회 주관 건축음향시뮬레이션 프로그램 ODEON 기본 교육 및 실내음향 측정 교육이 충남대학교에서 진행되었습니다.  영산대 김용희 교수님께서 ODEON 기본기능과 실내음향 디자인 에 대한 기본적인 교육을 진행해 주셨습니다.
+    en:
+    - The ODEON Basic Course and Room Acoustic Measurement Course were held at Chungman National University on 02 May 2024, which was supported by the Architectural Acoustic Association of Korea. Prof. YH Kim gave lectures on basic knowledge of the ODEON simulation software and room acoustic design.
+  - title: 2024년 대한건축학회 이원상(기금상) 수상 (2024.04.26)
+    images:
+    - /images/news/2024/n227.jpg
+    text:
+    - 홍주영 교수는 2024년 대한건축학회에서 이원상(기금상)을 수상하였습니다.  이원상은 친환경 건축문화에 대한 연구 및 학술활동에 대한 기여 부분에 대한 상입니다.
+    en:
+    - Professor Hong was awarded the Lee Won Prize (Fund Award) by the Korean Institute of Architects in 2024.
+  - title: 2024년 대한건축학회 춘계학술대회 참석 (2024.04.24-26)
+    images:
+    - /images/news/2024/n228.jpg
+    - /images/news/2024/n229.jpg
+    - /images/news/2024/n230.jpg
+    - /images/news/2024/n231.jpg
+    - /images/news/2024/n232.jpg
+    text:
+    - 우리 연구실은 2024년 4월 24-26일 서울에서 열린 대한건축학회 춘계학술발표대회에 참석하였습니다. 이번 학회에서는 김건희 학생은 "텍스트마이닝 기법을 이용한 도시 주거공간의 층간소음 분쟁 요인 분석"을 문완기 학생은 "카페공간의 사운드스케이프와 실내환경품질의 영향 요인분석" 연구를 그리고 전재윤 학생은 "VR을 이용한 상점가의 시각환경에 따른 사운드스케이프 평가 결과" 를 각각 발표하였습니다.
+    en:
+    - We participated in the Korean Institute of Architects Spring Conference held in Seoul on April 24-26, 2024. At this conference, Gunhee Kim presented "Analysis of Interstorey Noise Conflict Factors in Urban Residential Space Using Text Mining Technique," Wan-Ki Moon presented "Analysis of Influencing Factors of Soundscape and Indoor Environmental Quality in Café Space," and Jae-Yoon Jeon presented "Soundscape Evaluation Results According to Visual Environment of Shopping District Using VR."
+  - title: 2024년 대전음악전용공연장 건립 방향 모색을 위한 전문가 포럼 (2024.04.23)
+    images:
+    - /images/news/2024/n233.jpg
+    text:
+    - '홍주영 교수는 대전 클래식 전용공연장 건립을 위한 전문가 포럼에 건축음향 전문가 패널로 참석하였습니다. 이날 전문가 포럼에는 전정임 충남대학교 음악과 교수님, 최정우 목원대학교 도시공학과 교수님, 황하연 한국음악협회 대전시 지회장님이 토론자로 참석해 의견을 나눴습니다. 가까운 미래에 세계적인 클래식 전용 공연장이 대전에 만들어지길 기원합니다. 출처 :  <a href="https://www.daejonilbo.com/news/articleView.html?idxno=2127273"><b>대전일보 기사 링크</b></a>'
+    en:
+    - Professor Hong participated in an expert forum on the construction of a classical concert hall in Daejeon. Jeon Jeong-Im, a professor of music at Chungnam National University, Choi Jung-woo, a professor of urban engineering at Mokwon National University, and Hwang Ha-yeon, chairman of the Daejeon branch of the Korean Music Association, shared their opinions.
+  - title: 2024년 환경부 음풍경 적용 시범사업 관리기반 마련 연구 (2024.04 - 2024.12)
+    images:
+    - /images/news/2024/n234.png
+    text:
+    - 2024년 환경부 "음풍경 적용 도시소음 저감 시범사업 관리기반 마련 연구  연구" 용역을 수주하였습니다. 본 연구 용역 과제의 연구 목표는 음풍경 적용을 위한 사업추진 타당성 검토하고 사업 유형을 연구하는 것입니다. 또한 최종적으로는 음풍경 적용을 위한 사업 평가 항목과 사업관리 가이드라인을 제안하는 것입니다.
+    en:
+    - HAUA Lab launched a research project funded by the Ministry of Environment, Korea. The objectives of this research project are to review the feasibility of implementing a project for applying sound scenery and study the types of projects, and finally propose project evaluation items and project management guidelines for applying soundscape.
+  - title: 2024년 현대앤지비 연구 용역 (2024.03 - 2025.02)
+    images:
+    - /images/news/2024/n235.jpg
+    text:
+    - 2024년 현대앤지비 "환경 음향 평가 표준을 활용한 자동차 실내음환경 연구" 용역을 수주하였습니다. 본 연구는 사운드스케이프 표준을 활용하여 전기자동차 실내 음환경을 평가 척도를 개발하고 향후 개발 방향성을 제시하는 것을 목표로 하고 있습니다.
+    en:
+    - HAUA Lab launched a research project, "Indoor Sound Environment of Electric Vehicle Based on International Standardization of Soundscape Assessment", funded by the Hyundai NGV. This research project aims to develop new evaluation scales for electric vehicle (EV) interior noise environments using soundscape assessment standards thereby providing future direction of the development of EVs.
+  - title: 2024년 학부-대학원 졸업식 (2024.02.23)
+    images:
+    - /images/news/2024/n236.jpg
+    text:
+    - 2024년 학부 및 대학원 졸업식이 있었습니다. 김건희 석사, 김태희 석사 학위 취득을 축하합니다. 2년 동안 고생 많았습니다. 문완기 학사, 전재윤 학사의 학위 취득을 축하합니다. 다시 대학원이라는 공간에서 2년 동안 좋은 결과가 있기를 기원합니다.
+    en:
+    - The undergraduate and graduate graduation ceremonies for the class of 2024 were held. Congratulations to Geon-Hee Kim and Tae-Hui Kim for receiving their master's degrees. Congratulations to Wan-Ki Moon and Jae Yoon Jeon for earning their degrees. We wish you good luck for the next two years in graduate school.
+  - title: 2024년 건축음향협회 학술교류회 (2024.02.05)
+    images:
+    - /images/news/2024/n237.jpg
+    - /images/news/2024/n238.jpg
+    - /images/news/2024/n239.jpg
+    - /images/news/2024/n240.jpg
+    - /images/news/2024/n241.jpg
+    - /images/news/2024/n242.jpg
+    text:
+    - 우리 연구실은 제 3회 건축음향협회 학술교류회에 참석하였습니다. 나라여대 허재영 교수님, 건설기술연구원 박상희 박사님, 현대건설기술연구소 김재호 박사님이 강연을 해주셨습니다. 또한 올해 건축음향 석사 졸업생들에게 졸업패를 전달하는 뜻 깊은 자리가 되었습니다.
+    en:
+    - We participated in the 3rd Architectural Acoustics Association Workshop. Prof. Heo Jae-Young of Nara Women's University, Dr. Park Sang-Hee of Korea Institute of Construction Technology, and Dr. Kim Jae-Ho of Hyundai Construction Institute of Technology gave lectures. Also, there was a meaningful moment to deliver graduation plaques to this year's Master of Architectural Acoustics graduates.
+  - title: 2024년 싱가포르 ARUP Soundlab 방문 (2024.01.17)
+    images:
+    - /images/news/2024/n243.jpg
+    - /images/news/2024/n244.jpg
+    - /images/news/2024/n245.jpg
+    - /images/news/2024/n246.jpg
+    - /images/news/2024/n247.jpg
+    - /images/news/2024/n248.jpg
+    - /images/news/2024/n249.jpg
+    text:
+    - 우리 연구실은 싱가포르 ARUP 음향연구실(ARUP Soundlab)을 방문하였습니다 (2024.01.17). 바쁜 와중에도 Benjamin Cheng과 팀원들이 Soundlab 시설과 최근 음향 설계 프로젝트들을 소개해주었습니다. 세계 최고 수준의 음향설계 컨설팅 회사의 프로젝트를 경험할 수 있었던 인상적인 시간이었습니다.
+    en:
+    - We visited the ARUP Soundlab in Singapore on 17 January 2024. Benjamin Cheng and his team members introduced us to their facilities and showcased their latest acoustic design projects at ARUP. It was an amazing opportunity to see amazing acoustic projects being done by ARUP, which is one of the world-leading acoustic consulting firms.
+  - title: 2024년 싱가포르 난양이공대학교 DSP Lab 연구 교류 방문 (2024.01.14-22)
+    images:
+    - /images/news/2024/n250.jpg
+    - /images/news/2024/n251.jpg
+    - /images/news/2024/n252.jpg
+    - /images/news/2024/n253.jpg
+    - /images/news/2024/n254.jpg
+    - /images/news/2024/n255.jpg
+    text:
+    - 우리 연구실(홍주영 교수, 김건희, 김태희)은 싱가포르 난양이공대학교 디지털 신호 연구실에 방문하여 함께 연구 교류를 하는 시간을 갖었습니다. 싱가포르를 떠난지 3년만에 다시 싱가포르에 방문하니 감회가 새로웠습니다. 또한 UCL Kang Jian 교수님과도 오랜만에 함께 할 수 있어서 뜻깊은 시간이었습니다. 따뜻하게 반겨주신 Gan Woon-Seng 교수님과 옛 동료들, Zhen-Ting, Kenneth, Bhan에게 깊은 감사를 드립니다.
+    en:
+    - We visited the Digital Signal Processing Lab at Nanyang Technological University, Singapore for research collaboration in January 2024. It has been three years since Prof. Hong left Singapore. It was also great to be Porf. Jian Kang from UCL. I would like to thank Prof. Woon-Seng Gan and my old colleagues Zhen-Ting, Kenneth, and Bhan for their warm welcome and hospitality during our stay.
+  - title: 2024년 베트남 대학 교류 방문 (2024.01.10-12)
+    images:
+    - /images/news/2024/n256.jpg
+    - /images/news/2024/n257.jpg
+    - /images/news/2024/n258.jpg
+    - /images/news/2024/n259.jpg
+    text:
+    - 홍주영 교수는 2024년 1월 10-12일 동안 충남대학교 국제교류 위훤회 활동의 일환으로 베트남 간토대학교와 호치민시과학기술대학교를 방문하였습니다. 방문 기간동안 충남대와 베트남 대학 간의 국제교류에 대한 의미있는 논의가 이뤄졌습니다.
+    en:
+    - Professor Hong visited Kanto University and Ho Chi Minh City University of Science and Technology in Vietnam as part of Chungnam National University's International Exchange Committee from January 10-12, 2024. During the visit, meaningful discussions on international exchange and cooperation between Chungnam National University and Vietnamese universities were held.
+- year: 2023
+  items:
+  - title: 2023년 한 해를 뒤돌아 보기
+    images:
+    - /images/news/2023/n260.png
+    text:
+    - 2023년을 뒤돌아 봅니다. 학술적으로는 SCIE 논문 3편(주저자 1편, 공저자 2편)과 국내 논문 3편(주저자 2편, 공저자 1편)을 게재하였고, 국내외 학술대회에서 23편의 프로시딩을 발표하였습니다. 새로운 연구 프로젝트로는 모두의 노력으로 끝에 기초 연구실 사업(BRL)에 선정되는 쾌거를 이루었습니다. 또한 환경부와 국토부 등으로부터 다양한 연구 용역 과제도 수행했습니다. 마지막으로 우리 연구실 첫 석사 2명(김건희, 김태희)을 배출하였습니다.
+    - 2024년은 우리 연구실의 연구 성과를 보여주는 첫 해가 될 것입니다. 용기를 내어 보이지 않는 곳으로 한 걸음씩 나아가는 것이 삶이라고 생각합니다. "Life is about courage and going into the unknown.”  설레는 맘으로 2023년 한 해를 마무리 합니다.
+  - title: 2023년 한국소음진동공학회 건축부문회 학술교류회 (2023.12.15)
+    images:
+    - /images/news/2023/n261.jpg
+    - /images/news/2023/n262.jpg
+    - /images/news/2023/n263.jpg
+    text:
+    - 우리 연구실(김건희, 문완기, 전재윤)은 2023년 12월 15일 한국생활환경시험연구원(KCL)에서 열린 소음진동공학회 건축부문회 학술교류회에 참석하였습니다. 학술교류회가 끝난 후에는 KCL 송국곤 박사님이 음향동 시설 견학 프로그램을 진행해 주셨습니다.
+    en:
+    - We (Geon-Hee Kim, Tae-Hui Kim, Wan Ki Moon, Jae Yoon Lee) attended the Seminar on Architectural Acoustics organized by the Korean Society for Noise and Vibration Engineering which was held at the Korea Conformity Laboratories, Ochang. After the seminar, Dr. Song at KCL introduced the KCL acoustic facilities.
+  - title: 2023년 대한건축학회 대전-세종-충남지회 학술발표대회 참석 (2023.12.08)
+    images:
+    - /images/news/2023/n264.jpg
+    - /images/news/2023/n265.jpg
+    - /images/news/2023/n266.jpg
+    - /images/news/2023/n267.jpg
+    - /images/news/2023/n268.jpg
+    - /images/news/2023/n269.jpg
+    text:
+    - 우리 연구실은 2023년 12월 8일 순천향대학교에서 열린 2023 대전세종충남 대한건축학회 학술발표대회에 참석하였습니다. 이번 학회에서는 학부연구생팀(박태호, 이지원, 김건형)이  "설문조사를 통한 다양한 카페 공간의 음환경 분석" 논문으로 우수상을 수상하였습니다. 축하합니다!
+    en:
+    - We attended the Annual Conference of the Architectural Institute of Korea (AIK) of the Deajeon-Sejong-Chungnam Chapter, which was held at Soon Chun Hynag University, Korea (2023.12.08). Undergraduate students at HAUA Lab made a presentation on "Analyzing the acoustic environment of various café spaces through a survey" and thankfully, they won the best paper award at the conference. Congratulations!
+  - title: '2023년 BK21 Plus 전문가 초청 세미나: 카이스트 차승현 교수님 (2023.12.07)'
+    images:
+    - /images/news/2023/n270.jpg
+    - /images/news/2023/n271.jpg
+    - /images/news/2023/n272.jpg
+    - /images/news/2023/n273.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 카이스트 문화기술 대학원 차승현 교수님이 "미래의 메타버스 공간"을 주제로 강연을 하였습니다. 본 강연을 통해 메타 공간에 대한 정의와 적용 그리고 미래의 전망에 대해 깊게 배울 수 있는 자리였습니다.
+    en:
+    - At the BK21 Plus Expert Invitational Seminar, Prof. Seung-Hyun Cha at the Graduate School of Culture Technology, KAIST gave a lecture on "Future Metaverse Spaces." It was a great opportunity to learn more about the definition, application, and future of metaverse spaces.
+  - title: 2023년  한국생활환경학회 추계학술대회 참석 (2023.12.01)
+    images:
+    - /images/news/2023/n274.jpg
+    - /images/news/2023/n275.jpg
+    - /images/news/2023/n276.jpg
+    - /images/news/2023/n277.jpg
+    text:
+    - 우리 연구실(김건희, 김태희, 문완기, 전재윤)은 2023년 12월 01일 고려대학교에서 열린 2023 한국생활환경학회 추계 학술발표대회에 참석하였습니다. 문완기 학생은 "도시별 도로교통 소음의 심혈관 건강 영향 평가 지표" 연구를 그리고 전재윤 학생은 "시각적 요소가 상점가 사운드스케이프 평가에 미치는 영향" 연구를 각각 발표하였습니다.
+    en:
+    - Our lab (Geon Hee Kim, Tae-Hui Kim, Wan Ki Moon, Jae Yoon Lee) attended the 2023 Korean Society of Living Environment System Autumn Conference on December 01, 2023, in Seoul, Korea. Wan-Ki Moon presented her research on "City-wise evaluation indicators for cardiovascular impact of road traffic noise"  and Jae-Yun Jeon made a presentation on "The influence of visual elements on commercial space soundscape evaluation".
+  - title: 2023년 CNU HAUA-KAIST AIRIS 연구 교류회 (2023.11.20)
+    images:
+    - /images/news/2023/n278.jpg
+    - /images/news/2023/n279.jpg
+    text:
+    - 충남대 HAUA 연구실과 카이스트 문화기술대학원 AIRIS 연구실 (김성영 교수님) 간 연구 교류회가 2023년 11월 20일 카이스트 문화기술 대학원에서 열렸습니다. 첫 연구 교류회라 각 연구실에서 진행하고 있는 연구 과제에 대해서 간략하게 소개하는 자리를 가졌습니다. 앞으로 두 연구실 인원들이 정기적으로 만나서 서로의 연구 토픽을 교류하고 좋은 인연을 이어가는 시간을 많이 갖었으면 합니다.
+    en:
+    - A joint research seminar between our HAUA lab at CNU and AIRIS lab (led by Prof. Kim Sung-Young) at the Graduate School of Culture Technology, KAIST was held on 20 November 2023. Since it was the first research exchange meeting, we briefly introduced the research projects that each lab is currently working on. We hope that the members of the two labs will meet regularly to exchange research topics and make good connections.
+  - title: 2023년 석사 학위 발표 (2023.11.15)
+    images:
+    - /images/news/2023/n280.jpg
+    - /images/news/2023/n281.jpg
+    text:
+    - 우리 연구실 김건희 연구원과 김태희 연구원이 2023년 11월 15일에 석사 학위 논문 발표를 무사히 잘 마쳤습니다. 두 연구원 모두 석사 기간 동안 연구했던 결과물을 바탕으로 학과 교수님들 앞에서 긴장된 마음으로 학위 발표를 진행하였습니다. 김건희 김태희 연구원은 우리 연구실에서 배출한 첫 석사 학위 학생들이자 우리 연구실의 기반을 다져준 학생들이어서 더욱 감회가 새롭습니다. 아무 것도 없었던 환경에서 지금은 국내 어느 연구실과 비교해도 뒤지지 않는 연구 환경을 만들 수 있었던 것은 모두 두 연구원의 노력과 헌신 덕분이었습니다. 앞으로 두 연구원 모두 더 좋은 연구자가 되길 진심으로 기원합니다.
+    en:
+    - Geon-Hee Kim and Tae-Hui Kim successfully defended their master's thesis on November 15, 2023. They are the first master's degree students to graduate from our lab, who are the ones who laid the foundation for our lab. It was all thanks to their hard work and dedication that we were able to create the current research environment of our lab. We sincerely wish them both to become better researchers in the future.
+  - title: 2023년 한국음향학회 추계 학술발표대회 참석(2023.11.01-03)
+    images:
+    - /images/news/2023/n282.jpg
+    - /images/news/2023/n283.jpg
+    - /images/news/2023/n284.jpg
+    - /images/news/2023/n285.jpg
+    text:
+    - '우리 연구실(김건희, 김태희, 문완기, 전재윤)은 2023년 11월 01-03일 부산에서 열린 2023 한국음향학회 추계 학술발표대회에 참석하였습니다. 김건희 석사과정은 "공동주택 층간소음 개선 위한 갈등 요인 파악: 층간소음 민원 사례를 중심으로" 연구를 그리고 김태희 석사과정은 "시각환경에 따른 자연소리의 도로교통 소음 최적 마스킹 레벨 범위 평가" 연구를 각각 발표하였습니다. 전재윤 학부연구생은 "VR 기반 상점가 사운드워크 평가"를 포스터 세션에서 발표하였습니다.'
+    en:
+    - 'Our lab (Geon-Hee Kim, Tae-Hui Kim, Wan Ki Moon, Jae Yoon Lee) attended the 2023 Korean Acoustical Society Autumn Conference on November 01-03, 2023 in Busan, Korea. Master''s student Geon-Hee Kim presented her research on "Identifying Conflict Factors for Improving Interstorey Noise in Apartment Buildings: Focusing on Interstorey Noise Complaints" and Master''s student Tae-Hui Kim presented her research on "Evaluation of Optimal Masking Level Range for Road Traffic Noise of Natural Sounds according to Visual Environment". Jae-Yon Jeon, an undergraduate researcher, presented "Evaluation of VR-based shopping mall soundwalks" in the poster session.'
+  - title: 2023년 나라여대 공동연구 상업공간 측정 및 세미나 (2023.10.26-29)
+    images:
+    - /images/news/2023/n286.jpg
+    - /images/news/2023/n287.jpg
+    - /images/news/2023/n288.jpg
+    - /images/news/2023/n289.jpg
+    - /images/news/2023/n290.jpg
+    - /images/news/2023/n291.jpg
+    - /images/news/2023/n292.jpg
+    text:
+    - 우리 연구실(김건희, 김태희)은 2023년 10월 26-29일 동안 일본 나라여자대학교 연구팀과 나라와 오사카의 상업공간 VR 레코딩을 진행하였습니다. 또한 나라여자대학교에서 CNU-NWS 공동 세미나를 개최했습니다. 세미나에서 양국 학생들과 공동 연구 주제들에 대한 토의가 이뤄졌고, 홍교수는 Soundscape를 주제로 강연을 하였습니다.
+    en:
+    - From October 26-29, 2023, we conducted VR recordings of commercial spaces in Nara and Osaka with a research team from Nara Women's University in Japan. We also held a joint CNU-NWS seminar at Nara Women's University. At the seminar, students from both countries discussed joint research topics, and Prof. Hong gave a lecture on Soundscape.
+  - title: 2023년 생활 환경 소음 국제 심포지움 참석 (2023.10.19)
+    images:
+    - /images/news/2023/n293.jpg
+    text:
+    - 우리 연구실(김건희, 김태희, 문완기, 전재윤)은 대한건축학회 건축음향 분과 위원회와 한국건설기술연구소가 주최한 "Research Symposium on Noise Problems in Living Environment"에 참석하였습니다.  오랜만에 리버풀 대학교 이평직 교수님, 콘코디아 대학교 이준희 교수님, 난양이공대 Lam Bhan 박사님의 강연을 들을 수 있었던 뜻깊은 시간이었습니다.
+    en:
+    - We attended the Research Symposium on Noise Problems in Living Environment organized by KICT and AIK, held in Seoul, Korea (2023.10.19). It was a great time to listen to invited lectures by Prof. PJ Lee (Liverpool University, UK), Prof. Joonhee Lee (Concordia University, Canada), and Dr. Bhan Lam (Nanyang Technological University, Singapore).
+  - title: 2023년 한국소음진동공학회 추계 학술발표대회 참석(2023.10.11-13)
+    images:
+    - /images/news/2023/n294.jpg
+    - /images/news/2023/n295.jpg
+    - /images/news/2023/n296.jpg
+    - /images/news/2023/n297.jpg
+    text:
+    - 우리 연구실(김건희, 김태희, 문완기, 정나영)은 2023년 10월 11-13일 여수에서 열린 2023 한국소음진동공학회 추계 학술발표대회에 참석하였습니다. 김건희 석사과정은 "데이터 마이닝 기법을 활용한 층간소음 실태 분석" 연구를 그리고 김태희 석사과정은 "ISO/TS 12913-2 사운드스케이프 감성 평가어휘 한국어 부합화" 연구를 각각 발표하였습니다. 정나영 학부연구생은 "생체신호를 활용한 음원에 따른 생리적 심리적 반응 분석"을 포스터 세션에서 발표하였습니다.
+    en:
+    - We attended the Autumn Annual Conference of the Korean Society for Noise and Vibration Engineering (KSNVE), held in Yeosu, Korea (2023.10.11-13). Goen-Hee Kim presented her research on "Analysis of complaints on community noise in multistory buildings using data mining techniques". Tae-Hui Kim presented "Translation of affective quality of soundscape in ISO/TS 12913-2". Nayoung Jung, an undergraduate research student, presented "Analyzing physiological and psychological responses to sound sources using bio-signals" at the poster session.
+  - title: '2023년 전문가 초청 세미나: 한국환경연구원 이병권 박사님 (2023.09.21)'
+    images:
+    - /images/news/2023/n298.jpg
+    - /images/news/2023/n299.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 한국환경연구원 이병권 박사님이 "소음의 건강영향을 고려한 도시계획 및 관리"을 주제로 특강을 해주셨습니다. 본 강연을 통해 건강 지표 기반의 소음 관리 방법과 정책 방향에 대해서 깊게 알 수 있었던 유익한 시간이었습니다.
+    en:
+    - At the BK21 Plus expert seminar, Dr. Lee Byung-kwon from the Korea Environment Institute gave a special lecture on "Urban Planning and Management Considering the Health Effects of Noise." Through this lecture, we were able to learn more about noise management methods and policy directions based on health indicators.
+  - title: 2023년 Internoise 국제 학술대회 참석 (2023.08.20-08.23)
+    images:
+    - /images/news/2023/n300.jpg
+    - /images/news/2023/n301.jpg
+    - /images/news/2023/n302.jpg
+    - /images/news/2023/n303.jpg
+    text:
+    - 우리 연구실은 2023년 08월 20-23일 일본 치바에서 열린 Internoise 2023에 참석하였습니다. 학회 기간 동안 홍주영 교수는 "12.8 Acoustics of Workspaces" 좌장을 맡았습니다. 김건희 석사과정은 "Identifying contextual factors of soundscape based on mental mapping and caption evaluation methods" 연구를 그리고 김태희 석사과정은 "Translating the soundscape attributes into Korean"를 각각 발표하였습니다.
+    en:
+    - We attended the Internoise 2034 held on August 20-23, 2023 in Chiba, Japan. Prof. Hong chaired the session "12.8 Acoustics of Workspaces". Geon-Hee Kim delivered a presentation titled "Identifying contextual factors of soundscape based on mental mapping and caption evaluation methods", while Tae-Hui Kim presented "Translating the soundscape attributes into Korean".
+  - title: '2023년 전문가 초청 세미나: NJIT 고원희 교수님 (2023.08.11)'
+    images:
+    - /images/news/2023/n304.jpg
+    - /images/news/2023/n305.jpg
+    - /images/news/2023/n306.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 New Jersey Institute of Technology 고원희 교수님이 "Thermal and visual perception, emotion, and cognitive performance evaluation"을 주제로 특강을 해주셨습니다. 본 강연을 통해 시각 환경이 온열감과 감성 그리고 인지능력과 어떤 관계를 가지고 있는지 알 수 있었던 유익한 시간이었습니다.
+    en:
+    - At the BK21 Plus Expert Invitational Seminar, Prof. Won-Hee Ko from the New Jersey Institute of Technology gave a lecture on "Thermal and visual perception, emotion, and cognitive performance evaluation." It was a great time to learn about how the visual environment relates to thermal sensations, emotions, and cognitive performance.
+  - title: '2023년 BK21 Plus 전문가 초청 세미나: 광주대 양원영 교수님 (2023.08.09)'
+    images:
+    - /images/news/2023/n307.jpg
+    - /images/news/2023/n308.jpg
+    - /images/news/2023/n309.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 광주대학교 양원영 교수님이 "Speech intelligibility in classrooms"을 주제로 강연을 하였습니다. 본 강연을 통해 음성 명로도와 관련 음향 지표에 대해 깊게 배울 수 있는 자리였습니다.
+    en:
+    - At the BK21 Plus Expert Invitational Seminar, Prof. Won-Young Yang at Gwangju University gave a lecture on "Speech intelligibility in classrooms." It was a great opportunity to learn more about speech intelligibility and related acoustic metrics.
+  - title: 2023년 한국소음진동공학회 건축부문회 2차 학술교류회 (2023.08.03)
+    images:
+    - /images/news/2023/n310.jpg
+    text:
+    - 한국소음진동공학회 건축/환경보건 부문회 공동학술교류회가 국립산림과학원에서 열렸습니다. 본 세미나에서는 목조건축과 더불어 자연을 건축 공간에 접목하는 바이오필릭 디자인과 관련된 최신 연구성과를 소개하고, 건축 분야와 목재 분야 전문가들이 모여 관련 기술 정보를 교류하였습니다. 우리 연구실에서는 김건희 연구원과, 정나영, 박태호, 문완기 학부연구생이 참가하였습니다.
+    en:
+    - The Joint Seminar on Architectural Acoustics and  Environmental Noise organized by the Korean Society for Noise and Vibration Engineering was held at the National Institute of Forest Science, Seoul. During the seminar, the latest research on biofilm design, which incorporates nature into the built space, was introduced, and experts in the fields of architecture and wood exchanged their techniques and knowledge. In our lab, Geon-Hee Kim, Na-Young Jung, Tae-Ho Park, and Wan-Key Moon attended the seminar.
+  - title: 2023년 충남대 HAUA - 나라여대 EPPL 연구실 MOU 협약 (2023.07.28)
+    images:
+    - /images/news/2023/n311.jpg
+    text:
+    - 충남대학교 HAUA 연구실과 일본 나라여자대학교 EPPL 연구실 간 공동 연구 교류 MOU를 맺었습니다. 앞으로 우리 연구실은 나라여대 허재영 교수 연구실과 한국과 일본의 상업공간 음환경과 조명환경 연구를 진행할 계획입니다.
+    en:
+    - We have signed a joint research exchange MOU between the HAUA lab at Chungnam National University, Korea and the EPPL lab at Nara Women's University, Japan. We plan to conduct research on sound and lighting environments in commercial spaces in Korea and Japan with Professor Jae-Young Heo's lab at Nara Women's University.
+  - title: 2023년 10th ISTD 국제 학술대회 우수 논문상 수상 (2023.07.26-07.28)
+    images:
+    - /images/news/2023/n312.jpg
+    - /images/news/2023/n313.jpg
+    text:
+    - 김건희 석사 과정과 김태희 석사 과정이 10th ISTD에서 우수 발표논문상을 수상하였습니다. 축하합니다!
+    en:
+    - We are pleased to announce that  Geon-Hee Kim and Tae-Hui Kim, Master's students, won the best paper presentation awards at the 10th International Symposium on Temporal Design (ISTD). Congratulations!
+  - title: 2023년 10th ISTD 국제 학술대회 참석 (2023.07.26-28)
+    images:
+    - /images/news/2023/n314.jpg
+    - /images/news/2023/n315.jpg
+    - /images/news/2023/n316.jpg
+    text:
+    - 우리 연구실은 2023년 07월 26-28일 서울에서 열린 10th International Symposium on Temporal Design (ISTD)에 참석하였습니다. 홍주영 교수는 "Identifying perceptual components of birdsongs for soundscape design"를 발표하였고, 김건희 석사과정은 "Exploring contexts of urban soundscapes through text mining techniques" 연구를 그리고 김태희 석사과정은 "Difference limen of the preferred range of natural sounds level for enhancing noisy urban environments" 를 각각 발표하였습니다.
+    en:
+    - We attended the 10th International Symposium on Temporal Design (ISTD) held on July 26-28, 2023 in Seoul, Korea. Prof. Hong presented "Identifying perceptual components of birdsongs for soundscape design", MS student Geon-Hee Kim presented "Exploring contexts of urban soundscapes through text mining techniques", and MS student Tae-Hui Kim presented "Difference limen of the preferred range of natural sounds level for enhancing noisy urban environments".
+  - title: 2023년 기초연구실 지원사업 선정 (2023.06 - 2026.05)
+    images:
+    - /images/news/2023/n317.png
+    text:
+    - 2023년 한국연구재단 기초연구실 지원사업(심화형) 신규 과제에 선정되었습니다. [탄소저감형 다성분계 복합재료 개발 기초 연구실]은 김규용 교수님을 중심으로 남정수 교수님, 홍주영 교수님, KAIST 곽효경 교수님이 연구에 참여합니다.
+    en:
+    - We have won a  2023 National Research Foundation of Basic Research Lab Support Program (Advanced). The Basic Research Center for Development of Carbon Reducing Multicomponent Composites is led by Professor Kyu-Yong Kim and includes Professor Jung-Soo Nam, Professor Joo-Young Hong, and Professor Hyo-Kyung Kwak from KAIST.
+  - title: 2023년 중앙일보 음풍경 인터뷰 기사 (2023.07.01)
+    images:
+    - /images/news/2023/n318.png
+    text:
+    - 중앙일보 유주현 기자님과 음풍경 관련해 인터뷰한 내용이 중앙일보 사회면 기사로 실렸습니다. 자세한 내용은 링크를 참조해주세요. <a href="https://www.joongang.co.kr/article/25174058#home"><b>기사 링크</b></a>
+    en:
+    - An interview with Yoo Joo-Hyun, JoongAng Ilbo reporter, was published as an article in the social section of JoongAng Iilbo (2023.07.01) For more information, please see the link above.
+  - title: 2023년 교향악 축제 관람 - KBS 교향악단 (2023.06.09)
+    images:
+    - /images/news/2023/n319.jpg
+    - /images/news/2023/n320.jpg
+    - /images/news/2023/n321.jpg
+    - /images/news/2023/n322.jpg
+    text:
+    - 우리 연구실(김건희, 김태희, 정나영, 박태호)은 서울 예술의 전당에서 열림 2023 교향악 축제 KBS 교향악단 공연을 관람을 했습니다. 초여름 예술의 전당의 생동감 넘치고 평화로운 분위기는 언제나 사람들을 들뜨게 합니다.
+    en:
+    - We (Geon-Hee Kim, Tae-Hui Kim, Nayoung Jung, and Taeho Park) attended a performance by the KBS Symphony Orchestra at the 2023 Symphony Festival at the Seoul Arts Center (SAC). The vibrant and peaceful atmosphere at SAC in early summer always gets people excited.
+  - title: 2023년 한국음향학회 춘계 학술발표대회 참석 (2023.05.31-06.02)
+    images:
+    - /images/news/2023/n323.jpg
+    - /images/news/2023/n324.jpg
+    - /images/news/2023/n325.jpg
+    text:
+    - 우리 연구실(김건희, 김태희)은 2023년 05월 31일-6월 2일 제주에서 열린 한국음향학회 춘계학술발표대회에 참석하였습니다. 김건희 석사과정은 "사운드스케이프 디자인을 위한 캡션평가법 활용방안에 대한 고찰" 연구를 그리고 김태희 석사과정은 "사운드스케이프 평가를 위한 사운드스케이프 감성 어휘의 한국어 번역 연구" 를 각각 발표하였습니다.
+    en:
+    - We attended the Spring Annual Conference of the Acoustical Society of Korea, held in Jeju, Korea (2023.05.31-06.02). Goen-Hee Kim and Tae-Hui Kim presented "Discussion of caption evaluation method for soundscape design" and "Soundscape Attribute Translation Project of Korean", respectively.
+  - title: 2023년 대한건축학회 추계 학술발표대회 우수발표논문상 (2023.04.26-28)
+    images:
+    - /images/news/2023/n326.jpg
+    text:
+    - 김태희 석사 과정이 대한건축학회 춘계학술대회에서 우수 발표논문상(정량적 평가법을 활용한 다앙한 레벨의 개방형 사무실 음환경에서의 최적 물소리 레벨 고찰)을 수상하였습니다. 축하합니다!
+    en:
+    - We are pleased to announce that  Tae-Hui Kim, a Master's student, won the best paper presentation award at the Spring Annual Conference of the Architectural Institute of Korea. Congratulations!
+  - title: 2023년 한국생태환경건축학회 춘계 학술발표대회 참석(2023.05.12)
+    images:
+    - /images/news/2023/n327.jpg
+    text:
+    - 우리 연구실(김건희, 김태희, 정나영)은 2023년 05월 13일 서울에서 열린 2023 한국생태환경건축학회 춘계학술발표대회에 참석하였습니다. 김건희 석사과정은 "연관분석을 이용한 도시 음환경 평가" 연구를 그리고 김태희 석사과정은 "도로교통 소음레벨에 따른 자연소리의 최적 마스킹 레벨 범위 고찰" 연구를 각각 발표하였습니다.
+    en:
+    - We attended the Spring Annual Conference of the Korea Institute of Ecological Architecture and Environment, held in Seoul, Korea (2023.05.13). Goen-Hee Kim and Tae-Hui Kim presented "Assessing urban acoustics using association analysis" and "Discussion of the range of preferable masking levels for natural sounds according to road traffic noise level", respectively.
+  - title: 2023년 대한건축학회 춘계 학술발표대회 참석(2023.04.26-28)
+    images:
+    - /images/news/2023/n328.jpg
+    - /images/news/2023/n329.jpg
+    - /images/news/2023/n330.jpg
+    text:
+    - 우리 연구실(김건희, 김건희, 정나영)은 2023년 04월 26-28일까지 부산에서 열린 2023 대한건축학회 춘계학술발표대회에 참석하였습니다. 김건희 석사과정은 "오픈플랜오피스에서 스피치 프라이버시를 위한 최적 음향 우산시스템 개발" 연구를 그리고 김태희 석사과정은 "정량적 평가법을 활용한 다양한 레벨의 개방형 사무실 음환경에서의 최적 물소리 레벨 고찰" 연구를 각각 발표하였습니다.
+    en:
+    - We attended the Spring Annual Conference of the Architectural Institute of Korea (AIK), which was held in Pusan, Korea (2023.04.26-28). Goen-Hee Kim and Tae-Hui Kim made presentations on the acoustic umbrella and sound masking system in open plan offices, respectively.
+  - title: 2023년 대한건축학회 대전세종충남지회 경진대회 최우수상 수상 (2023.04.14)
+    images:
+    - /images/news/2023/n331.jpg
+    text:
+    - 건축도시환경연구실 연구실 학부연구생팀 (이상현, 윤채현, 정나영)이 2023년 대한건축학회 대전세종충남지회 경진대회 [건축환경설비] 분과에서 최우수상을 수상하였습니다. 축하합니다!
+    en:
+    - Undergraduate students (Sang-Hyun Lee,  Chae-Hyun Yoon, and Na-Young Jung)  in HAUA Lab won the best presentation award at the student competition supported by the Architectural Institute of Korea (AIK) of Deajeon-Sejong-Chungnam Chapter, which was held at Chungnam National University, Korea (2023.04.15). Congratulations!
+  - title: 2023년 카이스트 문화기술대학원 콜로키움 발표 (2023.03.21)
+    images:
+    - /images/news/2023/n332.jpg
+    text:
+    - 홍주영 교수는 카이스트 문화기술대학원 콜로키움에서 "건축 도시 음환경 디자인의 새로운 패러다임으로써의 사운드스케이프"를 주제로 초청강연을 하였습니다. 도시 음환경을 바라보는 관점이 기존의 소음 저감이 아닌 도시 음환경 디자인에 초점을 맞춰야 한다는 인식 전환의 필요성을 공유할 수 있었던 의미 있는 시간이었습니다.
+    en:
+    - Prof. Jooyoung Hong made a guest talk on "Soundscape as a new paradigm of architecture and urban design" at the Graduate School of Culture and Technology at KAIST. It was a great moment to discuss the new paradigm of soundscape design beyond the conventional noise control strategy for sustainable urban environmental planning.
+  - title: 2023년 소태산홀 음향 측정 (2023.02.28)
+    images:
+    - /images/news/2023/n333.jpg
+    text:
+    - 영산대학교 김용희 교수님이 음향설계를 맡으신 소태산 홀에서 개관 전 실내 음향 측정을 진행하였습니다.  영산대 강남대 충남대 학생들이 모여서 함께 음향 측정을 한 뜻깊은 시간이었습니다. 우리 충남대 건축음향 연구실에서는 김건희, 김태희, 석사과정과 정나영 학부연구생이 참여 하였습니다.
+    en:
+    - At the Sotaesan Hall, where Prof. YH Kim at Youngsan University was in charge of acoustic design, room acoustic measurement was conducted together with students from Chungnam National University, Kangnam University, and Youngsan University before the opening. In our lab, Geon-Hee Kim, Tae-Hui Kim, and Na-Young Jung attended the measurement.
+  - title: 2023년 한국소음진동공학회 건축부문회 1차 학술교류회 (2023.02.23)
+    images:
+    - /images/news/2023/n334.jpg
+    text:
+    - 한국소음진동공학회 건축부문회 학술교류회가 강남대학교와 삼성 주거성능연구소(고요안랩)에서 열렸습니다. 본 학술교류회에서는 학계와 산업계의 여러 연구자들이 참석하여 바닥충격음 관련 연구성과들을 공유하였습니다. 연구실에서는 김건희 연구원과 김태희 연구원 그리고 정나영 학부연구생이 참가하였습니다.
+    en:
+    - The Architectural Acoustic Seminar organized by the Korean Society for Noise and Vibration Engineering was held at Kangnam University and Samsung Building Performance Lab. Acoustic researchers and engineers from Universities and industries joined the seminar and shared their recent research works on floor impact sounds. In our lab, Geon-Hee Kim, Tae-Hui Kim, and Na-Young Jung  attended the seminar.
+  - title: 2023년 대전심포니오케스트라 협동조합과 함께하는 이야기 소리 콘서트 II (2023.02.02)
+    images:
+    - /images/news/2023/n335.jpg
+    - /images/news/2023/n336.jpg
+    text:
+    - 홍주영 교수는 "문화취약지역 문화예술교육 지원사업"의 일환으로 충북 영동문화원에서 진행된 "대전심포니 오케스트라 협동조합과 함께하는 이야기 소리 콘서트 II" 프로그램 중 "음악과 건축"이라는 주제로 강연을 하였습니다.
+    en:
+    - Supported by the Culture and Arts Education Support Project for Culturally Vulnerable Areas, Prof. Hong gave a lecture on the theme of "Music and Architecture" under the "Story Sound Concert II with Daejeon Symphony Orchestra Cooperation" program at Yeongdong Cultural Center in Chungcheongbuk-do.
+- year: 2022
+  items:
+  - title: 2022년 한 해를 뒤돌아 보기
+    images:
+    - /images/news/2022/n337.png
+    text:
+    - 우리 연구실에게 2022년은 첫 발걸음을 내딛는 시간이었습니다.  첫 석사과정 학생 2명이 연구실에 입학하였고, 연구 과제들을 처음 시작하였습니다. 학부 연구생 6명과 연구 프로젝트를 진행하여 공모전과 학술대회에서 좋은 결과를 내기도 했습니다. 학술적으로는 논문 4편(주저자 1편 공저자 3편)을 SCIE 저널에 게재하였고, 국내외 학술대회에서 13편의 프로시딩을 발표하였습니다.
+    - 2023년은 연구실의 내실을 키우는 한 해가 되었으면 합니다. 학생들 모두 본인이 진행하는 연구 프로젝트가 좋은 결실로 맺어지길 바랍니다. 때론 어렵고 힘들겠지만 "우리는 방법을 찾을 것입니다. 언제나 그랬던 것처럼." (We will find a way, we always have.)
+  - title: '2022년 전문가 초청 세미나: 공주대 송초롱 교수님 (2022.12.26)'
+    images:
+    - /images/news/2022/n338.jpg
+    - /images/news/2022/n339.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 공주대학교 송초롱 교수님이 "인체 쾌적성 측정을 위한 평가지표 활용법"을 주제로 강연을 하였습니다. 본 강연을 통해 다양한 생리지표와 측정 방법 그리고 인체 쾌적성 간의 관계성을 배울 수 있는 뜻깊은 자리였습니다.
+    en:
+    - Prof. Chorong Song at Kongju National University gave a lecture on "Application of physiological-psychological indicator for measuring human comfort " supported by the BK21 Plus. It was a very useful time that we could learn various physiological indicators, measurement, and their relationships with human comfort.
+  - title: '2022년 전문가 초청 세미나: 전북대 이효진 박사님 (2022.12.23)'
+    images:
+    - /images/news/2022/n340.jpg
+    - /images/news/2022/n341.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 전북대학교 이효진 박사님이 "벽체 표면의 음향 확산계수 결정"을 주제로 강연을 하였습니다. 본 강연을 통해 확산계수의 기본 원리와 측정법의 한계점을 극복하기 위한 향후 연구 방향까지 배울 수 있었습니다.
+    en:
+    - Dr. Hyojin Lee at Jeonbuk National University gave a lecture on "Acoustic Scattering Coefficient Determination for Wall Surface" supported by the BK21 Plus. Throughout the lecture, we could learn not only the basic concepts of scattering coefficients but also future works to overcome the limitations of the measurement methods of scattering coefficients.
+  - title: 2022년 대전-세종-충남 대한건축학회 학술발표대회 참석 (2022.12.09)
+    images:
+    - /images/news/2022/n342.jpg
+    - /images/news/2022/n343.jpg
+    - /images/news/2022/n344.jpg
+    text:
+    - 우리 연구실은 2022년 12월 9일 한밭대학교에서 열린 2022 대전세종충남 대한건축학회 학술발표대회에 참석하였습니다. 이번 학회에서는 학부연구생팀(이상현, 심효원, 윤채현, 김태희)이  "개방형 사무실에서 물소리 사운드마스킹의 음환경 평가 및 인지기능 영향 분석" 논문으로 최우수상을 수상하였습니다. 축하합니다!
+    en:
+    - We attended the Annual Conference of the Architectural Institute of Korea (AIK) of Deajeon-Sejong-Chungnam Chapter, which was held at Hanbat National University, Korea (2022.12.09). Undergraduate students at HAUA Lab made a presentation on "Masking effect of water sounds for enhancing acoustic quality and cognitive performance in open plan offices" and thankfully, they won the best paper award at the conference. Congratulations!
+  - title: 2022년 환경부 음풍경 연구 용역 최종 보고회 (2022.12.08)
+    images:
+    - /images/news/2022/n345.png
+    - /images/news/2022/n346.jpg
+    text:
+    - 2022년 환경부 "음풍경을 활용한 도심 소음 능동적 관리 방안 연구" 용역 최종 보고회를 진행하였습니다. 환경부 생활환경과 소속 담당자 분들과 기술자문위원님들이 참석해주셨습니다. 향후에는 7개월 동안 진행한 연구를 정리하여 최종 보고서를 작성할 예정입니다.
+    en:
+    - We had a final meeting of the project entitled "Urban sound planning based on soundscape approach" with officers in the Ministry of Environment and technical committee members to present the results of our soundscape design research project. Throughout the meeting, we could get not only insightful but also useful comments from the officers and committee members. We will put our effort into preparing the final report of the project.
+  - title: 2022년 한국소음진동공학회 추계 학술발표대회 참석 (2022.11.02-05)
+    images:
+    - /images/news/2022/n347.jpg
+    - /images/news/2022/n348.jpg
+    - /images/news/2022/n349.jpg
+    - /images/news/2022/n350.jpg
+    text:
+    - 우리 연구실은 2022년 11월 26-28일까지 제주에서 열린 2022 추계 소음진동학술발표대회에 참석하였습니다. 홍교수는 한국환경연구원과 환경부가 주최한 소음 건강 포럼에서  "건강 도시를 위한 도시 음풍경 디자인"에 대한 발표를 하였습니다. 김건희 연구원은 텍스트 마이닝 기법을 이용한 음풍경 분석 연구를 그리고 김태희 연구원은 최적 자연소리 마스킹 레벨의 차이역 연구 결과를 각각 발표하였습니다.
+    en:
+    - We attended the Autumn Annual Conference of the Korean Society for Noise and Vibration Engineering, which was held in Jeju, Korea (2022.11.02-05). Prof. Hong presented on the topic of "Soundscape design for healthy cities" at the noise and health forum organized by the Korean Environment Institute and the Ministry of Environment. Goen-Hee Kim and Tae-Hui Kim made presentations on the application of text mining for soundscape evaluation and the difference limen of preferable levels of natural sounds, respectively.
+  - title: 2022년 대한건축학회 추계 학술발표대회 우수발표논문상 (2022.10.26-28)
+    images:
+    - /images/news/2022/n351.jpg
+    text:
+    - 김태희 석사 과정이 대한건축학회 추계학술대회에서 우수 발표논문상(도로고통 소음레벨 변화에 따른 최적 자연소리 마스킹 레벨)을 수상하였습니다. 축하합니다!
+    en:
+    - Tae-Hui Kim, a Master's student, won the best paper presentation award at the Autumn Annual Conference of the Architectural Institute of Korea. Congratulations!
+  - title: 2022년 대한건축학회 추계 학술발표대회 참석 (2022.10.26-28)
+    images:
+    - /images/news/2022/n352.jpg
+    - /images/news/2022/n353.jpg
+    - /images/news/2022/n354.jpg
+    - /images/news/2022/n355.jpg
+    - /images/news/2022/n356.jpg
+    - /images/news/2022/n357.jpg
+    text:
+    - 우리 연구실은 2022년 10월 26-28일까지 제주에서 열린 2022 대한건축학회 추계 학술발표대회에 참석하였습니다. 홍교수는 "생활소음 해결을 위한 주거생활환경 문제해결 기획과제 세미나"의 사회를 맡았습니다. 김건희 연구원과 김태희 연구원은 심상지도와 최적 자연소리 마스킹 레벨 연구 결과를 발표하였습니다.
+    en:
+    - We attended the Autumn Annual Conference of the Architectural Institute of Korea (AIK), which was held in Jeju, Korea (2022.10.26-28). Prof. Hong was charing a seminar on"Research proposals for resolving neighborhood noise issues". Goen-Hee Kim and Tae-Hui Kim made a presentation on mental mapping and ranges of masking levels of natural sounds, respectively.
+  - title: 2022년 24th International Congress on Acoustics 참석 (2022.10.23-25)
+    images:
+    - /images/news/2022/n358.jpg
+    - /images/news/2022/n359.jpg
+    - /images/news/2022/n360.jpg
+    - /images/news/2022/n361.jpg
+    text:
+    - 우리 연구실은 2022년 10월 23-25일까지 경주에서 열린 제24회 국제 음향학술대회(ICA 2022)에 참석하였습니다. 홍교수는 Soundscape of Urban Public Space 세션 좌장을 맡았습니다. 김건희 연구원은 "Mental mapping as a qualitative approach for identifying urban soundscapes"를 주제로 진행 중인 심상지도 프로젝트 결과를 발표하였고, 김태희 연구원은 "Determining preferable levels of natural sounds for enhancing noisy environments"를 주제로 진행하고 있는 연구 프로젝트를 발표하였습니다.
+    en:
+    - 'We attended the 24th International Congress on Acoustics (ICA 2022) which was held in Gyeongju on October 23-25 2022. Prof. Hong was chairing the session: "Soundscape of Urban Public Space". Geon-Hee Kim had a presentation on the theme of "Mental mapping as a qualitative approach for identifying urban sounds," and Tae-Hee Kim made a presentation on "Determining preferred levels of natural sounds for enhancing noise environments."'
+  - title: 2022년 충남대-난양공대 합동 세미나  (2022.10.21)
+    images:
+    - /images/news/2022/n362.jpg
+    - /images/news/2022/n363.jpg
+    - /images/news/2022/n364.jpg
+    - /images/news/2022/n365.jpg
+    - /images/news/2022/n366.jpg
+    - /images/news/2022/n367.jpg
+    - /images/news/2022/n368.jpg
+    text:
+    - 충남대-난양이공대 공동 세미나가 2022년 10월 21일에 충남대에서 개최되었습니다. 난양이공대 신호처리 연구실 Gan Woon-Seng 교수님과 연구실원들은 난양이공대에서 진행되는 스마트시티 음향 센싱 연구와 사운드스케이프 연구에 대해서 발표하였습니다. 충남대에서는 김건희 연구원과 김태희 연구원이 심상지도와 최적 자연소리 마스킹 레벨 연구 결과를 발표하였습니다.
+    en:
+    - The CNU-NTU Joint Seminar was held at Chungnam National University (CNU) on 21 Oct. 2022. Prof. Woon-Seng Gan and his colleagues at Digital Signal Processing Lab at Nanyang Technological University (NTU), Singapore presented their recent research works on soundscape and acoustic sensing projects for smart cities. In our lab, Goen-Hee Kim and Tae-Hui Kim made a presentation on mental mapping and ranges of masking levels of natural sounds, respectively.
+  - title: 2022년 한국소음진동공학회 건축부문회 학술교류회 (2022.09.30)
+    images:
+    - /images/news/2022/n369.jpg
+    - /images/news/2022/n370.jpg
+    - /images/news/2022/n371.jpg
+    - /images/news/2022/n372.jpg
+    - /images/news/2022/n373.jpg
+    text:
+    - 한국소음진동공학회 건축부문회 주최로 건축음향세미나가 서울시립대학교에서 열렸습니다. 본 세미나에는 학계와 산업계의 여러 연구자들이 참석하였습니다. 연구실에서는 김태희 연구원이 젊은 연구자 세션에서 발표하였습니다.
+    en:
+    - The Architectural Acoustic Seminar organized by the Korean Society for Noise and Vibration Engineering was held at the University of Seoul. Acoustic researchers and engineers from Universities and industries joined the seminar and shared their recent research works. and In HAUA Lab, Tae-Hui Kim made a presentation on his research work during the young researcher session.
+  - title: 2022년 VR 청감 실험실 완공 (2022.09.25)
+    images:
+    - /images/news/2022/n374.jpg
+    - /images/news/2022/n375.jpg
+    text:
+    - 학수고대하던 청감 실험실(손텍 시공)이 완공되었습니다. 앞으로 VR 청감실험을 할 수 있는 연구환경이 조성되었습니다. 배경소음 레벨은 15 dBA 정도로 아주 조용한 실험 환경입니다. 실험 공간을 잘 활용해서 재밌고 다양한 연구 프로젝트를 많이 진행 했으면 하는 바람입니다.
+    en:
+    - Finally, the construction of the VR Sound Room has been completed. The chamber was designed and constructed by Sontec. The measured background noise level in the chamber is approximately 15 dBA, which can provide a satisfying experiment environment. We hope that we can conduct interesting and various research projects with the VR Sound Room.
+  - title: 2022년 Artificial Head (HSU, Head Acoustics) 도착 (2022.09.20)
+    images:
+    - /images/news/2022/n376.jpg
+    text:
+    - 드디어 독일 출신 더미 해드(HSU, HEAD Acoustics)가 연구실에 도착했습니다. 새로운 연구실 맴버에게 "해덕구"라는 이름을 지어주었습니다. 앞으로 덕구와 함께 재미있는 연구를 많이 진행 했으면 하는 바람입니다.
+    en:
+    - Finally, the artificial head (HSU, HEAD Acoustics) from Germany arrived at HAUA Lab. We gave the Korean name "HEA Deok-Gu" to the new lab member.  We hope to do a lot of fun and exciting research with Deok-Gu in the future.
+  - title: 2022년 현대자동차 R&D 기술포럼  발표 (2022.09.16)
+    images:
+    - /images/news/2022/n377.png
+    - /images/news/2022/n378.jpg
+    - /images/news/2022/n379.jpg
+    - /images/news/2022/n380.jpg
+    - /images/news/2022/n381.jpg
+    text:
+    - 2022년 현대 자동차에서 주최한 R&D 기술 포럼에 홍주영 교수, 김건희 연구원, 김태희 연구원이 참석하였습니다. 기술 포럼에서 홍주영 교수는 "공간에서의 사용자 경험과 사운드스케이프"를 주제로 발표를 하였습니다. 발표 후에는 다른 초청 발표자 분들과 함께 미래 모빌리티에 필요한 음향 기술의 역할에 대해서 패널 토의 시간을 갖었습니다.
+    en:
+    - We attended the Hyundai Motor R&D Tech Forum in 2022. Prof. Hong presented the theme of "User Experiences and Soundscapes in Spaces" as one of the invited speakers at the Forum. After the presentation sessions, we had a panel discussion with invited acoustic experts about the roles of acoustic technology in future mobility.
+  - title: 2022년 ODEON 기본 교육 및 실내음향 측정 교육 (2022.08.10-11)
+    images:
+    - /images/news/2022/n382.jpg
+    text:
+    - 한국건축음향협회 주관 건축음향시뮬레이션 프로그램 ODEON 기본 교육 및 실내음향 측정 교육이 영산대학교에서 이틀간 진행되었습니다.  영산대 김용희 교수님께서 ODEON 기본기능과 실내음향 디자인 및 측정에 대한 기본적인 교육을 해주셨습니다. 충남대에서는 김건희, 김태희 연구원이 참석하였습니다.
+    en:
+    - The 1st ODEON Basic Course and Room Acoustic Measurement Course were held at Youngsan University on 10-11 August 2022, which was supported by the Architectural Acoustic Association of Korea. Prof. YH Kim gave lectures on basic knowledge of the ODEON simulation software and room acoustic measurements. In our lab, GH Kim and  TH Kim attended the course.
+  - title: 2022년 환경부 음풍경 연구 용역 중간 보고회 (2022.07.25)
+    images:
+    - /images/news/2022/n383.jpg
+    - /images/news/2022/n384.jpg
+    - /images/news/2022/n385.jpg
+    text:
+    - 2022년 환경부 "음풍경을 활용한 도심 소음 능동적 관리 방안 연구" 용역 중간 보고회를 진행하였습니다. 환경부 생활환경과 소속 담당자 분들과 기술자문위원님들이 참석해주셨습니다. 향후에는 음풍경 디자인 사례를 정리하고 체계화하는 부분에 많은 노력을 기울일 예정입니다.
+    en:
+    - We had a mid-term meeting with officers in the Ministry of Environment and technical committee members to share the progress of our soundscape research project. Afterward, we will put more effort into systemically consolidating the soundscape design practices and intervention.
+  - title: 2022년 우수신진연구-최초혁신실험실 선정
+    images:
+    - /images/news/2022/n386.png
+    text: []
+  - title: 2022년 한국연구재단 우수신진연구-최초혁신실험실 사업에 선정되었습니다. 본 과제를 통해 연구에 필요한 장비와 실험실을 구축할 계획입니다.
+    text:
+    - HAUA Lab won a New Innovative Lab Supporting Grant funded by Korean National Research Foundation. Based on the Grant, we will purchase acoustic devices and build lab facilities and for our research.
+  - title: '2022년 전문가 초청 세미나: VWL 김승범 소장님 (2022.06.28)'
+    images:
+    - /images/news/2022/n387.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 VWL Inc. 김승범 소장님이 "공간 데이터 시각화 유형"을 주제로 강연을 하였습니다. 본 강연을 통해 복잡한 데이터에 규칙을 부여해서 명료한 시각화 정보를 얻는 것이 데이터 시각화 기법의 중요한 키라는 것을 다시금 생각하게 되었습니다.
+    en:
+    - Dr. Seungbum Kim gave a lecture on "Types of Spatial Data Visualization" supported by the BK21 Plus. The lecture introduced his recent spatial data visualization projects and methods. We learned that the key to data visualizations is to translate complicated data into visual contexts for clearly identifying patterns, trends, and insights from the data.
+  - title: '2022년 전문가 초청 세미나: 나라여자대학교 허재영 교수님 (2022.06.24)'
+    images:
+    - /images/news/2022/n388.jpg
+    text:
+    - BK21 Plus 전문가 초청 세미나에서 나라여자 대학교 허재영 교수님이 "환경 심리와 캡션 평가법"을 주제로 강연을 하였습니다. 재미있고 영감을 주는 연구 프로젝트들을 소개해주는 뜻깊은 자리였습니다.
+    en:
+    - Prof. Jaeyoung Heo gave a lecture on "Environmental Psychology and Caption Evaluation Method" in the BK21 Plus Seminar. The lecture introduced interesting and inspiring research projects and methods, which will be helpful for our soundscape research projects at HAUA Lab.
+  - title: '2022년 10회 건축음향워크샵: 소진학회 부분위 전문가 세미나 (2022.06.23)'
+    images:
+    - /images/news/2022/n389.jpg
+    text:
+    - 제 10회 건축음향세미나가 전남대학교에서 열렸습니다. HAUA 연구실에서는 김태희, 김건희 연구원이 참석하여 젊은 연구자 세션에서 발표하였습니다.
+    en:
+    - The 10th Architectural Acoustic Seminar was held at Chonnam National University, Gwangju. Tae-Hui Kim and Geon-Hee Kim attended the seminar and made a presentation on their recent works in HAUA Lab.
+  - title: 2022년 한국소음진동공학회 춘계 학술대회 김태희 석사과정 발표
+    images:
+    - /images/news/2022/n390.jpg
+    - /images/news/2022/n391.jpg
+    - /images/news/2022/n392.jpg
+    text:
+    - 김태희 석사과정은 2022년 춘계 대한건축학회 학술대회에서 "도시소음 마스킹을 위한 VR 기반 최적 자연소리 레벨 평가"를 주제로 발표를 하였습니다.
+    en:
+    - Tae-Hui Kim (Master's student) made a presentation on "Optimal level assessment of natural sound for masking traffic noises based on virtual reality" at the Spring Annual Conference of the Korean Society for Noise and Vibration Engineering (KSNVE)
+  - title: 2022년 한국소음진동공학회 춘계 학술대회 김건희 석사과정 발표
+    images:
+    - /images/news/2022/n393.png
+    - /images/news/2022/n394.jpg
+    - /images/news/2022/n395.jpg
+    text:
+    - 김건희 석사과정은 2022년 춘계 대한건축학회 학술대회에서 "심상지도를 활용한 사운드스케이프 평가"를 주제로 발표를 하였습니다.
+    en:
+    - Geon-Hee Kim (Master's student) made a presentation on "Evaluation of soundscapes using a mental mapping method" at the Spring Annual Conference of the Korean Society for Noise and Vibration Engineering (KSNVE)
+  - title: 2022년 한국소음진동공학회 춘계 학술대회 참석 (2022.05.25-27)
+    images:
+    - /images/news/2022/n396.jpg
+    - /images/news/2022/n397.jpg
+    - /images/news/2022/n398.jpg
+    text:
+    - 홍주영 교수는 창원 컨벤션센터에서 열린 2022년 춘계 대한건축학회 학술대회(2022.05.25-27)에 참석하였습니다. 홍 교수는 사운드스케이프 기획 세션 좌정을 맡았으며,  "도시 공공공간 사운드스케이프 설계"를 주제로 발표를 하였습니다.
+    en:
+    - Prof. Jooyoung Hong attended the Spring Annual Conference of the Korean Society for Noise and Vibration Engineering (KSNVE), which was held in Changwon, Korea (2022.05.25-27). Prof. Hong was charing the special issue of soundscape and made a presentation on "Soundscape design in urban public spaces".
+  - title: 2022년 환경부 음풍경 연구 용역 (2022.04-2022.12)
+    images:
+    - /images/news/2022/n399.png
+    text:
+    - 2022년 환경부 "음풍경을 활용한 도심 소음 능동적 관리 방안 연구" 용역을 수주하였습니다. 본 연구 용역 과제의 연구 목표는 국내외 음풍경 연구 및 디자인 사례 조사를 바탕으로, 국내 도시재생사업 내에서 음풍경 기법을 활용한  디자인 가이드라인을 제안하는 것입니다.
+    en:
+    - HAUA Lab launched a research project funded by the Ministry of Environment, Korea. The project aims to conduct literature reviews on recent soundscape studies and case studies on soundscape designs in order to suggest soundscape design guidelines for urban revitalization projects.
+  - title: 2022년 춘계 대한건축학회 학술대회 발표 (2022.04.28-29)
+    images:
+    - /images/news/2022/n400.jpg
+    - /images/news/2022/n401.jpg
+    text:
+    - 홍주영 교수는 서울 더케이호텔에서 열린 2022년 춘계 대한건축학회 학술대회(2022.04.28-29)에 참석하였습니다. 홍 교수는 [자연음을 이용한 도로교통소음 마스킹 효과의 정량적 평가]을 주제로 환경분과 세션에서 발표를 하였습니다.
+    en:
+    - Prof. Jooyoung Hong attended the Spring Annual Conference of the Architectural Institute of Korea (AIK), which was held in Seoul, Korea (2022.04.28-29). Prof. Hong made a presentation on "Quantitative analysis of effects of augmenting natural sounds for masking traffic noises".
+  - title: 영국 리버풀 대학교 이평직 교수님 방문 (2022.04.22)
+    images:
+    - /images/news/2022/n402.jpg
+    text:
+    - 리버풀 대학교 이평직 교수님께서 연구실로 방문해 주셨습니다. 생체신호 측정 연구에 관한 재미있고 유익한 조언을 많이 해주셨습니다.  다음에는 국제 학회에서 만나뵈었으면 합니다!.
+    en:
+    - Prof. Pyoung Jik Lee at the University of Liverpool, the UK visited HAUA Lab. Prof. Lee shared interesting and insightful experiences on psycho-physiological assessments. We look forward to meeting Prof. Lee at international conferences in the future!
+  - title: 2022년 한국연구재단 우수신진연구사업 선정 (2022-2027)
+    images:
+    - /images/news/2022/n403.png
+    text:
+    - 2022년 한국연구재단 우수신진연구사업에 선정되었습니다. 본 과제의 연구 목표는 확장현실 기술과 감성·생체신호 평가를 이용한 사운드스케이프 디자인 방법과 음환경 쾌적도 지표를 개발하는 것입니다.
+    en:
+    - HAUA Lab won a Young Researcher Grant funded by Korean National Research Foundation. The project aims to explore AI-driven soundscape design methods and soundscape quality indices using Extended-Reality technology and psycho-physiological assessment.
+  - title: 2022년 대학원 석사과정 연구원 입학 (2022.03.02)
+    images:
+    - /images/news/2022/n404.png
+    text:
+    - 2022년 김건희, 김태희, 박소라 연구원이 HAUA Lab 석사 과정으로 입학하였습니다. 연구원 모두 학위 과정 동안 좋은 연구자로 성장할 수 있는 의미있는 시간을 보냈으면 합니다.
+    en:
+    - In 2022, three master's students (Geon Hee Kim, Tae Hee Kim, and Sora Park) joined our lab. We hope that they have a meaningful and fruitful time during their degree program in order to become good researchers.
+  - title: 2022년 1회 건축음향 최신 연구 동향 및 주제 공유 학술 교류회 (2022.02.18)
+    images:
+    - /images/news/2022/n405.png
+    - /images/news/2022/n406.jpg
+    - /images/news/2022/n407.jpg
+    - /images/news/2022/n408.jpg
+    text:
+    - 2022년 첫 번째 "건축음향 최신 연구 동향 및 주제 공유 학술 교류회"가 충남대학교에서 2022.02.18일에 진행되었습니다. 이번 학술 교류회에는 전남대학교 건축음향 연구실(류종관 교수님), 영산대학교 스마트도시녹색음향 연구실(김용희 교수님), 강남대학교 건축음향 연구실 (이성찬 교수님)이 참석하여 최근 진행하고 있는 연구 프로젝트를 발표하였습니다. 충남대학교 HAUA 연구실에서는 김건희 석사과정과 김태희 석사과정이 본인 소개와 관심 연구분야를 간략하게 소개하였습니다.
+    en:
+    - The first Architectural Acoustics Research Seminar was held on February 18, 2022 at Chungnam National University. Architectural Acoustics Labs at Chonnam National University (led by Prof. JK Ryu), Youngsan University (led by Prof. YH Kim), and Gangnam University (Prof. SC Lee) participated in this seminar and presented their recent research projects. As HAUA lab members,  GH Kim and TH Kim introduced themselves and their research interests.
+- year: 2021
+  items:
+  - title: 2021년 대한건축학회 대전세종충남지회 학술대회 참석 (2021.12.03)
+    images:
+    - /images/news/2021/n409.jpg
+    - /images/news/2021/n410.png
+    text:
+    - HAUA 연구실 학부 연구생들(이찬, 조재희, 고정현, 김수빈, 이승준)이 대한 건축학회 대전-세종-충남지회 학술대회에서 "코로나 시대 가림막이 교실 내 음성 명료도에 미치는 영향"을 주제로 발표를 하였으며, 감사하게도 논문 우수상을 수상하였습니다. 축하합니다!
+    en:
+    - Undergraduate students at HAUA Lab made a presentation on "Effects of partitions on speech intelligibility in a classroom in the COVID-19 pandemic" at the Annual Conference of the Architectural Institute of Korea (Daejeon-Sejong-Chungnam Chapter), and thankfully, they won an excellent paper award at the conference. Congratulations!
+  - title: 2021년 한국소음진동공학회 추계 학술대회 참석 (2021.11.24-27)
+    images:
+    - /images/news/2021/n411.jpg
+    text:
+    - 홍주영 교수는 제주 라마다호텔에서 열린 2021년 추계 소음진동공학회 학술대회(2021.11.24-27)에 참석하였습니다. 홍 교수는 "증강현실 기술 기반 자연소리를 이용한 사운드스케이프 디자인"을 주제로 유망신진과학자 세션에서 발표를 하였습니다.
+    en:
+    - Prof. Jooyoung Hong attended the Autumn Annual Conference of the Korean Society for Noise and Vibration Engineering (KSNVE), which was held in Jeju, Korea (2021.11.24-27). Prof. Hong made a presentation on "Soundscape intervention design by natural sounds augmentation based on augmented reality technology".
+  - title: Euronoise 2021 참석 (2021.10.25-27)
+    images:
+    - /images/news/2021/n412.jpg
+    text:
+    - 홍주영 교수는 온라인 국제 학회로 진행된 Euronoise 2021(2021.10.25-27)에 참석하였습니다. 홍 교수는 "Perceptual Assessment of Operation Noises of Equipment on Construction Sites"를 주제로 현장 공사장 소음 분류 방법에 대해서 발표하였습니다.
+    en:
+    - Prof. Jooyoung Hong attended Euronoise 2021, which was held in Madeira, Portugal (2021.10.25-27), taking place only online event due to Covid 19 pandemic. Prof. Hong gave a presentation titled  "Perceptual Assessment of Operation Noises of Equipment on Construction Sites".
+  - title: 2021년 대한건축학회  추계 학술대회 참석 (2021.10.25-26)
+    images:
+    - /images/news/2021/n413.jpg
+    text:
+    - 홍주영 교수는 여수 엑스포에서 열린 2021년 대한건축학회 추계 학술대회(2021.10.27-30)에 참석하였습니다. 본 학회에서 홍주영 교수는 환경설비3 세션 좌장을 맡았습니다.
+    en:
+    - Prof. Jooyoung Hong attended the Autumn Annual Conference of the Architectural Institute of Korea (AIK), which was held in Yeosu, Korea (2021.10.27-30). Prof. Hong was chairing Building Service Session 3 during the AIK conference.
+  - title: 한국환경연구원 전문가 세미나 참석 (2021.10.07)
+    images:
+    - /images/news/2021/n414.jpg
+    - /images/news/2021/n415.jpg
+    text:
+    - 홍주영 교수는 한국환경연구원(KEI)에서 진행된 전문가 초청 세미나에서 [사운드스케이프 패러다임]을 주제로 발표를 하였습니다. 향후 도시 환경 디자인에 있어서 단순히 소음 관리가 아닌 도시 음환경 디자인에 초점을 맞춰야 한다는 인식의 중요성을 공감하는 자리였습니다.
+    en:
+    - 'Prof. Jooyoung Hong made a talk on "Soundscape Paradigm: From Theory to Practice" at Korea Environment Institute (KEI). It was a meaningful time to share the new paradigm of soundscape design beyond the conventional noise control approach for sustainable urban environmental planning.'
+  - title: 메타버스 시대의 건축환경 연구 세미나 참석 (2021.08.27)
+    images:
+    - /images/news/2021/n416.jpg
+    - /images/news/2021/n417.png
+    text:
+    - 홍주영 교수는 영산대학교에서 진행된 "메타버스 시대의 건축환경 융합연구" 세미나에 참석하였습니다. 전남대학교, 영산대학교, 나라여자대학교, 조선기자재 연구원 그리고 주식회사 알텍에서 현재 진행 중인 건축 환경 연구 과제를 발표하였습니다. 본 세미나에서 홍주영 교수는 최근 진행 중인 "건설 공사장 소음의 청감적 분석" 연구 주제로 발표하였습니니다.
+    en:
+    - Prof. Jooyoung Hong attended a seminar on [Architectural Environment Research for Metaverse]. Professors at Chonnam National University, Youngsan University, and Nara Women's University also participated in the seminar. In the seminar, Prof. Hong made a presentation on "Perceptual assessment of construction noises".
+  - title: NTU-UCL 사운드스케이프 리서치 세미나 참석 (2021.07.22)
+    images:
+    - /images/news/2021/n418.jpg
+    text:
+    - 홍주영 교수는 싱가포르 난양이공대(NTU)와 영국의 유니버시티 칼리지 런던(UCL)에서 주최한 사운드스케이프 세미나에 참석하였습니다. 세미나에서는 최근 싱가포르와 영국에서 진행되는 최신 사운드스케이프 연구 성과를 서로 공유하고 토의하는 시간을 가졌습니다.
+    en:
+    - Prof. Jooyoung Hong attended Nanyang Technological University(NTU)-University College London (UCL) Virtual Seminar on Soundscape Research as a collaborator. During the seminar, we shared ongoing soundscape research projects in Singapore and the UK.
+  - title: '한국도시설계학회 미래도시연구 세미나: 사운드스케이프 디자인 (2021.05.18)'
+    images:
+    - /images/news/2021/n419.png
+    text:
+    - 홍주영 교수는 한국도시설계학회 미래도시 연구회에서 주최하는 정기 세미나에서 "Soundscape as a new paradigm of urban planning"을 주제로 발표를 하였습니다.
+    en:
+    - Prof. Jooyoung Hong gave a talk on "Soundscape as a new paradigm of urban planning" in the monthly seminar organized by the Urban Design Institute of Korea.
+  - title: '2021년 대한건축학회 춘계학술대회: 건축환경 설계기준 및 개정방안 세미나 발표 (2021.04.21)'
+    images:
+    - /images/news/2021/n420.jpg
+    text:
+    - 홍주영 교수는 2021년 대한건축학회 춘계학술대회에서 진행된 [건축음향 설계기준 및 개정방안 특별 세미나]에서 "도시 사운드스케이프 평가 및 디자인"을 주제로 발표를 하였습니다.
+    en:
+    - Prof. Jooyoung Hong made a presentation on "Soundscape Evaluation and Design" in the Special seminar on Architectural Acoustic Design Standards and its Amendment organized by the Architectural Institute of Korea.
+- year: 2020
+  items:
+  - title: 미국음향학회 아시아 지부 사운드스케이프 세미나 초청 발표 (2020.09.24)
+    images:
+    - /images/news/2020/n421.png
+    text:
+    - '홍주영 교수는 2020년 미국음향학회 동아시아 지부 주최로 열린"Soundscape in Action" 세미나에 연사로 초청되어 "자연소리를 이용한 사운드스케이프 디자인 접근법: Augmenting urban soundscape design approach using natural sounds"을 주제로 발표를 하였습니다.'
+    en:
+    - Prof. Jooyoung Hong was invited to speak on "Augmenting urban soundscape design approach using natural sounds" at the Action Webinar Series organized by the East and South East Asia Chapter, Acoustical Society of America.
+  - title: Internoise 2020, Seoul, Korea 사운드스케이프 세션 오거나이져 (2020.08.23-26)
+    images:
+    - /images/news/2020/n422.png
+    text:
+    - 홍주영 교수는 국제 음향학회 Internoise 2020에서 사운드스케이프 세션 오너나이져를 맡아 이탈리아 나폴리 대학교 Luigi Maffei 교수, 영국 유니버시티 칼리지 런던 Jian Kang 교수와 함께 사운드스케이프 세션 구성과 좌장을 맡았습니다.
+    en:
+    - 'Prof. Jooyoung Hong organized the soundscape sessions at InterNoise 2020, Seoul, Korea together with Prof. Luigi Maffei (Università degli Studi della Campania: Aversa, Campania, Italy) and Prof. Jian Kang (University College London, UK).'
+  - title: 싱가포르 도시 환경 소음 세미나 초청 발표 (2020.08.19)
+    images:
+    - /images/news/2020/n423.jpg
+    text:
+    - '홍주영 교수는 싱가포르 난양이공대와 HDB 주최로 열린 도시환경소음 세미나 시리즈에 강연자로 초청되어 "조용함 너머의 사운드스케이프 디자인 (Soundscape Design: Beyond Quietness)"을 주제로 발표 하였습니다.'
+    en:
+    - 'Prof. Jooyoung Hong was invited to talk on "Soundscape Design: Beyond Quietness" at Urban Noise Webinar Series, Digitalisation of Urban Noise Sensing, Noise Control, and Soundscape Technologies. These webinar series were organized by Nanyang Technological University (NTU) and the Housing Development Board (HDB) of Singapore.'

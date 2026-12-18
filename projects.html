@@ -1,0 +1,13 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+---
+{% for g in site.data.projects %}
+<section class="project-group">
+  <h2 class="big-title">{{ g.title }}</h2>
+  <ul class="project-list">
+    {% for p in g.items %}<li><b>{{ p.title }}</b><p>{{ p.info }}</p></li>{% endfor %}
+  </ul>
+</section>
+{% endfor %}

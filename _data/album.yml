@@ -1,0 +1,685 @@
+# 앨범. 사진을 images/album/연도/ 에 올리고, 해당 연도 photos 맨 위에 file 과 caption 두 줄을 추가하세요.
+
+- year: 2026
+  theme: 기획
+  photos:
+  - file: /images/album/2026/2026-001.jpg
+    caption: 2026 한국생활환경학회 추계 학술발표대회 (2026.12.11)
+  - file: /images/album/2026/2026-002.jpg
+    caption: 2026 대한건축학회 대세충 지회 학술발표대회(2026.12.10)
+  - file: /images/album/2026/2026-003.jpg
+    caption: 2026 박사학위 2차 발표 후 기념 사진 (2026.11.30)
+  - file: /images/album/2026/2026-004.jpg
+    caption: 2026 석박사 학위 발표 후 기념 사진 (2026.11.10)
+  - file: /images/album/2026/2026-005.jpg
+    caption: 2026 한-일 도시 건축환경 연구 교류회 (2026.10.22)
+  - file: /images/album/2026/2026-006.jpg
+    caption: 2026 한-일 도시 건축환경 연구 교류회 (2026.10.22)
+  - file: /images/album/2026/2026-007.jpg
+    caption: 2026 ISAIA 국제학술대회 발표 (2026.10.21)
+  - file: /images/album/2026/2026-008.jpg
+    caption: 2026 ISAIA 국제학술대회 발표 (2026.10.21)
+  - file: /images/album/2026/2026-009.jpg
+    caption: 2026 WISET 여대학원생 지원 발표 (2026.10.17)
+  - file: /images/album/2026/2026-010.jpg
+    caption: 2026 WISET 여대학원생 지원 발표 (2026.10.17)
+  - file: /images/album/2026/2026-011.jpg
+    caption: 2026 층간소음 페르소나 워크샵 (2026.09.21)
+  - file: /images/album/2026/2026-012.jpg
+    caption: 2026 층간소음 페르소나 워크샵 (2026.09.21)
+  - file: /images/album/2026/2026-013.jpg
+    caption: 2026 ARU 점심식사 (2026.09.21)
+  - file: /images/album/2026/2026-014.jpg
+    caption: 2026 건기원 박사님들과 저녁식사 (2026.09.19)
+  - file: /images/album/2026/2026-015.png
+    caption: 2026 김건희 박사과정 예비발표 (2026.08.31)
+  - file: /images/album/2026/2026-016.jpg
+    caption: 2026 김건희 박사과정 예비발표 (2026.08.31)
+  - file: /images/album/2026/2026-017.jpg
+    caption: 2026 3MT Competition (2026.08.14)
+  - file: /images/album/2026/2026-018.jpg
+    caption: 2026 EKC 2026 툴루즈 (2026.07.20-23)
+  - file: /images/album/2026/2026-019.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-020.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-021.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-022.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-023.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-024.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-025.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-026.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-027.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-028.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-029.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-030.jpg
+    caption: 2026 ICSV32 이스탄불 (2026.07.05-09)
+  - file: /images/album/2026/2026-031.jpg
+    caption: 2026 이병권 박사님 AI 소음 지도 특강 (2026.06.24)
+  - file: /images/album/2026/2026-032.jpg
+    caption: 2026 이병권 박사님 AI 소음 지도 특강 (2026.06.18)
+  - file: /images/album/2026/2026-033.jpg
+    caption: 2026 London Brick Lane Jamme Masjid 음향 측정 (2026.06.04)
+  - file: /images/album/2026/2026-034.jpg
+    caption: 2026 London Brick Lane Jamme Masjid 음향 측정 (2026.06.04)
+  - file: /images/album/2026/2026-035.jpg
+    caption: 2026 한국음향학회 춘계학술대회 (2026.05.20-22)
+  - file: /images/album/2026/2026-036.jpg
+    caption: 2026 한국음향학회 춘계학술대회 (2026.05.20-22)
+  - file: /images/album/2026/2026-037.jpg
+    caption: 2026 한국생활환경학회 춘계학술대회 (2026.05.22)
+  - file: /images/album/2026/2026-038.jpg
+    caption: Surprise for Teacher's Day from Daejeon (2026.05.15)
+  - file: /images/album/2026/2026-039.jpg
+    caption: 소진학회 건축부문회 KCC 중앙연구소 견학 (2026.04.24)
+  - file: /images/album/2026/2026-040.jpg
+    caption: 소진학회 건축부문회 KCC 중앙연구소 견학 (2026.04.24)
+  - file: /images/album/2026/2026-041.jpg
+    caption: 유성천 벚꽃 산책 (2026.04.03)
+  - file: /images/album/2026/2026-042.jpg
+    caption: 유성천 벚꽃 산책 (2026.04.03)
+  - file: /images/album/2026/2026-043.jpg
+    caption: 유성천 벚꽃 산책 (2026.04.03)
+  - file: /images/album/2026/2026-044.jpg
+    caption: 유성천 벚꽃 산책 (2026.04.03)
+  - file: /images/album/2026/2026-045.jpg
+    caption: 유성천 벚꽃 산책 (2026.04.03)
+  - file: /images/album/2026/2026-046.jpg
+    caption: 유성천 벚꽃 산책 (2026.04.03)
+  - file: /images/album/2026/2026-047.jpg
+    caption: 2026 문완기 석사 졸업식 (2026.02.25)
+  - file: /images/album/2026/2026-048.jpg
+    caption: 2026 문완기 석사 졸업식 (2026.02.25)
+  - file: /images/album/2026/2026-049.jpg
+    caption: 문완기 석사 졸업 감사패 (2026.02.10)
+  - file: /images/album/2026/2026-050.jpg
+    caption: 연구실 화초 이양식 (2026.02.10)
+  - file: /images/album/2026/2026-051.jpg
+    caption: 문완기 석사 졸업 논문 (2026.02.10)
+  - file: /images/album/2026/2026-052.jpg
+    caption: 문완기 석사 졸업 논문 (2026.02.10)
+  - file: /images/album/2026/2026-053.jpg
+    caption: 이병권 박사님 세미나  (2026.01.19)
+  - file: /images/album/2026/2026-054.jpg
+    caption: 건축환경 연구세미나  (2026.01.20)
+- year: 2025
+  theme: 성장
+  photos:
+  - file: /images/album/2025/2025-001.jpg
+    caption: 2025 연구실 송년회 (2025.12.26)
+  - file: /images/album/2025/2025-002.jpg
+    caption: 2025 연구실 송년회 (2025.12.26)
+  - file: /images/album/2025/2025-003.jpg
+    caption: 2025 지승열 교수님 세미나 (2025.12.17)
+  - file: /images/album/2025/2025-004.jpg
+    caption: 2025 지승열 교수님 세미나 (2025.12.17)
+  - file: /images/album/2025/2025-005.jpg
+    caption: 2025 강남대학교 음풍경 세미나 (2025.12.15)
+  - file: /images/album/2025/2025-006.jpg
+    caption: 2025 강남대학교 음풍경 세미나 (2025.12.15)
+  - file: /images/album/2025/2025-007.jpg
+    caption: 2025 한국생활환경학회 가천대 추계학술대회 (2025.12.05)
+  - file: /images/album/2025/2025-008.jpg
+    caption: 2025 한국생활환경학회 자이갤러리 견학 (2025.12.05)
+  - file: /images/album/2025/2025-009.jpg
+    caption: 2025 한국생활환경학회 자이갤러리 견학 (2025.12.05)
+  - file: /images/album/2025/2025-010.jpg
+    caption: 2025 한국생활환경학회 자이갤러리 견학 (2025.12.05)
+  - file: /images/album/2025/2025-011.jpg
+    caption: 2025 한국소음진동공학회 경주 추계학술대회 (2025.11.26-28)
+  - file: /images/album/2025/2025-012.jpg
+    caption: 2025 한국소음진동공학회 경주 추계학술대회 (2025.11.26-28)
+  - file: /images/album/2025/2025-013.jpg
+    caption: 2025 한국소음진동공학회 경주 추계학술대회 (2025.11.26-28)
+  - file: /images/album/2025/2025-014.jpg
+    caption: 2025 한국소음진동공학회 경주 추계학술대회 (2025.11.26-28)
+  - file: /images/album/2025/2025-015.jpg
+    caption: 2025 한국소음진동공학회 경주 추계학술대회 (2025.11.26-28)
+  - file: /images/album/2025/2025-016.jpg
+    caption: 2025 한국소음진동공학회 경주 추계학술대회 (2025.11.26-28)
+  - file: /images/album/2025/2025-017.jpg
+    caption: 2025 한국음향학회 여수 추계학술대회 (2025.11.20-21)
+  - file: /images/album/2025/2025-018.jpg
+    caption: 2025 한국음향학회 여수 추계학술대회 (2025.11.20-21)
+  - file: /images/album/2025/2025-019.jpg
+    caption: 2025 한국건축친환경설비학회 청주 학술대회 (2025.11.14)
+  - file: /images/album/2025/2025-020.jpg
+    caption: 2025 한국건축친환경설비학회 청주 학술대회 (2025.11.14)
+  - file: /images/album/2025/2025-021.jpg
+    caption: 2025 김호준 차장님 오데온 특강 (2025.11.04)
+  - file: /images/album/2025/2025-022.jpg
+    caption: 2025 부울경지회 대한설비학회 참석후 (2025.10.31)
+  - file: /images/album/2025/2025-023.jpg
+    caption: 2025 문성우 소장님 특강 (2025.10.27)
+  - file: /images/album/2025/2025-024.jpg
+    caption: 2025 문성우 소장님 특강 (2025.10.27)
+  - file: /images/album/2025/2025-025.jpg
+    caption: 2025 말라야 대학 Prof. Nazli 방문 (2025.10.21)
+  - file: /images/album/2025/2025-026.jpg
+    caption: 2025 말라야 대학 Prof. Nazli 방문 (2025.10.21)
+  - file: /images/album/2025/2025-027.jpg
+    caption: 2025 부산 콘서트홀 견학 (2025.10.20)
+  - file: /images/album/2025/2025-028.jpg
+    caption: 2025 부산 콘서트홀 견학 (2025.10.20)
+  - file: /images/album/2025/2025-029.jpg
+    caption: 2025 KOMERI 견학 (2025.10.20)
+  - file: /images/album/2025/2025-030.jpg
+    caption: 2025 KOMERI 견학 (2025.10.20)
+  - file: /images/album/2025/2025-031.jpg
+    caption: 2025 HAUA 연구실 해질녘 풍경 (2025.09.18)
+  - file: /images/album/2025/2025-032.jpg
+    caption: 2025 HAUA 연구실 해질녘 풍경 (2025.09.18)
+  - file: /images/album/2025/2025-033.jpg
+    caption: 2025 대한민국 건축환경 60년사 출간 기념회 (2025.09.12)
+  - file: /images/album/2025/2025-034.jpg
+    caption: 2025 대한민국 건축환경 60년사 출간 기념회 (2025.09.12)
+  - file: /images/album/2025/2025-035.jpg
+    caption: 2025 새로운 연구실 사물함 설치 (2025.09.11)
+  - file: /images/album/2025/2025-036.jpg
+    caption: 2025 새로운 연구실 사물함 설치 (2025.09.11)
+  - file: /images/album/2025/2025-037.jpg
+    caption: 2025 새로운 연구실 타공 파티션 설치 (2025.09.10)
+  - file: /images/album/2025/2025-038.jpg
+    caption: 2025 문완기 연구원 송별 점심 회식 (2025.08.27)
+  - file: /images/album/2025/2025-039.jpg
+    caption: 2025 후반기 졸업식 (2025.08.25)
+  - file: /images/album/2025/2025-040.jpg
+    caption: 2025 후반기 졸업식 (2025.08.25)
+  - file: /images/album/2025/2025-041.jpg
+    caption: 2025 후반기 졸업식 (2025.08.25)
+  - file: /images/album/2025/2025-042.jpg
+    caption: 2025 후반기 졸업식 (2025.08.25)
+  - file: /images/album/2025/2025-043.jpg
+    caption: 한국환경연구원 박태호 박사님 세미나 (2025.08.04)
+  - file: /images/album/2025/2025-044.jpg
+    caption: 한국환경연구원 박태호 박사님 세미나 (2025.08.04)
+  - file: /images/album/2025/2025-045.jpg
+    caption: 서울대학교 김영선 교수님 세미나 (2025.07.31)
+  - file: /images/album/2025/2025-046.jpg
+    caption: 서울대학교 김영선 교수님 세미나 (2025.07.31)
+  - file: /images/album/2025/2025-047.jpg
+    caption: 강남대 건축음향연구실 방문 (2025.07.10)
+  - file: /images/album/2025/2025-048.jpg
+    caption: 강남대 건축음향연구실 방문 (2025.07.10)
+  - file: /images/album/2025/2025-049.jpg
+    caption: 삼성 고요안 랩 방문 (2025-07.10)
+  - file: /images/album/2025/2025-050.jpg
+    caption: 대우건설기술연구소 (2025.07.10)
+  - file: /images/album/2025/2025-051.jpg
+    caption: ICSV31 송도 (2025.07.07-10)
+  - file: /images/album/2025/2025-052.jpg
+    caption: ICSV31 송도 (2025.07.07-10)
+  - file: /images/album/2025/2025-053.jpg
+    caption: ICSV31 송도 (2025.07.07-10)
+  - file: /images/album/2025/2025-054.jpg
+    caption: ICSV31 송도 (2025.07.07-10)
+  - file: /images/album/2025/2025-055.jpg
+    caption: ICSV31 송도 (2025.07.07-10)
+  - file: /images/album/2025/2025-056.jpg
+    caption: ICSV31 송도 (2025.07.07-10)
+  - file: /images/album/2025/2025-057.jpg
+    caption: 스페인 말라가 건축음향연구자 모임 (2025.06.26)
+  - file: /images/album/2025/2025-058.jpg
+    caption: Euronoise 2025, Malaga, Spain (2025.06.23-27)
+  - file: /images/album/2025/2025-059.jpg
+    caption: Euronoise 2025, Malaga, Spain (2025.06.23-27)
+  - file: /images/album/2025/2025-060.jpg
+    caption: Euronoise 2025, Malaga, Spain (2025.06.23-27)
+  - file: /images/album/2025/2025-061.jpg
+    caption: Euronoise 2025, Malaga, Spain (2025.06.23-27)
+  - file: /images/album/2025/2025-062.jpg
+    caption: Euronoise 2025, Malaga, Spain (2025.06.23-27)
+  - file: /images/album/2025/2025-063.jpg
+    caption: Euronoise 2025, Malaga, Spain (2025.06.23-27)
+  - file: /images/album/2025/2025-064.jpg
+    caption: 스페인 말라가 도착 (2025.06.20-27)
+  - file: /images/album/2025/2025-065.jpg
+    caption: 스페인 그라나다 알함브라 (2025.06.20-27)
+  - file: /images/album/2025/2025-066.jpg
+    caption: 스페인 그라나다 알함브라 (2025.06.20-27)
+  - file: /images/album/2025/2025-067.jpg
+    caption: 스페인 그라나다 대성당 (2025.06.20-27)
+  - file: /images/album/2025/2025-068.jpg
+    caption: 스페인 그라나다 알함브라 (2025.06.20-27)
+  - file: /images/album/2025/2025-069.jpg
+    caption: 진안고원 치유원 음풍경 답사 (2025.05.28)
+  - file: /images/album/2025/2025-070.jpg
+    caption: 진안고원 치유원 음풍경 답사 (2025.05.28)
+  - file: /images/album/2025/2025-071.jpg
+    caption: Teacher's day 어떤 선물 보다 고마움 (2025.05.26)
+  - file: /images/album/2025/2025-072.jpg
+    caption: 한국소음진동공학회 춘계학술대회 제주공항 (2025.05.23)
+  - file: /images/album/2025/2025-073.jpg
+    caption: 한국소음진동공학회 춘계학술대회 제주 섭지코지 (2025.05.23)
+  - file: /images/album/2025/2025-074.jpg
+    caption: 한국소음진동공학회 춘계학술대회 제주 섭지코지 (2025.05.22)
+  - file: /images/album/2025/2025-075.jpg
+    caption: 한국소음진동공학회 춘계학술대회 제주 섭지코지 (2025.05.21)
+  - file: /images/album/2025/2025-076.jpg
+    caption: 한국소음진동공학회 춘계학술대회 제주 섭지코지 (2025.05.21)
+  - file: /images/album/2025/2025-077.jpg
+    caption: 서울숲 음풍경 측정 (2025.05.17)
+  - file: /images/album/2025/2025-078.jpg
+    caption: 서울숲 음풍경 측정 (2025.05.17)
+  - file: /images/album/2025/2025-079.jpg
+    caption: 부산 콘서트홀 음향 측정 with 영산대 (2025.05.16)
+  - file: /images/album/2025/2025-080.jpg
+    caption: 부산 콘서트홀 음향 측정 with 영산대 (2025.05.16)
+  - file: /images/album/2025/2025-081.jpg
+    caption: Gan Woon-Seng 교수님과 함께  (2025.05.15)
+  - file: /images/album/2025/2025-082.jpg
+    caption: 명동성당 황신부님과 함께 (2025.05.15)
+  - file: /images/album/2025/2025-083.jpg
+    caption: 카페 음풍경 측정 (2025.05.09)
+  - file: /images/album/2025/2025-084.jpg
+    caption: 카페 음풍경 측정 (2025.05.09)
+  - file: /images/album/2025/2025-085.jpg
+    caption: 카페 음풍경 측정 (2025.05.08)
+  - file: /images/album/2025/2025-086.jpg
+    caption: 카페 음풍경 측정 (2025.05.08)
+  - file: /images/album/2025/2025-087.jpg
+    caption: 대한건축학회 서울대 추계학술발표대회 (2025.04.24)
+  - file: /images/album/2025/2025-088.jpg
+    caption: 대한건축학회 서울대 추계학술발표대회 (2025.04.24)
+  - file: /images/album/2025/2025-089.jpg
+    caption: Unite Seoul (2025.04.15)
+  - file: /images/album/2025/2025-090.jpg
+    caption: Unite Seoul (2025.04.15)
+  - file: /images/album/2025/2025-091.jpg
+    caption: 유성천 벚꽃 산책 (2025.04.08)
+  - file: /images/album/2025/2025-092.jpg
+    caption: 유성천 벚꽃 산책 (2025.04.08)
+  - file: /images/album/2025/2025-093.jpg
+    caption: 유성천 벚꽃 산책 (2025.04.08)
+  - file: /images/album/2025/2025-094.jpg
+    caption: 유성천 벚꽃 산책 (2025.04.08)
+  - file: /images/album/2025/2025-095.jpg
+    caption: 유성천 벚꽃 산책 (2025.04.08)
+  - file: /images/album/2025/2025-096.jpg
+    caption: 유성천 벚꽃 산책 (2025.04.08)
+  - file: /images/album/2025/2025-097.jpg
+    caption: 큐슈 산업대학 방문 교류 (2025.03.28)
+  - file: /images/album/2025/2025-098.jpg
+    caption: 큐슈 산업대학 방문 교류 (2025.03.28)
+  - file: /images/album/2025/2025-099.jpg
+    caption: University of Malaya Prof. Nazli Lab 방문 (2025.02.28)
+  - file: /images/album/2025/2025-100.jpg
+    caption: 현대차 연구용역 최종발표회를 마치고 (2025.02.19)
+  - file: /images/album/2025/2025-101.jpg
+    caption: 건축음향워크샵 후 저녁식사 (2025.02.12)
+  - file: /images/album/2025/2025-102.jpg
+    caption: ISO WG54 Online Meeting (2025.01.20)
+- year: 2024
+  theme: 초결
+  photos:
+  - file: /images/album/2024/2024-001.jpg
+    caption: 2024 연구실 송년회 (2024.12.26)
+  - file: /images/album/2024/2024-002.jpg
+    caption: 2024 연구실 송년회 (2024.12.26)
+  - file: /images/album/2024/2024-003.jpg
+    caption: 2024 환경부 음풍경 과제 최종 발표회 후 차 한잔 (2024.12.18)
+  - file: /images/album/2024/2024-004.jpg
+    caption: 2024 환경부 음풍경 과제 최종 발표회 전 (2024.12.18)
+  - file: /images/album/2024/2024-005.jpg
+    caption: 2024 건축음향재료의 원리와 사례 (2024.11.29)
+  - file: /images/album/2024/2024-006.jpg
+    caption: 2024 한국생태환경건축학회 추계학술발표대회 (2024.11.20)
+  - file: /images/album/2024/2024-007.jpg
+    caption: 2024 한국음향학회 추계학술대회 (2024.10.31)
+  - file: /images/album/2024/2024-008.jpg
+    caption: 2024 SUTD Prof. Chong Keng Hua 방문 (2024.10.23)
+  - file: /images/album/2024/2024-009.jpg
+    caption: 2024 대한건축학회 추계학술대회 (2024.10.24)
+  - file: /images/album/2024/2024-010.jpg
+    caption: 2024 대한건축학회 추계학술대회 (2024.10.24)
+  - file: /images/album/2024/2024-011.jpg
+    caption: 2024 김영선 교수님 스튜디오 방문 및 자문 회의 (2024.09.27)
+  - file: /images/album/2024/2024-012.jpg
+    caption: 2024 김영선 교수님 스튜디오 방문 및 자문 회의  (2024.09.27)
+  - file: /images/album/2024/2024-013.jpg
+    caption: 2024 네이버 1784 사옥 답사 (2024.09.27)
+  - file: /images/album/2024/2024-014.jpg
+    caption: 2024 소음진동공학회 건축부문회 세미나 (2024.09.27)
+  - file: /images/album/2024/2024-015.jpg
+    caption: 2024 IEA 2024 제주 학회 산책 (2024.08.27)
+  - file: /images/album/2024/2024-016.jpg
+    caption: 2024 IEA 2024 제주 학회 발표 준비 (2024.08.28)
+  - file: /images/album/2024/2024-017.jpg
+    caption: 2024 Concert-Gebouw 콘서트홀 앞에서 (2024.07.10)
+  - file: /images/album/2024/2024-018.jpg
+    caption: 2024 Concert-Gebouw 콘서트홀 안에서 (2024.07.10)
+  - file: /images/album/2024/2024-019.jpg
+    caption: 2024 암스테르담 시립미술관 백남준 TV 부처 (2024.07.10)
+  - file: /images/album/2024/2024-020.jpg
+    caption: 2024 암스테르담 노을 풍경 (2024.07.10)
+  - file: /images/album/2024/2024-021.jpg
+    caption: 2024 암스테르담 구경 (2024.07.10)
+  - file: /images/album/2024/2024-022.jpg
+    caption: 2024 암스테르담 구경 (2024.07.10)
+  - file: /images/album/2024/2024-023.jpg
+    caption: 2024 ICSV30 발표 (2024.07.10)
+  - file: /images/album/2024/2024-024.jpg
+    caption: 2024 ICSV30 발표 (2024.07.10)
+  - file: /images/album/2024/2024-025.jpg
+    caption: 2024 ICSV30 발표 (2024.07.10)
+  - file: /images/album/2024/2024-026.jpg
+    caption: 2024 ICSV30 발표 (2024.07.10)
+  - file: /images/album/2024/2024-027.jpg
+    caption: 2024 ICSV30 발표 전날 풍경 (2024.07.10)
+  - file: /images/album/2024/2024-028.jpg
+    caption: 2024 ICSV30 발표 전날 풍경 (2024.07.10)
+  - file: /images/album/2024/2024-029.jpg
+    caption: 2024 Royal Albert Hall 견학 (2024.07.06)
+  - file: /images/album/2024/2024-030.jpg
+    caption: 2024 Royal Albert Hall 견학 (2024.07.06)
+  - file: /images/album/2024/2024-031.jpg
+    caption: 2024 UCL 연구실 방문 근처 카페에서 (2024.07.05)
+  - file: /images/album/2024/2024-032.jpg
+    caption: 2024 London Generator 숙소 (2024.07.05)
+  - file: /images/album/2024/2024-033.jpg
+    caption: 2024 UCL Jian Kang  교수님 연구실 방문(2024.07.05)
+  - file: /images/album/2024/2024-034.jpg
+    caption: 2024 UCL Jian Kang  교수님 연구실 방문(2024.07.05)
+  - file: /images/album/2024/2024-035.jpg
+    caption: 2024 UCL Jian Kang  교수님 연구실 방문(2024.07.05)
+  - file: /images/album/2024/2024-036.jpg
+    caption: 2024 UCL Aletta Francesco  교수님과 기념사진 (2024.07.05)
+  - file: /images/album/2024/2024-037.jpg
+    caption: 2024 허더스필드에서 런던으로 이동 (2024.07.05)
+  - file: /images/album/2024/2024-038.jpg
+    caption: 2024 허더스필드에서 런던으로 이동 (2024.07.05)
+  - file: /images/album/2024/2024-039.jpg
+    caption: 2024 허더스필드 대학교 방문 후 저녁식사 (2024.07.04)
+  - file: /images/album/2024/2024-040.jpg
+    caption: 2024 허더스필드 대학교 방문 후 저녁식사 (2024.07.04)
+  - file: /images/album/2024/2024-041.jpg
+    caption: 2024 허더스필드 대학교 세미나 (2024.07.04)
+  - file: /images/album/2024/2024-042.jpg
+    caption: 2024 허더스필드 대학교 세미나 (2024.07.04)
+  - file: /images/album/2024/2024-043.jpg
+    caption: 2024 허더스필드 대학교 APL 견학 (2024.07.04)
+  - file: /images/album/2024/2024-044.jpg
+    caption: 2024 허더스필드 대학교 APL 견학 (2024.07.04)
+  - file: /images/album/2024/2024-045.jpg
+    caption: 2024 허더스필드 대학교 APL 견학 (2024.07.04)
+  - file: /images/album/2024/2024-046.jpg
+    caption: 2024 허더스필드 숙소 앞 다리에서 KAAL 팀(2024.07.04)
+  - file: /images/album/2024/2024-047.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-048.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-049.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-050.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-051.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-052.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-053.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-054.jpg
+    caption: 2024 이평직 교수님과 리버풀 거리 탐방 (2024.07.03)
+  - file: /images/album/2024/2024-055.jpg
+    caption: 2024 리버풀 대학교 공학관 (2024.07.03)
+  - file: /images/album/2024/2024-056.jpg
+    caption: 2024 리버풀 대학교 공학관 (2024.07.03)
+  - file: /images/album/2024/2024-057.jpg
+    caption: 2024 리버풀 가는 버스를 기다리며 (2024.07.03)
+  - file: /images/album/2024/2024-058.jpg
+    caption: 2024 리버풀 가는 버스를 기다리며 (2024.07.03)
+  - file: /images/album/2024/2024-059.jpg
+    caption: 2024 강남대 기초 통계 특강 (2024.06.13)
+  - file: /images/album/2024/2024-060.jpg
+    caption: 2024 강남대 기초 통계 특강 (2024.06.13)
+  - file: /images/album/2024/2024-061.jpg
+    caption: 2024 춘계소음진동공학회 South Alliance (2024.05.23)
+  - file: /images/album/2024/2024-062.jpg
+    caption: 2024 춘계소음진동공학회 참석 (2024.05.23)
+  - file: /images/album/2024/2024-063.jpg
+    caption: 2024 Teacher's day dinner (2024.05.15)
+  - file: /images/album/2024/2024-064.jpg
+    caption: 2024 Teacher's day present (2024.05.15)
+  - file: /images/album/2024/2024-065.jpg
+    caption: 2024 대한건축학회 춘계학술발표대회 (2024.04.26)
+  - file: /images/album/2024/2024-066.jpg
+    caption: 2024 대한건축학회 춘계학술발표대회 (2024.04.26)
+  - file: /images/album/2024/2024-067.jpg
+    caption: 2024 홍대 캐롤킹 (2024.04.25)
+  - file: /images/album/2024/2024-068.jpg
+    caption: 2024 홍대 캐롤킹 (2024.04.25)
+  - file: /images/album/2024/2024-069.jpg
+    caption: 2024 선유도 공원 답사 (2024.04.25)
+  - file: /images/album/2024/2024-070.jpg
+    caption: 2024 선유도 공원 답사 (2024.04.25)
+  - file: /images/album/2024/2024-071.jpg
+    caption: 2024 선유도 공원 답사 (2024.04.25)
+  - file: /images/album/2024/2024-072.jpg
+    caption: 2024 선유도 공원 답사 (2024.04.25)
+  - file: /images/album/2024/2024-073.jpg
+    caption: 2024 Gan Woon-Seng 교수님 방문 세미나 (2024.04.18)
+  - file: /images/album/2024/2024-074.jpg
+    caption: 2024 Gan Woon-Seng 교수님 방문 세미나 (2024.04.18)
+  - file: /images/album/2024/2024-075.jpg
+    caption: 2024 유성천 벚꽃 나들이(2024.04.09)
+  - file: /images/album/2024/2024-076.jpg
+    caption: 2024 유성천 벚꽃 나들이(2024.04.09)
+  - file: /images/album/2024/2024-077.jpg
+    caption: 2024 유성천 벚꽃 나들이(2024.04.09)
+  - file: /images/album/2024/2024-078.jpg
+    caption: 2024 유성천 벚꽃 나들이(2024.04.09)
+  - file: /images/album/2024/2024-079.jpg
+    caption: 2024 한국생활환경학회 총회 참석@세종대(2024.04.06)
+  - file: /images/album/2024/2024-080.jpg
+    caption: 2024 한국생활환경학회 포럼@세종대(2024.04.06)
+  - file: /images/album/2024/2024-081.jpg
+    caption: 2024 에너지기술연구원 방문 (2024.03.28)
+  - file: /images/album/2024/2024-082.jpg
+    caption: 2024 에너지기술연구원 방문 (2024.03.28)
+  - file: /images/album/2024/2024-083.jpg
+    caption: 2024 서울대 산업공학과 송예인 박사과정님 방문 (2024.02.14)
+  - file: /images/album/2024/2024-084.jpg
+    caption: 2024 서울대 산업공학과 송예인 박사과정님 방문 (2024.02.14)
+  - file: /images/album/2024/2024-085.jpg
+    caption: 2024 강남대 건축음향 워크샵 (2024.02.05)
+  - file: /images/album/2024/2024-086.jpg
+    caption: 2024 강남대 건축음향 워크샵 (2024.02.05)
+  - file: /images/album/2024/2024-087.jpg
+    caption: 2024 NTU-CNU Joint Seminar (2024.01.19)
+  - file: /images/album/2024/2024-088.jpg
+    caption: 2024 NTU-CNU Joint Seminar (2024.01.19)
+  - file: /images/album/2024/2024-089.jpg
+    caption: 2024 NTU-CNU Joint Seminar (2024.01.19)
+  - file: /images/album/2024/2024-090.jpg
+    caption: 2024 NTU-CNU Joint Seminar with Prof. Jian Kang (2024.01.19)
+  - file: /images/album/2024/2024-091.jpg
+    caption: 2024 NTU Business School (2024.01.18)
+  - file: /images/album/2024/2024-092.jpg
+    caption: 2024 NTU Business School (2024.01.18)
+  - file: /images/album/2024/2024-093.jpg
+    caption: 2024 NTU DSP Lab 함께 (2024.01.17)
+  - file: /images/album/2024/2024-094.jpg
+    caption: 2024 NTU DSP Lab 함께 (2024.01.17)
+  - file: /images/album/2024/2024-095.jpg
+    caption: 2024 싱가포르 ARUP Soundlab 방문 (2024.01.17)
+  - file: /images/album/2024/2024-096.jpg
+    caption: 2024 싱가포르 ARUP Soundlab 방문 (2024.01.17)
+  - file: /images/album/2024/2024-097.jpg
+    caption: 2024 싱가포르에서 첫날 식사 (2024.01.15)
+  - file: /images/album/2024/2024-098.jpg
+    caption: 2024 싱가포르에서 첫날 식사 (2024.01.15)
+- year: 2023
+  theme: 담금
+  photos:
+  - file: /images/album/2023/2023-001.jpg
+    caption: 2023 가천대 석승욱 신임 교수님 방문 (2023.12.20)
+  - file: /images/album/2023/2023-002.jpg
+    caption: 2023 충남대-나라여대 연말 연구 회의 (2023.12.19)
+  - file: /images/album/2023/2023-003.jpg
+    caption: 2023 한국생활환경학회 추계학술대회 (2023.12.01)
+  - file: /images/album/2023/2023-004.jpg
+    caption: 2023 한국생활환경학회 추계학술대회 건축분과 (2023.12.01)
+  - file: /images/album/2023/2023-005.jpg
+    caption: 2023 한국음향학회 추계학술대회 해운대에서 (2023.11.01-03)
+  - file: /images/album/2023/2023-006.jpg
+    caption: 2023 한국음향학회 추계학술대회 해운대에서 (2023.11.01-03)
+  - file: /images/album/2023/2023-007.jpg
+    caption: 2023 CNU-NWU 공동 세미나 후 (2023.10.27)
+  - file: /images/album/2023/2023-008.jpg
+    caption: 2023 CNU-NWU 공동 세미나 (2023.10.27)
+  - file: /images/album/2023/2023-009.jpg
+    caption: 2023 NWU 연구실 투어 (2023.10.27)
+  - file: /images/album/2023/2023-010.jpg
+    caption: 2023 나라여자대학교 정문에서 한 컷 (2023.10.27)
+  - file: /images/album/2023/2023-011.jpg
+    caption: 2023 나라 상업거리 VR측정 (2023.10.27)
+  - file: /images/album/2023/2023-012.jpg
+    caption: 2023 오사카 상업거리 VR측정 (2023.10.26)
+  - file: /images/album/2023/2023-013.jpg
+    caption: 2023 치바상업거리 VR 측정 후 나라여대 팀과 함께 (2023.08.22)
+  - file: /images/album/2023/2023-014.jpg
+    caption: Internoise 2023 만찬 후 건축음향연구실 모임 (2023.08.20-23)
+  - file: /images/album/2023/2023-015.jpg
+    caption: Internoise 2023 김태수 교수님을 중심으로 기념컷 (2023.08.20-23)
+  - file: /images/album/2023/2023-016.jpg
+    caption: Internoise 2023 허재영 교수님 중심으로 기념컷 (2023.08.20-23)
+  - file: /images/album/2023/2023-017.jpg
+    caption: Internoise 2023 NTU Dr. Lam Bhan과 함께 (2023.08.20-23)
+  - file: /images/album/2023/2023-018.jpg
+    caption: Internoise 2023 NTU Zhen-Ting and Kenneth와 함께 (2023.08.20-23)
+  - file: /images/album/2023/2023-019.jpg
+    caption: 2023 동경 상업거리 VR 측정을 마치고 (2023.08.20)
+  - file: /images/album/2023/2023-020.jpg
+    caption: 2023 동경 상업거리 VR 측정 (2023.08.20)
+  - file: /images/album/2023/2023-021.jpg
+    caption: 2023 동경 상업거리 VR 측정 (2023.08.20)
+  - file: /images/album/2023/2023-022.jpg
+    caption: 2023 동경 상업거리 VR 측정 (2023.08.20)
+  - file: /images/album/2023/2023-023.jpg
+    caption: 2023 우에노에서 나라여대팀(마미&카나) 사전미팅 (2023.08.19)
+  - file: /images/album/2023/2023-024.jpg
+    caption: 2023 우에노에서 충남대팀(태희&건희) 사전미팅 (2023.08.19)
+  - file: /images/album/2023/2023-025.jpg
+    caption: 2023 대우 건설 기술 연구소에서 재회한 역사 속 HOSANNA 팀 (2023.08.03)
+  - file: /images/album/2023/2023-026.jpg
+    caption: 2023 산림과학원에서 열림 소진학회 학술교류회 (2023.08.03)
+  - file: /images/album/2023/2023-027.jpg
+    caption: 2023 대우 건설기술 연구소 의자 흡음률 측정팀 (2023.08.03)
+  - file: /images/album/2023/2023-028.jpg
+    caption: 2023 대우 건설기술 연구소 의자 흡음률 측정팀 (2023.08.03)
+  - file: /images/album/2023/2023-029.jpg
+    caption: 2023 10th ISTD (2023.07.26-28)
+  - file: /images/album/2023/2023-030.jpg
+    caption: 2023 명동 상업거리 VR 측정 (2023.07.26)
+  - file: /images/album/2023/2023-031.jpg
+    caption: 2023 10th ISTD (2023.07.26-28)
+  - file: /images/album/2023/2023-032.jpg
+    caption: 2023 10th ISTD (2023.07.26-28)
+  - file: /images/album/2023/2023-033.jpg
+    caption: 2023 10th ISTD (2023.07.26-28)
+  - file: /images/album/2023/2023-034.jpg
+    caption: 2023 10th ISTD (2023.07.26-28)
+  - file: /images/album/2023/2023-035.jpg
+    caption: 2023 교향악 축제 공연 관람 (2023.06.09)
+  - file: /images/album/2023/2023-036.jpg
+    caption: 2023 교향악 축제 공연 관람 (2023.06.09)
+  - file: /images/album/2023/2023-037.jpg
+    caption: 춘계음향학회 저녁식사 (2023.06.02)
+  - file: /images/album/2023/2023-038.jpg
+    caption: 춘계음향학회에서 연구실로 온 해덕구 미니미 (2023.06.02)
+  - file: /images/album/2023/2023-039.jpg
+    caption: 춘계음향학회에서 서울대 김영선 교수님과 함께 (2023.06.02)
+  - file: /images/album/2023/2023-040.jpg
+    caption: 춘계음향학회에서 건축음향 박사님들과 한 컷 (2023.06.02)
+  - file: /images/album/2023/2023-041.jpg
+    caption: 대전 예술의 전당 리사이틀 공연 관람 (2023.05.16)
+  - file: /images/album/2023/2023-042.jpg
+    caption: 대전 예술의 전당 리사이틀 공연 관람 (2023.05.16)
+  - file: /images/album/2023/2023-043.jpg
+    caption: 춘계 대한건축학회 학술대회 충남대 저녁식사 (2023.04.27)
+  - file: /images/album/2023/2023-044.jpg
+    caption: 춘계 대한건축학회 학술대회 건축음향 연구자들(2023.04.27)
+  - file: /images/album/2023/2023-045.jpg
+    caption: 유성천 벚꽃 산책 (2023.03.30)
+  - file: /images/album/2023/2023-046.jpg
+    caption: 유성천 벚꽃 산책 (2023.03.30)
+  - file: /images/album/2023/2023-047.jpg
+    caption: 소태산홀 음향 측정 (2023.02.28)
+  - file: /images/album/2023/2023-048.jpg
+    caption: 소태산홀 음향 측정 (2023.02.28)
+  - file: /images/album/2023/2023-049.jpg
+    caption: 한국음향학회 이사회를 마친 후 교수님들과 연구 회의 (2023.02.03)
+  - file: /images/album/2023/2023-050.jpg
+    caption: 2023 한국건축음향협회 학술교류회@강남대학교 (2023.02.23)
+  - file: /images/album/2023/2023-051.jpg
+    caption: 연구실원들과 명작 [더 퍼스트 슬램덩크] 관람 (2023.01.12)
+  - file: /images/album/2023/2023-052.jpg
+    caption: 세종 LH HERI 연구동 바닥충격음 측정 연습 (2023.02.01)
+- year: 2022
+  theme: 시작
+  photos:
+  - file: /images/album/2022/2022-001.jpg
+    caption: 2022년 추계 대한건축학회 성산 일출봉을 바라보며  (2022.10.28)
+  - file: /images/album/2022/2022-002.jpg
+    caption: 2022년 추계 대한건축학회 안도타다오 글라스하우스  (2022.10.28)
+  - file: /images/album/2022/2022-003.jpg
+    caption: 2022년 추계 대한건축학회 안도타다오 글라스하우스 가는길  (2022.10.28)
+  - file: /images/album/2022/2022-004.jpg
+    caption: 2022년 추계 대한건축학회 안도타다오 글라스하우스 가는길  (2022.10.28)
+  - file: /images/album/2022/2022-005.jpg
+    caption: 2022년 추계 대한건축학회 건축 환경 연구자 점심 식사  (2022.10.25)
+  - file: /images/album/2022/2022-006.jpg
+    caption: 2022년 추계 대한건축학회 유민 미술관에서 연구실 단체사진 (2022.10.28)
+  - file: /images/album/2022/2022-007.jpg
+    caption: ICA 2022 이준희 교수님, 박상희 박사님, 허재영 교수님 만남 (2022.10.24)
+  - file: /images/album/2022/2022-008.jpg
+    caption: ICA 2022 건축 음향 연구자 뒷풀이 (2022.10.24)
+  - file: /images/album/2022/2022-009.jpg
+    caption: ICA 2022 오프닝 리셉션에서 NTU 팀원들과 함께 (2022.10.23)
+  - file: /images/album/2022/2022-010.jpg
+    caption: ICA 2022 오프닝 리셉션에서 NTU 팀원들과 함께 (2022.10.23)
+  - file: /images/album/2022/2022-011.jpg
+    caption: CNU-NTU 합동 세미나 후 저녁식사 (2022.10.21)
+  - file: /images/album/2022/2022-012.jpg
+    caption: 남양 현대자동차 연구소 방문 후 저녁식사 (2022.10.20)
+  - file: /images/album/2022/2022-013.jpg
+    caption: 2022년 한국건설기술연구원 방문 (2022.10.19)
+  - file: /images/album/2022/2022-014.jpg
+    caption: 2022년 한국건설기술연구원 방문 (2022.10.19)
+  - file: /images/album/2022/2022-015.jpg
+    caption: '2022년 대학원 연구실 소개: VR 실험실 (2022.10.11)'
+  - file: /images/album/2022/2022-016.jpg
+    caption: '2022년 대학원 연구실 소개: 실내음향 (2022.10.11)'
+  - file: /images/album/2022/2022-017.jpg
+    caption: 젊은연구자교류회 @서울시립대학교 (2022.09.30)
+  - file: /images/album/2022/2022-018.jpg
+    caption: 해성칼국수 점심식사 @서울시립대학교 (2022.09.30)
+  - file: /images/album/2022/2022-019.jpg
+    caption: 2022년 ODEON 기본 교육 @영산대학교 (2022.08.10)
+  - file: /images/album/2022/2022-020.jpg
+    caption: 2022년 실내음향 측정 교육 @영산대학교 (2022.08.11)
+  - file: /images/album/2022/2022-021.jpg
+    caption: 2022년 LG 아트센터 견학 들어가기 전 (2022.07.16)
+  - file: /images/album/2022/2022-022.jpg
+    caption: 2022년 LG 아트센터 견학 마친 후 (2022.07.16)
+  - file: /images/album/2022/2022-023.jpg
+    caption: 2022년 서울대학교 음악대학 김영선 교수님 연구실 방문 (2022.06.11)
+  - file: /images/album/2022/2022-024.jpg
+    caption: 2022년 건축음향 교류회 전남대학교 잔향실 견학 (2022.06.23)
+  - file: /images/album/2022/2022-025.jpg
+    caption: 2022년 한국소음진동공학회 (2022.05.25-28)
+  - file: /images/album/2022/2022-026.jpg
+    caption: 2022년 한국소음진동공학회 김건희 연구원 경품 당첨 축하! (2022.05.25-28)
+  - file: /images/album/2022/2022-027.jpg
+    caption: 2022년 한국소음진동공학회 건축부문 위원회 참석 (2022.05.26)
+  - file: /images/album/2022/2022-028.jpg
+    caption: 2022년 5월 연구실 회식 @ 해프닝 (2022.05.13)

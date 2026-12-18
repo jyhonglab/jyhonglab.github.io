@@ -1,0 +1,83 @@
+# 구성원. 사진은 images/members/ 에 올리고 photo 에 경로를 적으세요.
+# 졸업생은 "석사 | Alumni Master's degree" 그룹으로 옮기면 됩니다.
+
+groups:
+- title: 연구원 | Lab Members
+  people:
+  - photo: /images/members/member-01.jpg
+    name: 김건희 (KIM Geonhee)
+    items:
+    - 박사과정 (2024-1학기 입학)
+    - '소속: 충남대학교 건축음향연구실'
+    - 'Research topics: Environmental noise, Soundscape mapping, Psycho-physiological effects'
+    - <a href="https://scholar.google.com/citations?user=tXTq-5wAAAAJ&hl=ko&oi=sra">Google Scholar</a> | <a href="https://www.researchgate.net/profile/Geonhee-Kim-3">ResearchGate</a>
+  - photo: /images/members/member-02.jpg
+    name: 전재윤 (JEON Jaeyun)
+    items:
+    - 석박사통합과정 (2024-1학기 입학)
+    - '소속: 충남대학교 건축음향연구실'
+    - 'Research topics: EV AVAS, Multimodal effects, Psychoacoustics, Soundscape indicators'
+    - <a href="https://scholar.google.com/citations?user=yxp2rLMAAAAJ&hl=ko">Google Scholar</a> | <a href="https://www.researchgate.net/profile/Jaeyun-Jeon">ResearchGate</a>
+  - photo: /images/members/member-03.jpg
+    name: 박태호 (PARK Teaho)
+    items:
+    - 석사과정 (2025-1학기 입학)
+    - '소속: 충남대학교 건축음향연구실'
+    - 'Research topics: Floor Impact noise, Willingness to Pay, IEQ'
+    - Google Scholar | ResearchGate
+  - photo: /images/members/member-04.jpg
+    name: 필명화 (BI Minghe)
+    items:
+    - 석사과정 (2025-1학기 입학)
+    - '소속: 충남대학교 건축음향연구실'
+    - 'Research topics: Sound masking, Open Plan Offices, Psycho-Physiological effects'
+    - Google Scholar | ResearchGate
+  - photo: /images/members/member-05.jpg
+    name: 김수비 (KIM Subi)
+    items:
+    - 학석사통합과정 (2025-1학기 입학)
+    - '소속: 충남대학교 건축음향연구실'
+    - 'Research topics: Indoor soundscape, Noise mapping, IEQ'
+    - <a href="https://scholar.google.com/citations?hl=ko&user=1yIXp7kAAAAJ">Google Scholar</a> | <a href="https://www.researchgate.net/profile/Kim-Subi">ResearchGate</a>
+  - photo: /images/members/member-06.jpg
+    name: 김호준 (KIM Hojun)
+    items:
+    - 박사과정-Part time (2026-1학기 입학)
+    - '소속: 엠아이솔텍'
+    - 'Research topics: Room acoustics'
+    - Google Scholar | ResearchGate
+- title: 학부 연구원 | Undergraduate research assistants
+  list:
+  - '2025: 정이랑, 김유빈, 김서연, 이규훈'
+  - '2024: 유의상, 김수비, 오현아, 박태호'
+  - '2023: 문완기, 정나영, 전재윤, 박태호'
+  - '2022: 이상현, 윤채현, 안수경, 정한주'
+- title: 학부 논문반 | Undergraduate students (Final year projects)
+  list:
+  - '2026: 오재원, 김민재, 윤장혁, 홍영민, 노현진, 윤지용, 최예찬, 석세은, 손지윤, 엄지윤'
+  - '2025: 정진식, 이규훈, 김형준, 김서연, 이연, 장서희, 정예진, 허라윤, 양은영'
+  - '2024: 유의상, 오현아, 김수비, 김예원, 정이랑, 정범희, 이정현, 정한주, 강민구'
+  - '2023: 신윤수, 최제우, 정나영, 박태호, 정한주, 윤채현, 이가은, 이지원, 강소형, 박경은, 안덕규, 최원종, 김건형'
+  - '2022: 문완기, 심효원, 안수경, 이상현, 장서진'
+  - '2021: 고정현, 김수빈, 이승준, 이찬, 조재희'
+- title: 졸업생 | Alumni
+- title: 석사 | Alumni Master's degree
+  people:
+  - photo: /images/members/member-07.jpg
+    name: 문완기 (MOON Wanki)
+    items:
+    - 공학 석사 (2026년)
+    - '소속: 한국조선해양기자재연구원'
+    - '학위 논문: Optimizing Measurement Positions for a Survey Method of Floor Impact Sound in Apartment Buildings'
+  - photo: /images/members/member-01.jpg
+    name: 김건희 (KIM Geonhee)
+    items:
+    - 공학 석사 (2024년)
+    - '소속: 충남대학교 건축음향연구실'
+    - '학위 논문: Characterization of Soundscapes in Urban Spaces through Hierarchical Clustering and Association Rule Analysis'
+  - photo: /images/members/member-09.png
+    name: 김태희 (KIM Taehui)
+    items:
+    - 공학 석사 (2024년)
+    - '소속: 카이스트 파동에너지 제어연구실'
+    - '학위 논문: Preferred Sound Level of Water Sound in Open Plan Offices'

@@ -1,0 +1,28 @@
+---
+layout: page
+title: News & Events
+permalink: /news/
+---
+<div class="home-btn-wrap top"><a class="gbtn" href="{{ '/' | relative_url }}">Home</a></div>
+{% for y in site.data.news %}
+<section class="news-year">
+  <h2 class="big-title">{{ y.year }}</h2>
+  {% for n in y.items %}
+  <article class="news-item" id="n-{{ y.year }}-{{ forloop.index }}">
+    <div class="news-media">
+      {% if n.images and n.images.size > 0 %}
+      <div class="carousel">
+        <div class="slides">{% for im in n.images %}<img src="{{ im | relative_url }}" alt="" loading="lazy"{% unless forloop.first %} hidden{% endunless %}>{% endfor %}</div>
+        {% if n.images.size > 1 %}<div class="dots">{% for im in n.images %}<button aria-label="{{ forloop.index }}"{% if forloop.first %} class="on"{% endif %}></button>{% endfor %}</div>{% endif %}
+      </div>
+      {% endif %}
+    </div>
+    <div class="news-text">
+      <p class="news-title">{{ n.title }}</p>
+      {% for t in n.text %}<p class="ko">{{ t }}</p>{% endfor %}
+      {% for t in n.en %}<p class="en">{{ t }}</p>{% endfor %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}

@@ -1,0 +1,10 @@
+---
+layout: page
+title: Contact
+permalink: /contact/
+---
+{% assign c = site.data.contact %}
+<section class="contact">
+  <div class="map"><iframe title="지도" loading="lazy" src="{{ c.map }}"></iframe></div>
+  <div class="contact-lines">{% for l in c.lines %}<p>{{ l }}</p>{% endfor %}</div>
+</section>

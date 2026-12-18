@@ -1,0 +1,92 @@
+# 세미나. 포스터는 images/seminars/ 에 올리고, 해당 연도 items 맨 위에 추가하세요.
+
+- year: 2026
+  items:
+  - poster: /images/seminars/seminar-01.jpg
+    label: 2026-02 전문가 초청 세미나 (2026.01.26)
+    title: 온톨로지와 AI엔지니어링 접근을 통한 건설산업의 서비스
+    speaker: 윤성민 교수님 (성균관대학교)
+  - poster: /images/seminars/seminar-02.jpg
+    label: 2026-01 전문가 초청 세미나 (2026.01.19)
+    title: 물리 기반 월드 모델을 이용한 3차원 도시 소음 예측
+    speaker: 이병권 박사님 (한국환경연구원)
+- year: 2025
+  items:
+  - poster: /images/seminars/seminar-03.jpg
+    label: 2025-05 전문가 초청 세미나 (2025.12.17)
+    title: '감성건축: 적응형-포용적 EEG 기반 디자인'
+    speaker: 지승열 교수님 (한양대학교)
+  - poster: /images/seminars/seminar-04.png
+    label: 2025-05 전문가 초청 세미나 (2025.12.02)
+    title: 열쾌적 모델:PMV 모델과 Adaptive 모델의 개발과 활용
+    speaker: 정봉찬 교수님 (세종대학교)
+  - poster: /images/seminars/seminar-05.jpg
+    label: 2025-04 전문가 초청 세미나 (2025.10.27)
+    title: 공연장설계에서의 디지털 디자인 기술의 활용
+    speaker: 문성우 소장님 (문고리 건축사사무소)
+  - poster: /images/seminars/seminar-06.jpg
+    label: 2025-03 전문가 초청 세미나 (2025.08.27)
+    title: '생체신호로 읽는 공간 디자인: 신경건축학적 관점'
+    speaker: 김나연 교수님 (가톨릭대학교)
+  - poster: /images/seminars/seminar-07.jpg
+    label: 2025-02 전문가 초청 세미나 (2025.08.04)
+    title: AI를 이용한 소음지도 작성
+    speaker: 박태호 박사님 (한국환경연구원)
+  - poster: /images/seminars/seminar-08.jpg
+    label: 2025-01 전문가 초청 세미나 (2025.07.31)
+    title: '공연장 음향: 어쿠스틱과 전기음향'
+    speaker: 김영선 교수님 (서울대학교)
+- year: 2024
+  items:
+  - poster: /images/seminars/seminar-09.jpg
+    label: 2024-03 전문가 초청 세미나 (2024.11.11)
+    title: 인공지능을 활용한 몰입형 사운드 기술
+    speaker: 김성영 교수님 (카이스트)
+  - poster: /images/seminars/seminar-10.jpg
+    label: 2024-02 전문가 초청 세미나 (2024.10.22)
+    title: 천장복사패널의 이해
+    speaker: 임한솔 박사님 (한국건설기술연구원)
+  - poster: /images/seminars/seminar-11.jpg
+    label: 2024-01 전문가 초청 세미나 (2024.06.26)
+    title: 몰입형 오디오 경험의 차원들
+    speaker: 이현국 교수님 (허더스필드 대학교, 영국)
+- year: 2023
+  items:
+  - poster: /images/seminars/seminar-12.png
+    label: 2023-04 전문가 초청 세미나 (2023.12.07)
+    title: 미래의 메타버스 공간
+    speaker: 차승현 교수님 (카이스트)
+  - poster: /images/seminars/seminar-13.png
+    label: 2023-03 전문가 초청 세미나 (2023.09.21)
+    title: 소음의 건강영향을 고려한 도시계획 및 관리
+    speaker: 이병권 박사님 (환경연구원)
+  - poster: /images/seminars/seminar-14.jpg
+    label: 2023-02 전문가 초청 세미나 (2023.08.11)
+    title: '감성인지: 온열감, 시각환경, 감정, 인지 평가'
+    speaker: 고원희 교수님 (뉴저지 기술대학교, 미국)
+  - poster: /images/seminars/seminar-15.jpg
+    label: 2023-01 전문가 초청 세미나 (2023.08.26)
+    title: 언어 명료도의 건축음향과 음성음향지표 고찰
+    speaker: 양원영 교수님 (광주대학교)
+- year: 2022
+  items:
+  - poster: /images/seminars/seminar-16.jpg
+    label: 2022-05 전문가 초청 세미나 (2022.12.26)
+    title: 인체 쾌적성 측정을 위한 평가지표 활용법
+    speaker: 송초롱 교수님 (공주대학교)
+  - poster: /images/seminars/seminar-17.png
+    label: 2022-04 전문가 초청 세미나 (2022.12.23)
+    title: 벽체 표면의 음향 확산계수 결정
+    speaker: 이효진 박사님 (전북대학교)
+  - poster: /images/seminars/seminar-18.png
+    label: 2022-03 CNU-NTU 세미나 (2022.10.21)
+    title: CNU-NTU Joint Seminar
+    speaker: Prof. Gan Woon-Seng 외 2명 (NTU)
+  - poster: /images/seminars/seminar-19.jpg
+    label: 2022-02 전문가 초청 세미나 (2022.06.28)
+    title: 공간 데이터 시각화의 유형
+    speaker: 김승범 소장 (VWL Inc.)
+  - poster: /images/seminars/seminar-20.jpg
+    label: 2022-01 전문가 초청 세미나 (2022.06.24)
+    title: '환경심리 이해: 캡션 평가법 실시 사례'
+    speaker: 허재영 교수님 (나라여자대학교, 일본)

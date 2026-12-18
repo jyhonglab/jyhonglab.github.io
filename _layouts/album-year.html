@@ -1,0 +1,17 @@
+---
+layout: page
+
+---
+{% assign a = site.data.album | where: "year", page.year | first %}
+<section class="album-year">
+  <h2 class="big-title">{{ a.year }}</h2>
+  <div class="photo-grid">
+    {% for ph in a.photos %}
+    <figure>
+      <a href="{{ ph.file | relative_url }}" class="lightbox"><img src="{{ ph.file | relative_url }}" alt="{{ ph.caption }}" loading="lazy"></a>
+      <figcaption>{{ ph.caption }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+<div id="lb" class="lb" hidden><img alt=""><p></p></div>

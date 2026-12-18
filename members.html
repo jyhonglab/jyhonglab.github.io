@@ -1,0 +1,20 @@
+---
+layout: page
+title: Members
+permalink: /members/
+---
+{% for g in site.data.members.groups %}
+<section class="member-group">
+  <h2 class="sec-title">{{ g.title }}</h2>
+  {% for m in g.people %}
+  <div class="person">
+    <div class="person-photo">{% if m.photo and m.photo != "" %}<img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}</div>
+    <div class="person-info">
+      <p class="person-name">{{ m.name }}</p>
+      <ul>{% for it in m.items %}<li>{{ it }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+  {% endfor %}
+  {% if g.list and g.list.size > 0 %}<ul class="name-list">{% for it in g.list %}<li>{{ it }}</li>{% endfor %}</ul>{% endif %}
+</section>
+{% endfor %}

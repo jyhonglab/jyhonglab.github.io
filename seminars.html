@@ -1,0 +1,23 @@
+---
+layout: page
+title: Seminars
+permalink: /seminars/
+---
+{% for y in site.data.seminars %}
+<section class="seminar-year">
+  <h2 class="big-title">{{ y.year }}</h2>
+  <div class="seminar-grid">
+    {% for s in y.items %}
+    <figure class="seminar">
+      <a href="{{ s.poster | relative_url }}" class="lightbox"><img src="{{ s.poster | relative_url }}" alt="{{ s.title }}" loading="lazy"></a>
+      <figcaption>
+        <b>{{ s.label }}</b>
+        <span>{{ s.title }}</span>
+        <span>{{ s.speaker }}</span>
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<div id="lb" class="lb" hidden><img alt=""><p></p></div>

@@ -1,0 +1,18 @@
+---
+layout: page
+title: Essays
+permalink: /essays/
+---
+{% assign list = site.essays | sort: "label" | reverse %}
+<div class="essay-acc">
+  {% for e in list %}
+  <details id="e{{ e.label }}">
+    <summary><span class="lbl">{{ e.label }}</span><span class="t">{{ e.title }}</span><span class="arr">▾</span></summary>
+    <div class="essay-body">{{ e.content }}</div>
+  </details>
+  {% endfor %}
+</div>
+<script>
+  // 주소 끝에 #e26-04 처럼 붙어 오면 그 글을 펼칩니다
+  if (location.hash) { var d = document.querySelector(location.hash); if (d && d.tagName === 'DETAILS') d.open = true; }
+</script>

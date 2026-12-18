@@ -1,0 +1,304 @@
+# ─────────────────────────────────────────────
+#  Pages CMS 관리자 화면 설정 (https://app.pagescms.org)
+#  왼쪽 메뉴 순서 = 아래 content 순서입니다.
+#  글 안에서 굵게 <b>..</b>, 기울임 <i>..</i>, 링크 <a href="주소">글자</a> 를 그대로 쓸 수 있습니다.
+# ─────────────────────────────────────────────
+
+media:
+  input: images
+  output: /images
+
+content:
+  # ───────── 자주 고치는 것 ─────────
+  - name: news
+    label: News (소식)
+    type: file
+    path: _data/news.yml
+    list: true
+    fields:
+      - { name: year, label: 연도, type: number }
+      - name: items
+        label: 소식 (새 소식은 맨 위에)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{title}' }
+        fields:
+          - { name: title, label: '제목 (날짜 포함, 예: 2027년 OO 학회 참석 (2027.05.20))', type: string }
+          - name: images
+            label: 사진 (여러 장이면 슬라이드)
+            type: image
+            options: { multiple: true, path: images/news }
+          - { name: text, label: 한국어 설명 (문단마다 하나), type: text, list: true }
+          - { name: en, label: English (문단마다 하나), type: text, list: true }
+
+  - name: publications
+    label: Publications (논문)
+    type: file
+    path: _data/publications.yml
+    fields:
+      - name: sections
+        label: 구분 (SCI / KCI / Proc. / Books)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{title}' }
+        fields:
+          - name: years
+            label: 연도별 목록 (새 해는 맨 위에)
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: '{year}' }
+            fields:
+              - { name: year, label: 연도, type: number }
+              - name: items
+                label: 논문 (새 논문은 맨 위에)
+                type: object
+                list:
+                  collapsible: { collapsed: true, summary: '{text}' }
+                fields:
+                  - name: text
+                    label: 서지사항
+                    description: '예: G.H. Kim, J.Y. Hong†, 제목, <i>Applied Acoustics</i>, Vol. 260, 111700, Mar./2027. (SCIE). <a href="https://doi.org/10.xxxx">DOI</a>'
+                    type: text
+                  - name: keywords
+                    label: 키워드 직접 지정 (보통은 비워 두세요. 자동으로 붙습니다)
+                    type: string
+                    list: true
+                  - name: image
+                    label: 표지 그림 (저서만)
+                    type: image
+                    options: { path: images/publications }
+          - { name: title, label: 구분 제목, type: string }
+          - { name: page_title, label: 페이지 제목, type: string }
+          - { name: button, label: 버튼 글자, type: string }
+          - { name: slug, label: 고유 이름 (바꾸지 마세요), type: string, readonly: true }
+          - { name: note, label: 안내 문구, type: string }
+          - { name: main, label: 주요 실적 여부, type: boolean }
+      - name: covers
+        label: 상단 표지 사진
+        type: image
+        options: { multiple: true, path: images/publications }
+
+  - name: album
+    label: Album (앨범)
+    type: file
+    path: _data/album.yml
+    list: true
+    fields:
+      - { name: year, label: 연도, type: number }
+      - { name: theme, label: 테마, type: string }
+      - name: photos
+        label: 사진 (새 사진은 맨 위에)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{caption}' }
+        fields:
+          - name: file
+            label: 사진
+            type: image
+            options: { path: images/album }
+          - { name: caption, label: '설명 (예: 2027 OO 학회 (2027.05.20))', type: string }
+
+  - name: seminars
+    label: Seminars (세미나)
+    type: file
+    path: _data/seminars.yml
+    list: true
+    fields:
+      - { name: year, label: 연도, type: number }
+      - name: items
+        label: 세미나 (새 세미나는 맨 위에)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{label}' }
+        fields:
+          - name: poster
+            label: 포스터
+            type: image
+            options: { path: images/seminars }
+          - { name: label, label: '회차·날짜 (예: 2027-01 전문가 초청 세미나 (2027.03.10))', type: string }
+          - { name: title, label: 제목, type: string }
+          - { name: speaker, label: 연사, type: string }
+
+  - name: members
+    label: Members (구성원)
+    type: file
+    path: _data/members.yml
+    fields:
+      - name: groups
+        label: 그룹
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{title}' }
+        fields:
+          - { name: title, label: 그룹 이름, type: string }
+          - name: people
+            label: 사진이 있는 구성원
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: '{name}' }
+            fields:
+              - name: photo
+                label: 사진
+                type: image
+                options: { path: images/members }
+              - { name: name, label: '이름 (예: 홍길동 (HONG Gildong))', type: string }
+              - { name: items, label: 소개 줄 (과정, 소속, 연구주제, 링크 등), type: string, list: true }
+          - { name: list, label: '이름 목록 (학부 연구원·논문반, 예: 2027: 홍길동, 김철수)', type: string, list: true }
+
+  - name: projects
+    label: Projects (연구 과제)
+    type: file
+    path: _data/projects.yml
+    list: true
+    fields:
+      - { name: title, label: 구분, type: string }
+      - name: items
+        label: 과제 (새 과제는 맨 위에)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{title}' }
+        fields:
+          - { name: title, label: 과제명 (번호 포함), type: string }
+          - { name: info, label: '(사업, 기관, 역할, 기간)', type: string }
+
+  - name: essays
+    label: Essays (에세이)
+    type: collection
+    path: _essays
+    format: yaml-frontmatter
+    filename: { template: '20{primary}.md', field: create }
+    view:
+      fields: [label, title]
+      default: { sort: label, order: desc }
+    fields:
+      - { name: label, label: '번호 (예: 27-01 → 파일 2027-01.md)', type: string, required: true }
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: body, label: 본문, type: rich-text }
+
+  # ───────── 가끔 고치는 것 ─────────
+  - name: home
+    label: Home (메인 화면)
+    type: file
+    path: _data/home.yml
+    fields:
+      - name: hero
+        label: 상단 큰 사진
+        type: image
+        options: { path: images/home }
+      - name: logo
+        label: 로고
+        type: image
+        options: { path: images/home }
+      - { name: intro, label: 소개 문단, type: text, list: true }
+      - { name: links, label: 소개 아래 링크 줄, type: string }
+      - { name: recent_news_count, label: Recent News 개수, type: number }
+      - name: publications
+        label: Recent Publications 슬라이드 (새 논문은 맨 위에)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{text}' }
+        fields:
+          - name: image
+            label: 그림
+            type: image
+            options: { path: images/home }
+          - { name: text, label: 서지사항, type: text }
+
+  - name: professor
+    label: Professor (교수)
+    type: file
+    path: _data/professor.yml
+    fields:
+      - name: photo
+        label: 사진
+        type: image
+        options: { path: images/professor }
+      - { name: name, label: 이름, type: string }
+      - { name: info, label: 기본 정보 줄, type: string, list: true }
+      - name: sections
+        label: 항목 (학력·경력·수상 등)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{title}' }
+        fields:
+          - { name: title, label: 항목 제목, type: string }
+          - name: items
+            label: 내용
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: '{text}' }
+            fields:
+              - { name: text, label: 내용, type: string }
+              - { name: sub, label: 아랫줄 (영문 등, 없으면 비움), type: string }
+
+  - name: research
+    label: Research (연구 분야)
+    type: file
+    path: _data/research.yml
+    list: true
+    fields:
+      - name: image
+        label: 그림
+        type: image
+        options: { path: images/research }
+      - { name: title, label: 제목, type: string }
+      - { name: text, label: 설명, type: text }
+
+  - name: teaching
+    label: Teaching (수업)
+    type: file
+    path: _data/teaching.yml
+    list: true
+    fields:
+      - { name: title, label: 구분, type: string }
+      - name: items
+        label: 항목
+        description: 학부는 "학기 + 과목 목록", 대학원은 "과목 하나"만 채웁니다.
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{semester}{course}' }
+        fields:
+          - { name: semester, label: 학기, type: string }
+          - { name: courses, label: 과목 목록, type: string, list: true }
+          - { name: course, label: 과목 (대학원), type: string }
+
+  - name: contact
+    label: Contact (연락처)
+    type: file
+    path: _data/contact.yml
+    fields:
+      - { name: map, label: 지도 주소 (Google Maps embed), type: string }
+      - { name: lines, label: 주소·전화 줄, type: string, list: true }
+
+  - name: keywords
+    label: 논문 키워드 사전
+    type: file
+    path: _data/keywords.yml
+    list: true
+    fields:
+      - { name: name, label: 키워드 (영문), type: string }
+      - { name: ko, label: 한국어, type: string }
+      - name: type
+        label: 종류
+        type: select
+        options:
+          values:
+            - { value: topic, label: 연구 주제 (지도에 표시) }
+            - { value: method, label: 분석 방법 }
+      - { name: match, label: 이 단어가 제목·저널에 있으면 자동 부착, type: string, list: true }
+
+  - name: navigation
+    label: 왼쪽 메뉴
+    type: file
+    path: _data/navigation.yml
+    list: true
+    fields:
+      - { name: title, label: 메뉴 이름, type: string }
+      - { name: url, label: '주소 (예: /news/)', type: string }
+      - name: children
+        label: 하위 메뉴
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 메뉴 이름, type: string }
+          - { name: url, label: 주소, type: string }

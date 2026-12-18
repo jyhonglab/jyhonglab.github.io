@@ -1,0 +1,26 @@
+# 왼쪽 메뉴. 순서를 바꾸거나 줄을 지우면 메뉴도 바뀝니다.
+# children: 아래에 적은 항목은 들여쓴 하위 메뉴로 나옵니다.
+- title: Home
+  url: /
+- title: Professor
+  url: /professor/
+- title: Members
+  url: /members/
+- title: Research
+  url: /research/
+- title: Projects
+  url: /projects/
+- title: Publications
+  url: /publications/
+- title: News
+  url: /news/
+- title: Album
+  url: /album/
+- title: Seminars
+  url: /seminars/
+- title: Teaching
+  url: /teaching/
+- title: Essays
+  url: /essays/
+- title: Contact
+  url: /contact/

@@ -1,0 +1,22 @@
+---
+layout: page
+title: Professor
+permalink: /professor/
+---
+{% assign pf = site.data.professor %}
+<section class="prof-head">
+  <img class="prof-photo" src="{{ pf.photo | relative_url }}" alt="{{ pf.name }}">
+  <div class="prof-info">
+    <h2 class="prof-name">{{ pf.name }}</h2>
+    {% for l in pf.info %}<p>{{ l }}</p>{% endfor %}
+  </div>
+</section>
+{% for s in pf.sections %}
+<hr class="divider">
+<section class="cv-section">
+  <h2 class="sec-title">{{ s.title }}</h2>
+  <ul class="cv-list">
+    {% for it in s.items %}<li>{{ it.text }}{% if it.sub and it.sub != "" %}<br><span class="sub">{{ it.sub }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+</section>
+{% endfor %}

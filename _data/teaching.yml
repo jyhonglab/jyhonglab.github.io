@@ -1,0 +1,21 @@
+- title: Undergraduate courses (학부 수업)
+  items:
+  - semester: 1학기 (1st Semester)
+    courses:
+    - 기초 통계분석 (Basic Statistical Analysis)
+    - '스마트시티 IT: 공공데이터 분석 (Smart City and IT: Public Data Analysis)'
+    - '공학수학 1: 미분방정식 및 라플라스 변환 (Engineering Math 1: Differential Equations and Laplace Transform)'
+  - semester: 2학기 (2nd Semester)
+    courses:
+    - '공학수학 2: 선형대수학 (Engineering Math 2: Linear Algebra)'
+    - 건축환경시스템 (Architectural Environmental Engineering)
+    - 건축설비시스템 (Building Service Engineering)
+- title: Graduate courses (대학원 수업)
+  items:
+  - course: 건축음향설계 (Architectural Acoustic Design)
+  - course: 사운드스케이프 (Soundscape)
+  - course: 건축음향측정 (Acoustic Measurement in Architectural Acoustics)
+  - course: 문화공간의 음향설계 (Acoustic Design for Performing Spaces)
+  - course: 건축환경연구논문작성 (Scientific Writing for Research Paper)
+  - course: 환경심리데이터분석 (Statistics for Environmental Psychology)
+  - course: 건축공학 머신러닝 (Machine Learning for Architectural Engineering)
