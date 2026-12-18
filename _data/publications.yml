@@ -1,352 +1,1082 @@
-# 논문 목록. 구역(sections) → 연도(years) → items 순서입니다.
-# 새 논문은 해당 연도 items 의 "맨 위"에  - text: '...'  형식으로 추가하세요. (관리자 화면에서는 "논문 추가" 버튼) (새 해가 되면 연도 블록을 맨 위에 추가)
-# 굵게: <b>...</b>  기울임: <i>...</i>  DOI: <a href="https://doi.org/10.xxxx/xxxx">DOI</a>  (DOI가 없으면 <a href="주소">Link</a>)
-
-covers:
-- /images/publications/cover-1.jpg
-- /images/publications/cover-2.jpg
-- /images/publications/cover-3.jpg
-- /images/publications/cover-4.jpg
-- /images/publications/cover-5.jpg
-- /images/publications/cover-6.jpg
 sections:
-- slug: int-journals
-  button: SCI
-  title: International Journal Articles (SCIE)
-  page_title: SCIE Journal Papers
-  note: † denotes a corresponding author
-  main: true
-  years:
-  - year: 2027
-    items:
-    - text: H.I. Jo, J. Jeon, J.Y. Hong†, Acoustic and perceptual predictors of occupant pleasantness in the cabin acoustic environment of electric-vehicle alerting sounds, <i>Building and Environment</i>, Vol. 307, 115392, Jan./2027. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2026.115392">DOI</a>
-    - text: J. Jeon, H.I. Jo, J.Y. Hong†, Perceptual dimensions of acoustic vehicle alerting systems of electric vehicles, <i>Applied Acoustics</i>, Vol. 256,111595, Jan./2027. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2026.111595">DOI</a>
-  - year: 2026
-    items:
-    - text: 'H.R. Lee, H.J. Lee, J.Y. Hong, S.C. Lee†, Seating absorption modeling in concert hall geometrical-acoustics simulations: Validation and data-driven post-processing, <i>Applied Acoustics</i>, Vol. 254, 111468, Dec./2026. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2026.111468">DOI</a>'
-    - text: 'G.H. Kim, S.C. Lee, S.H. Park, J.Y. Hong†, Topic modeling of inter-floor noise complaints in apartment buildings: Behavioral and contextual analysis, <i>Applied Acoustics</i>, Vol. 245, 111204, Mar./2026. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2025.111204">DOI</a>'
-    - text: J. Jeon, G.H. Kim, M. Kondo, K. Nagayama, J. Heo, J.Y. Hong†, Impact of visual environment on soundscape in urban commercial spaces, <i>Building and Environment</i>, Vol. 291,113903, Mar./2026. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2025.113903">DOI</a>
-  - year: 2025
-    items:
-    - text: Y.B. Shin, H.M. Lee, W.J. Choi, D.W. Kim, Y. An, W. Lee, H.J. Joo, J.Y. Hong, M.H. Kim†, Development of a frameless building-integrated photovoltaic thermal system with phase change material, <i>Applied Thermal Engineering</i>, Vol. 281, 128716, Dec./2025. (SCIE). <a href="https://doi.org/10.1016/j.applthermaleng.2025.128716">DOI</a>
-    - text: J.Y. Hong†, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, Perceptual and psychoacoustical characteristics of birdsongs, <i>Applied Acoustics</i>, Vol. 239, 110869, Nov./2025. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2025.110869">DOI</a>
-    - text: W.J. Choi, W. Lee, D.W. Kim, Y. An, H.J. Joo, J.Y. Hong, M.H. Kim†, Experimental investigation of the energy performance of a photovoltaic-thermal assisted ground source heat pump system for net plus energy houses, <i>Case Studies in Thermal Engineering</i>, Vol. 69, 105974, May/2025. (SCIE). <a href="https://doi.org/10.1016/j.csite.2025.105974">DOI</a>
-    - text: H.M. Eu, G.Y. Kim†, G.Y. Yoon†, J.Y. Hong, S.K. Hwang, M. Matsubara, S.H. Han, M.J. Son, H.Y. Choi, J.S. Nam, Analysis of temperature behavior and prediction model for underground permeable blocks rainwater tank source heat pump system through long-term operation, <i>Journal of Building Engineering</i>, Vol. 99, 111607, Apr./2025. (SCIE). <a href="https://doi.org/10.1016/j.jobe.2024.111607">DOI</a>
-    - text: 'G.H. Kim, T.H. Kim, J.Y. Hong†, Exploring associations between urban soundscape and contextual factors based on a textual data-driven analysis and mapping approach: A case study in Daejeon, Korea, <i>Applied Acoustics</i>, Vol. 228, 110319, Jan./2025. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2024.110319">DOI</a>'
-  - year: 2024
-    items:
-    - text: 'B. Lam, Z.T. Ong, K. Ooi, W. Ong, T. Wong, K.N. Watcharasupat, V. Boey, I. Lee, J.Y. Hong, J. Kang, K.F.A. Lee, G. Christopoulos, W.S. Gan, Automating urban soundscape enhancements with AI: In-situ assessment of quality and restorativeness in traffic-exposed residential areas, <i>Building and Environment,</i> Vol. 266, 112106, Dec./2024. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2024.112106">DOI</a>'
-    - text: K.E. Park, W.J. Choi, H. Kim, J. Kim, J.Y. Hong, M.H. Kim†, Investigation of the energy performance of thermal energy sharing for photovoltaic-thermal systems in a thermal prosumer network, <i>Case Studies in Thermal Engineering</i>, Vol. 61, 104881, Sep./2024. (SCIE). <a href="https://doi.org/10.1016/j.csite.2024.104881">DOI</a>
-    - text: 'F. Aletta, A. Mitchell, T. Oberman, J. Kang, S. Khelil, T.A.K. Bouzir, D. Berkouk, H. Xie, Y. Zhang, R. Zhang, X. Yang, M. Li, K. Jambrošić, T. Zaninović, K. van den Bosch, T. Lühr, N. Orlik, D. Fitzpatrick, A. Sarampalis, P. Aumond, C. Lavandier, C.C. Moshona, S. Lepa, A. Fiebig, N. M. Papadakis, G. E. Stavroulakis, A. S. Sudarsono, S.J. Sarwono, G. E. Puglisi, F. Jafari, A. Astolfi, L. Shtrepi, K. Nagahata, H.I. Jo, J.Y. Jeon, B. Lam, J. Chieng, K. Ooi, J.Y. Hong, S. Monteiro Antunes, S. Alves, M.L. de Ulhoa Carvalho, R.L.X.N. Michalski, P. Kogan, J. Vida Manzano, R. García Quesada, E. Suárez Silva, J.A. Almagro Pastor, M.E. Nilsson, Ö. Axelsson, W.S. Gan, K.N. Watcharasupat, S. Jaratjarungkiat, Z.T. Ong, P.N. Dökmeci Yörükoğlu, U.B. Erçakmak Osma, T.L. Nguyen, Soundscape descriptors in eighteen languages: Translation and validation through listening experiments, <i>Applied Acoustics</i>, Vol. 224, 110109, Sep./2024. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2024.110109">DOI</a>'
-    - text: T.H. Kim, G.H. Kim, J.Y. Hong†, Translating perceived affective quality attributes of soundscape from English into Korean, <i>Applied Acoustics</i>, Vol. 222, 110051, Jun./2024. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2024.110051">DOI</a>
-    - text: 'K. Ooi†, Z.T. Ong, K.N. Watcharasupat, B. Lam, J.Y. Hong, W.S. Gan, ARAUS: A large-scale dataset and baseline models of affective responses to augmented urban soundscapes, <i>IEEE Transactions on Affective Computing,</i> Vol. 15(1), pp.105-120, Jan./2024. (SCIE). <a href="https://doi.org/10.1109/taffc.2023.3247914">DOI</a>'
-  - year: 2023
-    items:
-    - text: 'B. Lam†, J. Chieng, K. Ooi, Z.T. Ong, K.N. Watcharasupat, J.Y. Hong, W.S. Gan, S.Y. Ang, Crossing the linguistic causeway: Ethnonational differences on soundscape attributes in Bahasa Melayu, <i>Applied Acoustics,</i> Vol. 214, 109675, Nov./2023. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2023.109675">DOI</a>'
-    - text: 'J.Y. Hong†, K.H. Chong, Designing public soundscapes through social architecture and soundscape approaches: Reflective review of architectural design studio, <i>Sustainability</i>, 15(16), 12399, 1-24, Aug./2023. (SCIE). <a href="https://doi.org/10.3390/su151612399">DOI</a>'
-  - year: 2022
-    items:
-    - text: 'B. Lam†, J. Chieng, K.N. Watcharasupat, K. Ooi, Z.T. Ong, J.Y. Hong, W.S. Gan, S.Y. Ang, Crossing the linguistic causeway: A binational approach for translating soundscape attributes to Bahasa Melayu, <i>Applied Acoustics,</i> Vol. 199, 108976, Oct./2022. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2022.108976">DOI</a>'
-    - text: B. Lam†, E.M.P. Fan, K. Ooi, Z.T. Ong, J.Y. Hong, W.S. Gan, S.Y. Ang, Assessing the perceived indoor acoustic environment quality across building occupants in a tertiary-care public hospital in Singapore, <i>Building and Environment,</i> Vol. 222, 109403, Aug./2022. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2022.109403">DOI</a>
-    - text: J.Y. Hong, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, S.C. Lee†, A multidimensional assessment of construction machinery noises based on perceptual attributes and psychoacoustic parameters, <i>Automation in Construction</i>, Vol. 140, 104295, Aug./2022. (SCIE). <a href="https://doi.org/10.1016/j.autcon.2022.104295">DOI</a>
-    - text: 'K. Ooi†, B. Lam, J.Y. Hong, K.N. Watcharasupat, Z.T. Ong, W.S. Gan, Singapore soundscape site selection survey (S5): Identification of characteristic soundscapes of Singapore via weighted k-mean clustering, <i>Sustainability</i>, Vol. 14(12), 1-22, Jun./2022. (SCIE). <a href="https://doi.org/10.3390/su14127485">DOI</a>'
-  - year: 2021
-    items:
-    - text: J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong, I Lee, S.T. Tan, A mixed-reality approach to soundscape assessment of outdoor urban environments augmented with natural sounds, <i>Building and Environment</i>, Vol. 194, 107688, May./2021. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2021.107688">DOI</a>
-  - year: 2020
-    items:
-    - text: J.Y. Hong, J.Y. Jeon†, Comparing associations among sound sources, human behaviors, and soundscapes on central business and commercial streets in Seoul, Korea, <i>Building and Environment,</i> Vol. 186, 107327, Dec./2020. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2020.107327">DOI</a>
-    - text: J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong, I Lee, S.T. Tan, Effects of contexts in urban residential areas on the pleasantness and appropriateness of natural sounds, <i>Sustainable Cities and Society</i>, Vol. 63, 102475, Dec./2020. (SCIE). <a href="https://doi.org/10.1016/j.scs.2020.102475">DOI</a>
-    - text: J.Y. Hong†, Z.T. Ong, B. Lam, K. Ooi, W.S. Gan, J. Kang, S.T Tan, F. Jing, Effects of adding natural sounds to traffic and construction noises on the perceived loudness of noise and soundscape quality, <i>Science of the Total Environment</i>, Apr./2020. (SCI). <a href="https://doi.org/10.1016/j.scitotenv.2019.134571">DOI</a>
-    - text: J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong, I Lee, S.T. Tan, The effects of spatial separations between water sound and traffic noise sources on soundscape assessment, <i>Building and Environment</i>, Vol. 167, 106423, Jan./2020. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2019.106423">DOI</a>
-  - year: 2019
-    items:
-    - text: 'Y.H. Kim, I.H. Hwang, J.Y. Hong, S.C. Lee†, Effect of vegetation on soundscape of an urban religious precinct: Case study of the access road to Myeong-dong Cathedral in Seoul, <i>Building and Environment</i>, Vol. 155, pp. 389-398, May/2019. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2019.03.046">DOI</a>'
-    - text: S.C. Lee, J.H. Kim, J.Y. Hong†, Characterizing perceived aspects of adverse impact of noise on construction managers on construction sites, <i>Building and Environment</i>, Vol. 152, pp. 17-27, Apr./2019. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2019.02.005">DOI</a>
-    - text: J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, F. Jing, S.T. Tan, Quality assessment of acoustic environment reproduction methods for cinematic virtual reality in soundscape applications, <i>Building and Environment</i>, Vol. 149, pp. 1-14, Feb./2019. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2018.12.004">DOI</a>
-  - year: 2018
-    items:
-    - text: J.Y. Jeon, J.Y. Hong†, S.M. Kim, and K.H. Kim, Noise indicators for size distributions of airborne particles and traffic activities in urban areas, <i>Sustainability</i>, Vol. 10 (4599), pp.1-19, Dec./2018. (SCIE). <a href="https://doi.org/10.3390/su10124599">DOI</a>
-    - text: J.Y. Jeon, J.Y. Hong†, C. Lavandier, J. Lafon, Ö. Axelsson, M. Hurtig, A cross-national comparison in assessment of urban park soundscapes in France, Korea, and Sweden through laboratory experiments, <i>Applied Acoustics, </i>Vol. 133, pp. 107-117, Apr./2018. (SCIE). <a href="https://doi.org/10.1016/j.apacoust.2017.12.016">DOI</a>
-  - year: 2017
-    items:
-    - text: 'J.Y. Hong, J.Y. Jeon†, Relationship between spatiotemporal variability of soundscape and urban morphology in a multifunctional urban area: A case study in Seoul, Korea, <i>Building and Environment</i>, Vol. 126, pp.382-395, Dec./2017. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2017.10.021">DOI</a>'
-    - text: 'J.Y. Hong†, J. He, B. Lam, G. Rishabh, W.S. Gan, Spatial audio for soundscape design: recording and reproduction, <i>Applied Science</i>, Vol. 7(627), pp.1-22, Jun./2017. (SCIE). <a href="https://doi.org/10.3390/app7060627">DOI</a>'
-    - text: 'J.Y. Hong, J.Y. Jeon†, Exploring spatial relationships among soundscape variables in urban areas: A spatial statistical modelling approach, <i>Landscape and Urban Planning,</i> Vol. 157, pp.352–364, Jan./2017. (SCIE/SSCI). <a href="https://doi.org/10.1016/j.landurbplan.2016.08.006">DOI</a>'
-  - year: 2015
-    items:
-    - text: J.Y. Jeon, J.Y. Hong†, H.S. Jang, J.H. Kim, Speech privacy and annoyance considerations in the acoustic environment of passenger cars of high-speed trains, <i>Journal of the Acoustical Society of America</i>, Vol.138(6), pp.3976-3984, Dec./2015. (SCI). <a href="https://doi.org/10.1121/1.4938223">DOI</a>
-    - text: J.Y. Hong, Y. W. Cha, J. Y. Jeon†, Noise in the passenger cars of high-speed trains, <i>Journal of the Acoustical Society of America</i>, Vol.138(6), pp.3513-3521, Dec./2015. (SCI). <a href="https://doi.org/10.1121/1.4936900">DOI</a>
-    - text: J.Y. Jeon, J.Y. Hong†, S. M. Kim, P. J. Lee, Classification of heavy-weight floor impact sounds in multi-dwelling houses using an equal-appearing interval scale, <i>Building and Environment</i>, Vol.94, pp.821-828, Dec./2015. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2015.07.021">DOI</a>
-    - text: S.C. Lee, J.Y. Hong, J.Y. Jeon†, Effects of acoustic characteristics of combined construction noise on annoyance, <i>Building and Environment</i>, Vol.92, pp.657-667, Oct./2015. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2015.05.037">DOI</a>
-    - text: J.Y. Jeon, J.Y. Hong†, Classification of urban park soundscapes through perceptions of the acoustical environments, <i>Landscape and Urban Planning</i>, Vol.141, pp. 100-111, Sep./2015. (SCIE/SSCI). <a href="https://doi.org/10.1016/j.landurbplan.2015.05.005">DOI</a>
-    - text: 'J.Y. Hong, J.Y. Jeon†, Influence of urban contexts on soundscape perceptions: A structural equation modeling approach,<i> Landscape and Urban Planning</i>, Vol.141, pp. 78-87, Sep./2015. (SCIE/SSCI). <a href="https://doi.org/10.1016/j.landurbplan.2015.05.004">DOI</a>'
-  - year: 2014
-    items:
-    - text: J.Y. Jeon, H.S. Jang†, J.Y. Hong, Evaluation of speech privacy in passenger cars of high-speed trains based on room acoustic parameters, <i>Acta Acustica United with Acustica</i>, Vol.100(4), pp.649-658, Jul./2014. (SCI). <a href="https://doi.org/10.3813/aaa.918744">DOI</a>
-    - text: P.J. Lee, J.Y. Hong, J. Y. Jeon†, Assessment of rural soundscape with high speed train noise, <i>Science of the Total Environment</i>, Vol. 482-483, pp.432-439, Jun./2014. (SCIE). <a href="https://doi.org/10.1016/j.scitotenv.2013.07.026">DOI</a>
-    - text: J.Y. Hong, J.Y. Jeon†, The effects of audio–visual factors on perceptions of environmental noise barrier performance, <i>Landscape and Urban Planning</i>, Vol.125, pp.28-37, May/2014. (SCIE/SSCI). <a href="https://doi.org/10.1016/j.landurbplan.2014.02.001">DOI</a>
-    - text: J.Y. Jeon, I. H. Hwang†, J.Y. Hong, Soundscape evaluation in Catholic cathedral and Buddhist temple precincts through social surveys and soundwalks, <i>Journal of the Acoustical Society of America</i>, Vol. 135(4), pp. 1863–1874, Apr./2014. (SCI). <a href="https://doi.org/10.1121/1.4866239">DOI</a>
-  - year: 2013
-    items:
-    - text: J.Y. Jeon, J.Y. Hong†, P. J. Lee, Soundwalk approach to identify urban soundscapes individually, <i>Journal of the Acoustical Society of America</i>, Vol.134(1), pp.803-812, Jul./2013. (SCI). <a href="https://doi.org/10.1121/1.4807801">DOI</a>
-    - text: J.Y. Hong, J.Y. Jeon†, Designing sound and visual components for enhancement of urban soundscapes, <i>Journal of the Acoustical Society of America</i>, Vol. 134(3), pp.2026-2036, Sep./2013. (SCI). <a href="https://doi.org/10.1121/1.4817924">DOI</a>
-  - year: 2011
-    items:
-    - text: J.Y. Jeon, P.J. Lee†, J.Y. Hong, D. Cabrera, Non-auditory factors affecting urban soundscape evaluation, <i>Journal of the Acoustical Society of America</i>, Vol. 130(6), pp.3761-3770, Dec./2011. (SCI). <a href="https://doi.org/10.1121/1.3652902">DOI</a>
-- slug: korean-journals
-  button: KCI
-  title: Korean Journal Articles (KCI)
-  page_title: KCI Journal Papers
-  note: † denotes a corresponding author
-  main: true
-  years:
-  - year: 2026
-    items:
-    - text: 조현인, 전재윤, 홍주영†, 차량 실내 로드노이즈의 음향 특징 표현에 따른 비지도 군집화 영향도 분석, <i>한국음향학회,</i> Vol. 45, no.6, pp. XXX-XXX, pp. XX-XX, Dec./2026. (SCOPUS).
-    - text: 김호준, 홍주영†, 실시설계 단계 잔향시간 예측을 위한 무대 플라이타워 그리드 플로어 복합구조의 흡음계수 적용 방안에 관한 연구, <i>한국음향학회,</i> Vol. 45, no.6, pp. 669-682, Nov./2026. (SCOPUS).
-    - text: '필명화, 김건희, 홍주영†, 오피스 음환경 연구에 관한 주제범위 문헌고찰: 재실자 반응,음향 자극 및 음향 마스킹 제어 전략을 중심으로, <i>한국생활환경학회,</i> Vol. 33, no.4, pp. 477-488, Aug./2026. (KCI). <a href="https://journal.ksles.org/articles/article/Zva5/"><b>Link</b></a>'
-    - text: 김수비, 김건희, 이병권, 홍주영†, 도로교통소음 기반 소음 심혈관 건강 영향지수의 공간적 군집 분석, <i>대한건축학회논문집,</i> Vol. 42, no.5, pp. 283-290, May./2026. (SCOPUS). <a href="https://www.aik.or.kr/pages_archive/aik_journal_list.vm?ncode=p002d"><b>Link</b></a>
-    - text: 박태호, 유하민, 김규용, 홍주영†, 폐유리 골재 기반 포러스 콘크리트의 음향 성능 및 카페 공간 시뮬레이션을 통한 적용 가능성 평가, <i>한국생활환경학회,</i> Vol. 33, no.2, pp. 176-187, Apr./2026. (KCI). <a href="https://journal.ksles.org/articles/article/e9zz/#Information"><b>Link</b></a>
-    - text: '김건희, 김수비, 문완기, 홍주영†, 지각 기반 음환경 감각지표 연구: 주제범위 문헌고찰, <i>한국음향학회,</i> Vol. 45, no.1, pp. 41-54, Jan./2026. (SCOPUS). <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003302262"><b>Link</b></a>'
-  - year: 2025
-    items:
-    - text: 문완기, 김건희, 전재윤, 홍주영†, 타공형 천장 복사 냉방 패널 설계요소에 따른 실내 음향성능 영향, <i>한국생활환경학회,</i> Vol. 32, no.1, pp. 34-44, Feb./2025. (KCI). <a href="https://journal.ksles.org/articles/xml/dbJQ/"><b>Link</b></a>
-    - text: 이헌민, 신예빈, 최원종, 홍주영, 김민휘†, 공동주택 에너지 자립을 위한 건물일체형 태양광 ‧ 열시스템 적용성 분석, <i>한국생활환경학회,</i> Vol. 32, no.1, pp. 45-53, Feb./2025. (KCI). <a href="https://journal.ksles.org/articles/article/vRmR/"><b>Link</b></a>
-  - year: 2024
-    items:
-    - text: 문완기, 김건희, 전재윤, 홍주영†, 사운드스케이프 연구를 위한 바이노럴 마이크로폰 및 측정자 간 측정 결과 비교, <i>한국음향학회,</i> Vol. 43, no. 6, pp. 109-119, Nov./2024. (SCOPUS). <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003141588"><b>Link</b></a>
-    - text: 박경은, 최원종, 홍주영, 김민휘†, 제로에너지 커뮤니티 구현을 위한 태양광 열시스템 적용성 분석, <i>한국생태환경건축학회,</i> Vol. 24, no. 2, pp. 71-78, Apr./2024. (KCI). <a href="https://doi.org/10.12813/kieae.2024.24.2.071">DOI</a>
-  - year: 2023
-    items:
-    - text: 최원종, 박경은, 강소형, 홍주영, 김민휘†, 제로에너지 커뮤니티 구현을 위한 동시냉난방 히트펌프기반 지역냉난방 시스템의 에너지 저감 효과 분석, <i>한국건축친환경설비학회,</i> Vol. 17, no. 6, pp. 434-455, Dec./2023. (KCI). <a href="https://www.jkiaebs.org/articles/article/vZdW/"><b>Link</b></a>
-    - text: 김태희, 이상현, 윤채현, 심효원, 홍주영†, 소규모 개방형 사무실 배경 소음 레벨에 따른 소리 마스킹 레벨, <i>한국음향학회지,</i> Vol. 42, no. 6, pp. 617-626, Nov./2023. (SCOPUS). <a href="https://www.jask.or.kr/articles/article/d0D0/"><b>Link</b></a>
-    - text: 김건희, 문완기, 안수경, 장서진, 홍주영†, 반구형 천장 흡음재 형상 및 흡음률 변화에 따른 오픈 플랜 오피스의 스피치 프라이버시 영향, <i>대한건축학회논문집,</i> Vol. 39, no. 10, 통권 420호, pp. 207-215, Oct./2023. (SCOPUS). <a href="https://www.aik.or.kr/board/?_0000_method=view&ncode=a001&num=2704"><b>Link</b></a>
-- slug: proceedings
-  button: Proc.
-  title: Conference Proceedings
-  page_title: Conference Proceedings
-  note: ''
-  main: false
-  years:
-  - year: 2026
-    items:
-    - text: 전재윤, 홍주영, 김민재, 홍영민, 도시 사운드스케이프의 지각적 품질에 대한 음향·시각적 컨텍스트 요인 영향 분석, 한국소음진동공학회 추계 학술발표대회, 여수, 2026.
-    - text: 김건희, 홍주영, 도시 사운드스케이프의 지각적 품질에 대한 음향·시각적 컨텍스트 요인 영향 분석, 한국소음진동공학회 추계 학술발표대회, 여수, 2026.
-    - text: 김호준, 홍주영, 다목적 공연장 플라이타워 그리드 플로어의 흡음조건 적용에 따른 객석 잔향시간 예측 정확도 분석, 한국음향학회 추계 학술발표대회, 부산, 2026.
-    - text: J.Y. Jeon, G.H. Lee, S.H. Kim, M.W. Park, J.Y. Hong, A Web-based Soundscape Mapping Platform for Urban Acoustic Environment Evaluation and Analysis, ISAIA2026, Daejeon, Korea, 2026.
-    - text: J.Y. Hong, Exploring the preferred level range of natural maskers in VR-based urban soundscapes, EKC 2026, Toulouse, France, 2026.
-    - text: G.H. Kim, S.B. Kim, J.Y. Hong, Assessment and prediction of annoyance response to road traffic noise in urban areas, ICSV32, Istanbul, Türkiye, 2026.
-    - text: S.B. Kim, J.Y. Hong, J.K. Ryu, Subjective and objective evaluation of cafés soundscape, ICSV32, Istanbul, Turkiye, 2026.
-    - text: T.H. Park, J.Y. Hong, Evaluating floor impact sound insulation grades through conjoint analysis of willingness to pay, ICSV32, Istanbul, Türkiye, 2026.
-    - text: 'M.H. Bi, G.H. Kim, J.Y. Hong, User-adjusted water-based sound masking in offices: preferred levels across task and rest contexts, ICSV32, Istanbul, Türkiye, 2026.'
-    - text: J.Y. Jeon, H.I. Jo, J.Y. Hong, Perceptual classification of road noise using cluster analysis and multidimensional scaling, ICSV32, Istanbul, Türkiye, 2026.
-    - text: 전재윤, 조현인, 홍주영, 다차원 척도법 기반 로드노이즈 인지 맵 구축 및 군집화, 한국음향학회 춘계 학술발표대회, 제주, 2026.
-    - text: 필명화, 김건희, 홍주영, 개방형 사무공간에서 사용자 맞춤형 물소리 마스킹의 적용효과에 관한 연구, 한국음향학회 춘계 학술발표대회, 제주, 2026.
-    - text: 김수비, 홍주영, 카페 사운드스케이프에서 음원 인지와 음환경 평가 및 음향 특성 간의 관계, 한국음향학회 춘계 학술발표대회, 제주, 2026.
-    - text: 김건희, 이병권, 홍주영, 3차원 도시 모델 기반 물리 중심 도시 소음 예측 및 공간 시각화, 한국생활환경학회 춘계 학술발표대회, 세종대, 2026.
-    - text: 전재윤, 박태호, 홍주영, YAMNet 기반 음원 분류와 현장 평가 기반 사운드스케이프 분석, 한국생활환경학회 춘계 학술발표대회, 세종대, 2026.
-    - text: 박태호, 홍주영, 김건희, 음원 기반 이산 선택 실험을 활용한 층간 소음 개선 지불의사추정 (WTP), 한국소음진동공학회 춘계 학술발표대회, 삼척, 2026.
-    - text: 김건희, 박태호, 홍주영, 도시 음환경의 컨텍스트 기반 예측 모델 및 공간 지도화, 한국소음진동공학회 춘계 학술발표대회, 삼척, 2026.
-  - year: 2025
-    items:
-    - text: J.Y. Hong, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, Clustering analysis of human perceptual responses to birdsongs, Forum Acousticum Euronoise 2025, Malaga, Spain, 2025.
-    - text: G.H. Kim, J.Y. Jeon, J.Y. Hong, Comparison between perceived acoustic and visual elements in urban environments through mental mapping approach, Forum Acousticum Euronoise 2025, Malaga, Spain, 2025.
-    - text: J.Y. Jeon, G.H. Kim, J.Y. Hong, Effects of audio-visual interactions on the soundscape in urban shopping streets, Forum Acousticum Euronoise 2025, Malaga, Spain, 2025.
-    - text: J.Y. Jeon, J.Y. Hong, S.B. Kim, H.I. Jo, Evaluation of electric vehicle AVAS based on the soundscape approach, ICSV31, Incheon, Korea, 2025.
-    - text: T.H. Park, J.Y. Hong, Willingness to pay as a measure of the effects of floor impact noise in multi-storey residential buildings, ICSV31, Incheon, Korea, 2025.
-    - text: M.H. Bi, G.H. Kim, J.Y. Hong, Adaptive sound masking for enhancing cognitive performance in workspaces, ICSV31, Incheon, Korea, 2025.
-    - text: 홍주영, ISO 12913 시리즈에 따른 사운드스케이프의 표준화된 연구방법론, 한국소음진동공학회 춘계 학술발표대회, 제주, 2025.
-    - text: '홍주영, 자연소리를 이용한 도로교통 소음 마스킹: 심리음향 평가 기법 기반 최적 레벨 범위 평가, 한국소음진동공학회 춘계 학술발표대회, 제주, 2025.'
-    - text: 김건희, 필명화, 홍주영, 사운드스케이프 매핑 기반 도시 공간별 음환경 특성 및 청각적 쾌적성 분석, 한국소음진동공학회 춘계 학술발표대회, 제주, 2025.
-    - text: 전재윤, 홍주영, 조현인, 김건희, 사운드스케이프 기반 전기자동차(EV) AVAS 평가, 한국소음진동공학회 춘계 학술발표대회, 제주, 2025.
-    - text: 박태호, 홍주영, 음원을 활용한 층간소음 차단 성능 개선에 대한 거주자의 지불의사(WTP) 분석, 한국소음진동공학회 춘계 학술발표대회, 제주, 2025.
-    - text: 문완기, 홍주영, 바닥충격음 가진 지점과 수음 지점 차이에 따른 결과 비교, 한국소음진동공학회 춘계 학술발표대회, 제주, 2025.
-    - text: 전재윤, 홍주영, 사운드스케이프 평가 품질 향상을 위한 바이노럴 변환, 한국생활환경학회 춘계 학술발표대회, 서울시립대, 2025.
-    - text: 김수비, 홍주영, 소리 크기와 공간 어울림 인지가 카페 음향 만족도에 미치는 영향, 한국생활환경학회 춘계 학술발표대회, 서울시립대, 2025.
-    - text: 필명화, 홍주영, 작업 공간에서 인지 능력 향상을 위한 적응형 사운드 마스킹, 한국생활환경학회 춘계 학술발표대회, 서울시립대, 2025.
-    - text: 박태호, 필명화, 홍주영,표준 충격원 음원을 이용한 바닥충격음 성능등급 간 WTP 평가, 대한건축학회 춘계 학술발표대회, 서울대, 2025.
-    - text: 김건희, 김수비, 홍주영, 주거공간의 시청각 디자인 요소가 생리적 반응 및 업무 수행에 미치는 영향, 대한건축학회 춘계 학술발표대회, 서울대, 2025.
-    - text: 문완기, 전재윤, 홍주영, 열분해 부산물(WPB) 혼입 콘크리트의 흡음 성능 평가 및 건축 자재로서의 활용 가능성 연구, 대한건축학회 춘계 학술발표대회, 서울대, 2025.
-    - text: 김건희, 홍주영, 김수비, 소음 인지 특성을 반영한 감각기반 지표 개발 및 평가, 한국소음진동공학회 추계 학술발표대회, 경주, 2025.
-    - text: 박태호, 홍주영, 컨조인트 분석을 이용한 바닥충격음 차단 성능 개선에 따른 지불의사 추정, 한국소음진동공학회 추계 학술발표대회, 경주, 2025.
-    - text: 필명화, 홍주영, 김건희, 사무실 소음 환경에서 개인 맞춤형 마스킹 사운드가 작업 능력에 미치는 영향, 한국소음진동공학회 추계 학술발표대회, 경주, 2025.
-    - text: 김수비, 홍주영, 전재윤, 카페 공간 인지 음원 및 사운드스케이프 요인 조사, 한국소음진동공학회 추계 학술발표대회, 경주, 2025.
-    - text: 박태호, 유하민, 김규용, 홍주영, 폐유리 골재 형태에 따른 콘크리트의 휨강도, 압축강도 및 흡음 특성 분석, 한국시공학회 추계 학술발표대회, 익산, 2025.
-    - text: 전재윤, 김건희, 조현인, 홍주영, 전기자동차 로드노이즈에 따른 실내 음환경 소비자 쾌적 요인 평가, 한국음향학회 추계 학술발표대회, 여수, 2025.
-    - text: 김건희, 홍주영, 공동주택 층간소음 민원 데이터에 대한 토픽모델링 기반 컨텍스트 요인 분석, 한국건축친환경설비학회 추계학술발표대회, 충북대, 2025.
-    - text: 필명화, 김건희, 홍주영, 업무 공간 음향환경 개선을 위한 개인 맞춤형 물소리 마스킹 사운드의 효과, 한국건축친환경설비학회 추계학술발표대회, 충북대, 2025.
-    - text: 김수비, 박태호, 홍주영, 이용자 인식 기반의 카페 사운드스케이프 인식 및 음원별 특성 분석, 한국건축친환경설비학회 추계학술발표대회, 충북대, 2025.
-    - text: 박태호, 홍주영, AI 기반 건물 에너지 수요관리 시스템의 사용자 체감 평가를 위한 재실 활동 기반 실험 연구, 한국생활환경학회 추계학술발표대회, 가천대, 2025.
-    - text: 김수비, 홍주영, 도시 소음노출과 심혈관 질환 위험의 공간적 연계 분석, 한국생활환경학회 추계학술발표대회, 가천대, 2025.
-  - year: 2024
-    items:
-    - text: J.Y. Jeon, J.Y. Hong, Assessment of soundscape in urban commercial streets using virtual reality-based soundwalks, Proc. ICEE2024, Jeju, Korea, 2024.
-    - text: G.H. Kim, W.K. Moon, J.Y. Jeon, J.Y. Hong, A mental mapping technique for urban soundscape representation, ICSV30, Amsterdam, Netherland, 2024.
-    - text: W.K. Moon, G.H. Kim, J.Y. Jeon, J.Y. Hong, Evaluation of indoor soundscapes of cafe environments, ICSV30, Amsterdam, Netherland, 2024.
-    - text: J.Y. Jeon, G.H. Kim, W.K. Moon, J.Y. Hong, The influence of visual elements on commercial space soundscape evaluation, ICSV30, Amsterdam, Netherland, 2024.
-    - text: 'G.H. Kim, J.Y. Hong, W.K. Moon, J.Y. Jeon, Exploring Inter-floor Noise Complaints: Customized Resolution Strategies Using Text Mining Analysis, IEA 2024, Jeju, Korea, 2024.'
-    - text: W.K. Moon, G.H. Kim, J.Y. Jeon, J.Y. Hong, Effects of Soundscapes on Indoor Environmental Quality and User Satisfaction in Cafés, IEA 2024, Jeju, Korea, 2024.
-    - text: J.Y. Jeon, J.Y. Hong, G.H. Kim, W.K. Moon, Soundscape Assessment for Indoor Acoustic Environments in Electric Vehicle Cabins, IEA 2024, Jeju, Korea, 2024.
-    - text: 김건희, 문완기, 전재윤, 홍주영, 텍스트마이닝 기법을 이용한 도시 주거공간 층간소음 분쟁 요인 분석, 대한건축학회 춘계 학술발표대회, 서울, 2024.
-    - text: 문완기, 전재윤, 김건희, 박태호, 홍주영, 카페 공간의 사운드스케이프와 실내 환경 품질의 영향 요인 분석, 대한건축학회 춘계 학술발표대회, 서울, 2024.
-    - text: 전재윤, 김건희, 문완기, 홍주영,VR을 이용한 상점가의 시각 환경에 따른 사운드스케이프 평가 결과, 대한건축학회 춘계 학술발표대회, 서울, 2024.
-    - text: 김건희, 홍주영, 문완기, 전재윤, 웨어러블 디바이스를 활용한 생체 신호 기반 음환경 컨텍스트 분석, 한국소음진동공학회 춘계 학술발표대회, 제주, 2024.
-    - text: 문완기, 홍주영, 전재윤, 김건희, 다양한 음원을 활용한 바이노럴 마이크 간의 소리 특성 비교 분석, 한국소음진동공학회 춘계 학술발표대회, 제주, 2024.
-    - text: 전재윤, 홍주영, 상점가 사운드스케이프 VR 환경 평가 및 시청각 요소의 상호작용, 한국소음진동공학회 춘계 학술발표대회, 제주, 2024.
-    - text: 김건희, 유의상, 오현아, 문완기, 전재윤, 홍주영, 시청각 자극의 생리적 및 심리적 반응 분석을 통한 최적 자극원 도출, 한국음향학회 춘계 학술발표대회, 부산, 2024.
-    - text: 전재윤, 홍주영, 조현인, 김건희, 문완기, 전기차(EV)의 주행 조건에 따른 AVAS 사운드스케이프 평가, 한국음향학회 춘계 학술발표대회, 부산, 2024.
-    - text: 문완기, 전재윤, 김건희, 홍주영, 카페 사운드스케이프 영향 요인 평가, 한국음향학회 춘계 학술발표대회, 부산, 2024.
-    - text: 김건희, 문완기, 전재윤, 유의상, 오현아, 홍주영, 야외 복합 문화 공간의 소음 저감을 위한 모듈형 방음벽, 대한건축학회 추계 학술발표대회, 경주, 2024.
-    - text: 문완기, 김건희, 전재윤, 박태호, 홍주영, 바닥충격음 등급 기준 설정을 위한 Wilingnes to pay 적용 방법 고찰, 대한건축학회 추계 학술발표대회, 경주, 2024.
-    - text: 전재윤, 홍주영, 김건희, 문완기, 김수비, 김예원, 정이랑, 대형 카페 공간 모델링을 통한 음향 성능 시뮬레이션, 대한건축학회 추계 학술발표대회, 경주, 2024.
-    - text: 서수정, 김건희, 홍주영, 주거 공간에서의 시청각 요인에 따른 생체신호 영향, 한국생활환경학회, 추계 학술발표대회, 서울, 2024.
-    - text: 문완기, 김건희, 홍주영, 타공 천장형 냉방 복사패널의 음향 성능 평가, 한국생활환경학회, 추계 학술발표대회, 서울, 2024.
-    - text: 전재윤, 홍주영, 대형 카페 음향 특성 개선을 위한 3D 모델링 및 시뮬레이션 결과 분석, 한국생활환경학회, 추계 학술발표대회, 서울, 2024.
-    - text: 신예빈, 최원종, 이헌민, 김민휘, 홍주영, PCM이 적용된 BIPVT에 대한 실험적 성능 분석, 대한건축학회 대전세종충남지회 학술대회, 대전, 2024.
-    - text: 이헌민, 최원종, 신예빈, 김민휘, 홍주영, 공동주택 에너지 자립을 위한 BIPVT 적용성 분석, 대한건축학회 대전세종충남지회 학술대회, 대전, 2024.
-    - text: 정범희, 이정현, 홍주영, 복사 패널의 미세 타공 직경에 따른 냉난방 및 흡음 성능 효과 분석, 대한건축학회 대전세종충남지회 학술대회, 대전, 2024.
-    - text: 강민구, 정한주, 홍주영, 스피치 프라이버시 확보를 위한 오픈 플랜 오피스 배치 알고리즘 제안, 대한건축학회 대전세종충남지회 학술대회, 대전, 2024.
-    - text: 김수비, 김예원, 정이랑, 홍주영, 대형 카페의 사용자 음환경 개선을 위한 Origami 패널 디자인에 따른 설치 효과 분석, 대한건축학회 대전세종충남지회 학술대회, 대전, 2024.
-    - text: 오현아, 유의상, 홍주영, 야외 복합 문화 공간을 위한 모듈형 방음 패널설계 및 시뮬레이션 분석, 대한건축학회 대전세종충남지회 학술대회, 대전, 2024.
-  - year: 2023
-    items:
-    - text: G.H. Kim, T.H. Kim, J.Y. Hong, Identifying contextual factors of soundscape based on mental mapping and caption evaluation methods, Proc. Internoise, Chiba, Japan, 2023.
-    - text: T.H. Kim, G.H. Kim, J.Y. Hong, Translating the soundscape attributes into Korean, Proc. Internoise, Chiba, Japan, 2023.
-    - text: J.Y. Hong, Identifying perceptual components of birdsongs for soundscape design, Proc. 10th International Symposium on Temporal Design, Seoul, Korea, 2023.
-    - text: G.H. Kim, J.Y. Hong, Exploring contexts of urban soundscapes through text mining techniques, Proc. 10th International Symposium on Temporal Design, Seoul, Korea, 2023.
-    - text: T.H. Kim, J.Y. Hong, Difference limen of the preferred range of natural sounds level for enhancing noisy urban environments, Proc. 10th International Symposium on Temporal Design, Seoul, Korea, 2023.
-    - text: 김건희, 홍주영, 사운드스케이프 디자인을 위한 캡션평가법 활용반안에 대한 고찰, 한국음향학회 춘계 학술발표대회, 제주, 2023.
-    - text: 김태희, 홍주영, 사운드스케이프 평가를 위한 사운드스케이프 감성 어휘의 한국어 번역 연구, 한국음향학회 춘계 학술발표대회, 제주, 2023.
-    - text: 김건희, 홍주영, 연관분석을 이용한 도시 환경 평가, 한국생태환경건축학회 춘계 학술발표대회, 서울, 2023.
-    - text: 김태희, 홍주영, 도로교통 소음레벨에 따른 자연소리의 최적 마스킹 레벨 범위 고찰, 한국생태환경건축학회 춘계 학술발표대회, 서울, 2023.
-    - text: 김건희, 홍주영, 오픈플랜오피스에서 스피치 프라이버시를 위한 최적 음향 우산시스템 개발, 대한건축학회 춘계 학술발표대회, 부산, 2023.
-    - text: 김태희, 홍주영, 정량적 평가법을 활용한 다양한 레벨의 개방형 사무실 음환경에서의 최적 물소리 레벨 고찰, 대한건축학회 춘계 학술발표대회, 부산, 2023.
-    - text: 김건희, 문완기, 홍주영, 공동주택 층간소음 개선 위한 갈등 요인 파악 층간소음 민원 사례를 중심으로, 한국음향학회 추계 학술발표대회, 부산, 2023.
-    - text: 김태희, 홍주영, 시각환경에 따른 자연소리의 도로교통 소음 최적 마스킹 레벨 범위 평가, 한국음향학회 추계 학술발표대회, 부산, 2023.
-    - text: 전재윤, 홍주영, VR 기반 상점가 사운드워크 평가, 한국음향학회 추계 학술발표대회, 부산, 2023.
-    - text: 문완기, 김건희, 정나영, 홍주영, 도시별 도로교통 소음의 심혈관 건강 영향 평가 지표, 한국생활환경학회 추계 학술발표대회, 서울, 2023.
-    - text: 전재윤, 홍주영, 시각적 요소가 상점가 사운드스케이프 평가에 미치는 영향, 한국생활환경학회 추계 학술발표대회, 서울, 2023.
-    - text: 김건희, 홍주영, 문완기, 텍스트 마이닝 기법을 활용한 공동주택 층간소음 실태 분석, 한국소음진동공학회 추계 학술발표대회, 여수, 2023.
-    - text: 정나영, 홍주영, 윤채현, 이가은, 생체신호를 활용한 음원에 따른 생리적·심리적 영향 분석, 한국소음진동공학회 추계 학술발표대회, 여수, 2023.
-    - text: 김태희, 홍주영, ISO TS 12913-2 사운드스케이프 감성 평가어휘 한국어 부합화, 추계 한국소음진동공학회, 여수, 2023.
-    - text: 박태호, 이지원, 김건형, 홍주영, 설문조사를 통한 다양한 카페 공간의 음환경 분석, 대한건축학회 대전 세종 충남 지회 학술발표대회, 천안, 2023.
-    - text: 최제우, 이가은, 안덕규, 신윤수, 정나영, 홍주영, 음원 종류에 따른 생체신호 및 심리 반응 영향, 대한건축학회 대전 세종 충남 지회 학술발표대회, 천안, 2023.
-    - text: 최원종, 박경은, 강소형, 김민휘, 홍주영, 제로에너지 커뮤니티 구현을 위한 차세대 지역냉난방 시스템의 에너지 저감 효과 분석, 대한건축학회 대전 세종 충남 지회 학술발표대회, 천안, 2023.
-    - text: 박경은, 최원종, 강소형, 김민휘, 홍주영, 차세대 지역냉난방 기반 태양광·열시스템 적용성 분석, 대한건축학회 대전 세종 충남 지회 학술발표대회, 천안, 2023.
-  - year: 2022
-    items:
-    - text: G.H. Kim, J.Y. Hong, Mental mapping as a qualitative approach for identifying urban soundscapes, Proc. 24th International Congress on Acoustics (ICA), Gyeongju, Korea, 2022.
-    - text: T.H. Kim, J.Y. Hong, Determining preferable levels of natural sounds for enhancing noisy urban environments, Proc. 24th International Congress on Acoustics (ICA), Gyeongju, Korea, 2022.
-    - text: 홍주영, 도시 공공공간 사운드스케이프 설계, 한국소음진동공학회 춘계 소음진동학술대회, 창원, 2022.
-    - text: 김건희, 홍주영, 심상지도를 활용한 사운드스케이프 평가, 한국소음진동공학회 춘계 학술발표대회, 창원, 2022.
-    - text: 김태희, 홍주영, 도시소음 마스킹을 위한 VR 기반 최적 자연소리 레벨 평가, 한국소음진동공학회 춘계 학술발표대회, 창원, 2022.
-    - text: 홍주영, 자연음을 이용한 도로교통 소음 마스킹 효과의 정량적 평가, 대한건축학회 춘계 학술발표대회, 창원, 2022.
-    - text: 문완기, 안수경, 장서진, 김건희, 홍주영, 음반사를 활용한 오픈 플랜 오피스에서의 스피치 프라이버시 확보 방안,대한건축학회 대전-세종-충남지회 학술대회, 대전, 2022.
-    - text: 이상현, 윤채현, 심효원, 김태희, 홍주영, 개방형 사무실에서 물소리 사운드마스킹의 음환경 평가 및 인지 기능 영향 분석,대한건축학회 대전-세종-충남지회 학술대회, 대전, 2022.
-    - text: 홍주영,김건희, 김태희, 이상현, 윤채현, 사운드스케이프 디자인 유형 분류 및 사례 조사, 한국소음진동공학회 추계 학술발표대회, 제주, 2022.
-    - text: 김건희, 홍주영, 텍스트마이닝 기법을 활용한 사운드스케이프 분석, 한국소음진동공학회 추계 학술발표대회, 제주, 2022.
-    - text: 김태희, 홍주영, 도로교통 소음 마스킹을 위한 최적 자연소리 레벨 차이역, 한국소음진동공학회 추계 학술발표대회, 제주, 2022.
-    - text: 김건희, 홍주영, 인지지도를 활용한 도시 음환경의 정성적 평가, 대한건축학회 추계 학술발표대회, 제주, 2022.
-    - text: 김태희, 홍주영, 도로교통 소음레벨 변화에 따른 최적 자연소리 마스킹 레벨, 대한건축학회 추계 학술발표대회, 제주, 2022.
-  - year: 2021
-    items:
-    - text: S.C. Lee, J.Y. Hong, Characterizing acoustic features of machinery noises on construction sites, Proc. the 12th International Symposium on Heating, Ventilation and Air Conditioning (ISHVAC 2021), Seoul, Korea, 2021.
-    - text: J.Y. Hong, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, S.C. Lee, Perceptual assessment of operation noises of equipment on construction sites, Proc. Euronoise, Maderia, Portugal, 2021.
-    - text: T. Wong, B. Lam, K. Watcharasupat, K. Ooi, Z.T. Ong, F. A. Karnapi, W.S. Gan, J.Y. Hong, S. Yeong, I. Lee, Assessment of inter-IC sound microelectromechanical systems microphones for soundscape reporting, Proc. Internoise, Washington DC, USA, 2021.
-    - text: F. A. Karnapi, B. Lam, K. Ooi, Y.T. Lau, K. Watcharasupat, Z.T. Ong, T. Wong, W.S. Gan, J.Y. Hong, S. Yeong, I. Lee, Development of a feedback interface for in-situ soundscape evaluation, Proc. Internoise, Washington DC, USA, 2021.
-    - text: 김용희, 이장원, 이성찬, 홍주영, 서로사, PA스피커 배치간격에 따른 지하철 승강장 내 음장분포 영향, 한국소음진동공학회 추계 학술발표대회, 2021.
-    - text: 홍주영, 증강현실 기술 기반 자연소리를 이용한 사운드스케이프 디자인, 한국소음진동공학회 추계 학술발표대회, 2021.
-    - text: 이찬, 조재희, 고정현, 김수빈, 이승준, 홍주영, 코로나 시대 가림막이 교실 내 음성명료도에 미치는 영향, 2021년 대한건축학회 대전세종충남지회 학술대회, 2021.
-  - year: 2020
-    items:
-    - text: B. Lam, Y.X. Tan, J. Heng, J.Y. Hong, Z.T. Ong, W.S. Gan, Virtual, augmented and mixed reality tools in soundscape evaluation and design, Proc. Internoise, Seoul, Korea, 2020.
-    - text: K. Ooi, J.Y. Hong, B. Lam, Z.T. Ong, W.S. Gan, A deep learning approach for modelling perceptual attributes of soundscapes, Proc. Internoise, Seoul, Korea, 2020.
-  - year: 2019
-    items:
-    - text: 'Z.T. Ong, J.Y. Hong, B. Lam, K. Ooi, W.S. Gan, J. Kang, S. Yeong, I Lee, S.T. Tan, Prediction models of desirable levels of birdsong and water sound in a noisy environment: A laboratory experiment based on virtual reality, Proc. International Congress on Acoustics (ICA), Aachen, Germany, 2019.'
-    - text: B. Lam, J.Y. Hong, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong, I Lee, S.T. Tan, Evaluation of preferred levels of natural sounds in situ environment through an augmented reality device, Proc. International Congress on Acoustics (ICA), Aachen, Germany, 2019.
-    - text: J.Y. Hong, B. Lam, Z.T. Ong, W.S. Gan, J. Feng, S.T Tan, Effect of spatial separation between traffic noise and water sound on soundscape assessment, Proc. Internoise, Madrid, Spain, 2019.
-    - text: B. Lam, J.Y. Hong, Z.T. Ong, W.S. Gan, J. Kang, J. Feng, S.T Tan, Influence of parametrically-decoded First-order ambisonics reproduction in cinematic virtual-reality-based soundscape evaluation, Proc. Internoise, Madrid, Spain, 2019.
-  - year: 2018
-    items:
-    - text: S.C. Lee, J.H. Kim, J.Y. Hong, Survey on adverse impacts of construction noises through construction stages, Proc.Internoise, Chicago, USA, 2018.
-    - text: B. Lam, J.Y. Hong, Z.T. Ong, W.S. Gan, Reliability of wrist-worn sensors for measuring physiological responses in soundscape assessments, Proc. Internoise, Chicago, USA, 2018.
-    - text: J.Y. Hong, B. Lam, Z.T. Ong, W.S Gan, Effect of apparent source width of fountain sounds on masking traffic noise, Proc. International Congress on Sound and Vibration 2018, Hiroshima, Japan, 2018.
-    - text: 'Z.T. Ong, B. Lam, J.Y. Hong, K. Ooi, W.S Gan, Selecting birdsongs for auditory masking: a clustering approach based on psychoacoustic parameters, Proc. International Congress on Sound and Vibration 2018, Hiroshima, Japan, 2018.'
-    - text: S.C. Lee, J.Y. Hong, J.H. Lee, Characterization of construction noises based on spectra-temporal acoustic parameters, Proc. International Congress on Sound and Vibration 2018, Hiroshima, Japan, 2018.
-  - year: 2017
-    items:
-    - text: J.Y. Hong, B. Lam, Z.T. Ong, R. Gupta, W.S. Gan, S.H. Chong, J. Feng, Appropriate levels of natural sounds to enhance soundscapes in urban areas, Proc. Internoise, Hong Kong, 2017.
-    - text: Z.T. Ong, J.Y. Hong, B. Lam, K. Ooi, R. Gupta, W.S. Gan, S.H. Chong, J. Feng, Effect of masker orientation on masking efficacy in soundscape applications, Proc. Internoise, Hong Kong, 2017.
-    - text: K. OoI, J.Y. Hong, B. Lam, Z.T. Ong, W.S. Gan, Validation of binaural recordings with head tracking for use in soundscape evaluation, Proc. Internoise, Hong Kong, 2017.
-    - text: S.M. Kim, J.Y. Hong, J.Y. Jeon, The relation between particle number concentration and high frequency sound level of traffic noise, Proc. Internoise, Hong Kong, 2017.
-    - text: J.Y. Hong, B. Lam, Z.T. Ong, R. Gupta, W.S Gan, Suitability of natural sounds to enhance soundscape quality in urban residential areas, Proc. International Congress on Sound and Vibration 2017, London, UK, 2017.
-  - year: 2016
-    items:
-    - text: J.Y. Hong, J.Y. Jeon, Relationship between soundscapes and landscape factors in urban commercial spaces, Proc. Internoise, Hamburg, Germany, 2016.
-    - text: S.M. Kim, J.Y. Hong, J.Y. Jeon, Investigating the relationship between particulate matter and traffic sound levels, Proc. DAGA, Aachen, Germany, 2016.
-  - year: 2015
-    items:
-    - text: J.Y. Hong, J.Y. Jeon, Assessing the relationships between soundscape and landscape in urban environment, Proc. Internoise, San Francisco, USA, 2015.
-    - text: H.S. Lim, J.Y. Hong, J.Y. Jeon, Uncertainty of measuring reverberation time at low frequency in a residential building, Proc. Internoise, San Francisco, USA, 2015.
-    - text: S.M. Kim, J.Y. Hong, J.Y. Jeon, Landscape factors affecting soundscape in urban environments, Proc. International Congress on Sound and Vibration (ICSV), Florence, Italy, 2015.
-    - text: S.M. Kim, J.Y. Hong, J.Y. Jeon, Classification of heavy-weight floor impact sounds based on perceptual noise levels and annoyance, Proc. Euronoise 2015, Maastricht, Netherland, 2015.
-    - text: J.Y. Jeon, J.Y. Hong, H. S. Jang, Appropriate background noise level regarding speech privacy and annoyance in a train cabin, Proc. Euronoise 2015, Maastricht, Netherland, 2015.
-  - year: 2014
-    items:
-    - text: J.Y. Hong, J.Y. Jeon, Soundscape mapping in urban contexts using GIS techniques, Proc. Internoise 2014, Melbourne, Australia, 2014.
-    - text: J.Y. Hong, J. Y. Jeon, Enhancement of acoustic environment with regard to speech privacy and annoyance in passenger cars of high-speed trains, Proc. ICBEN, Nara, Japan, 2014.
-    - text: S.M. Oh, J.Y. Hong, J. Y. Jeon, Effect of the room acoustical characteristics on the annoyance of floor impact sounds, Proc. Forum Acusticum, Krakow, Poland, 2014.
-    - text: S.M. Oh, J.Y. Hong, J.Y. Jeon, Laboratory experiments for speech intelligibility and speech privacy in passenger cars of high speed trains, Proc. Meeting of the Acoustical Society of America, Rhode Island, USA, 2014.
-    - text: J. Forssén, M. Hornikx, B.V.D. Aa, M. Nilsson, M. Rådsten-Ekman, J. Defrance, P. Jean, F. Koussa, J. Maillard, D. V. Maercke, K. Attenborough, I. Bashir, S. Taherzadeh, H. Benkreira, K. Horoshenkov, A. Khan, J. Kang, Y. Smyrnova, D. Botteldooren, B.D. Coensel, T.V. Renterghem, R. Klæboe, M. Mosslemi, K. Veisten, M. Männel, B. Vincent, J.Y. Hong, J.Y. Jeon, Toolbox from the EC FP7 HOSANNA project for the reduction of road and rail traffic noise in the outdoor environment, Proc. Transport Research Arena 2014, Paris, France, 2014.
-  - year: 2013
-    items:
-    - text: J.Y. Jeon, J.Y. Hong, Structural equation modeling of soundscape perception based on urban contexts, Proc. Meeting of the Acoustical Society of America, San Francisco, USA, 2013.
-    - text: J.Y. Hong, J.Y. Jeon, Structural equation modelling of urban soundscape based on subjective and objective characteristics of urban environment, Proc. International Symposium on Temporal Design (ISTD), Taipei, Taiwan, 2013.
-    - text: I.H. Hwang, J.Y. Hong, J.Y. Jeon, Soundscape evaluation in urban religious spaces through social surveys and soundwalk, Proc. AIA-DAGA, Merano, Italy, 2013.
-    - text: H.S. Jang, J.Y. Hong, J.Y. Jeon, Objective and subjective assessment of sound environments in urban parks for soundscape design, Proc. AIA-DAGA, Merano, Italy, 2013.
-    - text: J.Y. Hong, J.Y. Jeon, Factors affecting perception of noise barriers' performance, Proc. AIA-DAGA, Merano, Italy, 2013.
-  - year: 2012
-    items:
-    - text: J.Y. Hong, H.S. Jang, J.Y. Jeon, Evaluation of noise barriers for sound scape perception through laboratory experiments, Acoustics, Nantes, France, 2012.
-    - text: J.Y. Jeon, I.H. Hwang, J.Y. Hong, Assessment of tranquility in an urban church garden, Proc. Meeting of the Acoustical Society of America, Hong Kong, 2012.
-    - text: J.Y. Hong, J.Y. Jeon, Enhancement of soundscapes using natural sounds in urban spaces, Proc. Meeting of the Acoustical Society of America, Hong Kong, 2012.
-    - text: M.E. Nilsson, J.Y. Jeon, J.Y. Hong, H.S. Jang, A soundwalk study on the relationship between soundscape and overall quality of urban outdoor place, Proc. Meeting of the Acoustical Society of America, Hong Kong, 2012.
-    - text: J.Y. Hong, J.Y. Jeon, Application of soundscape design elements in urban streetscape design, AESOP, Ankara, Turkey, 2012.
-    - text: J.Y. Jeon, I.H. Hwang, J.Y. Hong, Soundscapes in urban church gardens, Euronoise, Prague, 2012.
-    - text: I.H. Hwang, J.Y. Hong, J.Y. Jeon, Investigation of tranquility in urban religious places, Proc. Meeting of the Acoustical Society of America, Kansas City, USA, 2012.
-    - text: H.S. Jang, J.Y. Hong, J.Y. Jeon, The role of acoustical characteristics for enhancement of acoustic comfort in high-speed train passenger cars, Proc. Meeting of the Acoustical Society of America, Kansas City, USA, 2012.
-  - year: 2011
-    items:
-    - text: J.Y. Jeon, P.J. Lee, J.Y. Hong, Design elements of urban soundscape derived from individual soundwalk, Proc. Internoise, Osaka, Japan, 2011.
-    - text: P.J. Lee, J.Y. Hong, J.Y. Jeon, Assessment of high speed train noise as a concept of soundscape, Proc. Internoise, Osaka, Japan, 2011.
-    - text: J.Y. Jeon, P.J. Lee, J.Y. Hong, Effects of contexts on perception of urban soundscape, Proc. Meeting of the Acoustical Society of America, Seattle, USA, 2011.
-    - text: J.Y. Hong, P.J. Lee, J.Y. Jeon, Individual soundwalk methodology for assessment of urban soundscape, Proc. Meeting of the Acoustical Society of America, Seattle, USA, 2011.
-  - year: 2010
-    items:
-    - text: J.Y. Hong, P.J. Lee, B.K. Lee, J.Y. Jeon, Assessing the measures for speech privacy in open plan offices, Proc. International Symposium on Room Acoustics, Melbourne, Australia, 2010.
-    - text: J.Y. Hong, P.J. Lee, J.Y. Jeon, Evaluation of urban soundscape using soundwalking, Proc. International Congress on Acoustics, Sydney, Australia, 2010.
-    - text: P. J. Lee, J.Y. Hong, J.Y. Jeon, H.I. Koh, Perception of soundscape with rail way in Korea, Proc. Internoise 2010, Lisbon, Portugal, 2010.
-    - text: J.Y. Hong, P.J. Lee, J.Y. Jeon, Measures for speech privacy in open plan office, Proc. Internoise 2010, Lisbon, Portugal, 2010.
-- slug: books-and-chapters
-  button: Books
-  title: Books and Chapters
-  page_title: Books and Chapters
-  note: ''
-  main: true
-  years:
-  - year: null
-    items:
-    - text: 'G.H. Kim, T.H. Kim, J.Y. Hong, Soundscape Across Languages: Theories and Applications of Survey Translations (Chapter 11 Soundscape Attributes Translation: Case study of Korean), Springer, Feb./2027. (ISBN: 978-981-92-4991-6 ).'
-      image: /images/publications/book-1.jpg
-    - text: '홍주영, KGBC 건축환경학 (11장 음환경), 한국그린빌딩협의회, Sep./2026. (ISBN: 979-11-994427-1-9).'
-      image: /images/publications/book-2.png
-    - text: '홍주영, 시대의 결 건축의 겹 (15장 감정을 읽는 미래건축 공간: 뇌과학과 건축 공간이 만나다.), 기문당, Dec./2025. (ISBN: 9791194504740 ).'
-      image: /images/publications/book-3.jpg
-    - text: 'J.Y. Hong, P.J. Lee, J.Y. Jeon, Handbook of Research on Perception-Driven Approaches to Urban Assessment and Design: Chapter 3. Assessments of urban soundscape: Case studies in Seoul, Korea, IGI Global, pp. 46-72, Jan./2018. (ISBN: 978-1-5225-3637-6).'
-      image: /images/publications/book-4.jpg
-    - text: J.Y. Jeon, J.Y. Hong, 도시 사운드스케이프 디자인(Urban Soundscape Design), Jipmoondang (집문당), pp.1-225, Apr./2016. (ISBN 978-89-303-1720-7). 2017 세종 우수 학술도서
-      image: /images/publications/book-5.jpg
-    - text: 'M.E. Nilsson, D. Botteldooren, J.Y. Jeon, M. Rådsten-Ekman, B.D. Coensel, J.Y. Hong, J. Maillard, and B. Vincent, Environmental Methods for Transport Noise Reduction: Chapter 9. Perceptual effects of noise mitigation, Taylor & Francis Group, pp.195-219, Sep./2014. (ISBN 978-1-4822-8877-3).'
-      image: /images/publications/book-6.jpg
+  - years:
+      - year: 2027
+        items:
+          - text: >-
+              H.I. Jo, J. Jeon, J.Y. Hong†, Acoustic and perceptual predictors
+              of occupant pleasantness in the cabin acoustic environment of
+              electric-vehicle alerting sounds, <i>Building and Environment</i>,
+              Vol. 307, 115392, Jan./2027. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2026.115392">DOI</a>
+          - text: >-
+              J. Jeon, H.I. Jo, J.Y. Hong†, Perceptual dimensions of acoustic
+              vehicle alerting systems of electric vehicles, <i>Applied
+              Acoustics</i>, Vol. 256,111595, Jan./2027. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2026.111595">DOI</a>
+      - year: 2026
+        items:
+          - text: >-
+              H.R. Lee, H.J. Lee, J.Y. Hong, S.C. Lee†, Seating absorption
+              modeling in concert hall geometrical-acoustics simulations:
+              Validation and data-driven post-processing, <i>Applied
+              Acoustics</i>, Vol. 254, 111468, Dec./2026. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2026.111468">DOI</a>
+          - text: >-
+              G.H. Kim, S.C. Lee, S.H. Park, J.Y. Hong†, Topic modeling of
+              inter-floor noise complaints in apartment buildings: Behavioral
+              and contextual analysis, <i>Applied Acoustics</i>, Vol. 245,
+              111204, Mar./2026. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2025.111204">DOI</a>
+          - text: >-
+              J. Jeon, G.H. Kim, M. Kondo, K. Nagayama, J. Heo, J.Y. Hong†,
+              Impact of visual environment on soundscape in urban commercial
+              spaces, <i>Building and Environment</i>, Vol. 291,113903,
+              Mar./2026. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2025.113903">DOI</a>
+      - year: 2025
+        items:
+          - text: >-
+              Y.B. Shin, H.M. Lee, W.J. Choi, D.W. Kim, Y. An, W. Lee, H.J. Joo,
+              J.Y. Hong, M.H. Kim†, Development of a frameless
+              building-integrated photovoltaic thermal system with phase change
+              material, <i>Applied Thermal Engineering</i>, Vol. 281, 128716,
+              Dec./2025. (SCIE). <a
+              href="https://doi.org/10.1016/j.applthermaleng.2025.128716">DOI</a>
+          - text: >-
+              J.Y. Hong†, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, Perceptual and
+              psychoacoustical characteristics of birdsongs, <i>Applied
+              Acoustics</i>, Vol. 239, 110869, Nov./2025. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2025.110869">DOI</a>
+          - text: >-
+              W.J. Choi, W. Lee, D.W. Kim, Y. An, H.J. Joo, J.Y. Hong, M.H.
+              Kim†, Experimental investigation of the energy performance of a
+              photovoltaic-thermal assisted ground source heat pump system for
+              net plus energy houses, <i>Case Studies in Thermal
+              Engineering</i>, Vol. 69, 105974, May/2025. (SCIE). <a
+              href="https://doi.org/10.1016/j.csite.2025.105974">DOI</a>
+          - text: >-
+              H.M. Eu, G.Y. Kim†, G.Y. Yoon†, J.Y. Hong, S.K. Hwang, M.
+              Matsubara, S.H. Han, M.J. Son, H.Y. Choi, J.S. Nam, Analysis of
+              temperature behavior and prediction model for underground
+              permeable blocks rainwater tank source heat pump system through
+              long-term operation, <i>Journal of Building Engineering</i>, Vol.
+              99, 111607, Apr./2025. (SCIE). <a
+              href="https://doi.org/10.1016/j.jobe.2024.111607">DOI</a>
+          - text: >-
+              G.H. Kim, T.H. Kim, J.Y. Hong†, Exploring associations between
+              urban soundscape and contextual factors based on a textual
+              data-driven analysis and mapping approach: A case study in
+              Daejeon, Korea, <i>Applied Acoustics</i>, Vol. 228, 110319,
+              Jan./2025. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2024.110319">DOI</a>
+      - year: 2024
+        items:
+          - text: >-
+              B. Lam, Z.T. Ong, K. Ooi, W. Ong, T. Wong, K.N. Watcharasupat, V.
+              Boey, I. Lee, J.Y. Hong, J. Kang, K.F.A. Lee, G. Christopoulos,
+              W.S. Gan, Automating urban soundscape enhancements with AI:
+              In-situ assessment of quality and restorativeness in
+              traffic-exposed residential areas, <i>Building and
+              Environment,</i> Vol. 266, 112106, Dec./2024. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2024.112106">DOI</a>
+          - text: >-
+              K.E. Park, W.J. Choi, H. Kim, J. Kim, J.Y. Hong, M.H. Kim†,
+              Investigation of the energy performance of thermal energy sharing
+              for photovoltaic-thermal systems in a thermal prosumer network,
+              <i>Case Studies in Thermal Engineering</i>, Vol. 61, 104881,
+              Sep./2024. (SCIE). <a
+              href="https://doi.org/10.1016/j.csite.2024.104881">DOI</a>
+          - text: >-
+              F. Aletta, A. Mitchell, T. Oberman, J. Kang, S. Khelil, T.A.K.
+              Bouzir, D. Berkouk, H. Xie, Y. Zhang, R. Zhang, X. Yang, M. Li, K.
+              Jambrošić, T. Zaninović, K. van den Bosch, T. Lühr, N. Orlik, D.
+              Fitzpatrick, A. Sarampalis, P. Aumond, C. Lavandier, C.C. Moshona,
+              S. Lepa, A. Fiebig, N. M. Papadakis, G. E. Stavroulakis, A. S.
+              Sudarsono, S.J. Sarwono, G. E. Puglisi, F. Jafari, A. Astolfi, L.
+              Shtrepi, K. Nagahata, H.I. Jo, J.Y. Jeon, B. Lam, J. Chieng, K.
+              Ooi, J.Y. Hong, S. Monteiro Antunes, S. Alves, M.L. de Ulhoa
+              Carvalho, R.L.X.N. Michalski, P. Kogan, J. Vida Manzano, R. García
+              Quesada, E. Suárez Silva, J.A. Almagro Pastor, M.E. Nilsson, Ö.
+              Axelsson, W.S. Gan, K.N. Watcharasupat, S. Jaratjarungkiat, Z.T.
+              Ong, P.N. Dökmeci Yörükoğlu, U.B. Erçakmak Osma, T.L. Nguyen,
+              Soundscape descriptors in eighteen languages: Translation and
+              validation through listening experiments, <i>Applied
+              Acoustics</i>, Vol. 224, 110109, Sep./2024. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2024.110109">DOI</a>
+          - text: >-
+              T.H. Kim, G.H. Kim, J.Y. Hong†, Translating perceived affective
+              quality attributes of soundscape from English into Korean,
+              <i>Applied Acoustics</i>, Vol. 222, 110051, Jun./2024. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2024.110051">DOI</a>
+          - text: >-
+              K. Ooi†, Z.T. Ong, K.N. Watcharasupat, B. Lam, J.Y. Hong, W.S.
+              Gan, ARAUS: A large-scale dataset and baseline models of affective
+              responses to augmented urban soundscapes, <i>IEEE Transactions on
+              Affective Computing,</i> Vol. 15(1), pp.105-120, Jan./2024.
+              (SCIE). <a
+              href="https://doi.org/10.1109/taffc.2023.3247914">DOI</a>
+      - year: 2023
+        items:
+          - text: >-
+              B. Lam†, J. Chieng, K. Ooi, Z.T. Ong, K.N. Watcharasupat, J.Y.
+              Hong, W.S. Gan, S.Y. Ang, Crossing the linguistic causeway:
+              Ethnonational differences on soundscape attributes in Bahasa
+              Melayu, <i>Applied Acoustics,</i> Vol. 214, 109675, Nov./2023.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2023.109675">DOI</a>
+          - text: >-
+              J.Y. Hong†, K.H. Chong, Designing public soundscapes through
+              social architecture and soundscape approaches: Reflective review
+              of architectural design studio, <i>Sustainability</i>, 15(16),
+              12399, 1-24, Aug./2023. (SCIE). <a
+              href="https://doi.org/10.3390/su151612399">DOI</a>
+      - year: 2022
+        items:
+          - text: >-
+              B. Lam†, J. Chieng, K.N. Watcharasupat, K. Ooi, Z.T. Ong, J.Y.
+              Hong, W.S. Gan, S.Y. Ang, Crossing the linguistic causeway: A
+              binational approach for translating soundscape attributes to
+              Bahasa Melayu, <i>Applied Acoustics,</i> Vol. 199, 108976,
+              Oct./2022. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2022.108976">DOI</a>
+          - text: >-
+              B. Lam†, E.M.P. Fan, K. Ooi, Z.T. Ong, J.Y. Hong, W.S. Gan, S.Y.
+              Ang, Assessing the perceived indoor acoustic environment quality
+              across building occupants in a tertiary-care public hospital in
+              Singapore, <i>Building and Environment,</i> Vol. 222, 109403,
+              Aug./2022. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2022.109403">DOI</a>
+          - text: >-
+              J.Y. Hong, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, S.C. Lee†, A
+              multidimensional assessment of construction machinery noises based
+              on perceptual attributes and psychoacoustic parameters,
+              <i>Automation in Construction</i>, Vol. 140, 104295, Aug./2022.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.autcon.2022.104295">DOI</a>
+          - text: >-
+              K. Ooi†, B. Lam, J.Y. Hong, K.N. Watcharasupat, Z.T. Ong, W.S.
+              Gan, Singapore soundscape site selection survey (S5):
+              Identification of characteristic soundscapes of Singapore via
+              weighted k-mean clustering, <i>Sustainability</i>, Vol. 14(12),
+              1-22, Jun./2022. (SCIE). <a
+              href="https://doi.org/10.3390/su14127485">DOI</a>
+      - year: 2021
+        items:
+          - text: >-
+              J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong,
+              I Lee, S.T. Tan, A mixed-reality approach to soundscape assessment
+              of outdoor urban environments augmented with natural sounds,
+              <i>Building and Environment</i>, Vol. 194, 107688, May./2021.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2021.107688">DOI</a>
+      - year: 2020
+        items:
+          - text: >-
+              J.Y. Hong, J.Y. Jeon†, Comparing associations among sound sources,
+              human behaviors, and soundscapes on central business and
+              commercial streets in Seoul, Korea, <i>Building and
+              Environment,</i> Vol. 186, 107327, Dec./2020. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2020.107327">DOI</a>
+          - text: >-
+              J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong,
+              I Lee, S.T. Tan, Effects of contexts in urban residential areas on
+              the pleasantness and appropriateness of natural sounds,
+              <i>Sustainable Cities and Society</i>, Vol. 63, 102475, Dec./2020.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.scs.2020.102475">DOI</a>
+          - text: >-
+              J.Y. Hong†, Z.T. Ong, B. Lam, K. Ooi, W.S. Gan, J. Kang, S.T Tan,
+              F. Jing, Effects of adding natural sounds to traffic and
+              construction noises on the perceived loudness of noise and
+              soundscape quality, <i>Science of the Total Environment</i>,
+              Apr./2020. (SCI). <a
+              href="https://doi.org/10.1016/j.scitotenv.2019.134571">DOI</a>
+          - text: >-
+              J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong,
+              I Lee, S.T. Tan, The effects of spatial separations between water
+              sound and traffic noise sources on soundscape assessment,
+              <i>Building and Environment</i>, Vol. 167, 106423, Jan./2020.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2019.106423">DOI</a>
+      - year: 2019
+        items:
+          - text: >-
+              Y.H. Kim, I.H. Hwang, J.Y. Hong, S.C. Lee†, Effect of vegetation
+              on soundscape of an urban religious precinct: Case study of the
+              access road to Myeong-dong Cathedral in Seoul, <i>Building and
+              Environment</i>, Vol. 155, pp. 389-398, May/2019. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2019.03.046">DOI</a>
+          - text: >-
+              S.C. Lee, J.H. Kim, J.Y. Hong†, Characterizing perceived aspects
+              of adverse impact of noise on construction managers on
+              construction sites, <i>Building and Environment</i>, Vol. 152, pp.
+              17-27, Apr./2019. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2019.02.005">DOI</a>
+          - text: >-
+              J.Y. Hong, B. Lam†, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, F. Jing,
+              S.T. Tan, Quality assessment of acoustic environment reproduction
+              methods for cinematic virtual reality in soundscape applications,
+              <i>Building and Environment</i>, Vol. 149, pp. 1-14, Feb./2019.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2018.12.004">DOI</a>
+      - year: 2018
+        items:
+          - text: >-
+              J.Y. Jeon, J.Y. Hong†, S.M. Kim, and K.H. Kim, Noise indicators
+              for size distributions of airborne particles and traffic
+              activities in urban areas, <i>Sustainability</i>, Vol. 10 (4599),
+              pp.1-19, Dec./2018. (SCIE). <a
+              href="https://doi.org/10.3390/su10124599">DOI</a>
+          - text: >-
+              J.Y. Jeon, J.Y. Hong†, C. Lavandier, J. Lafon, Ö. Axelsson, M.
+              Hurtig, A cross-national comparison in assessment of urban park
+              soundscapes in France, Korea, and Sweden through laboratory
+              experiments, <i>Applied Acoustics, </i>Vol. 133, pp. 107-117,
+              Apr./2018. (SCIE). <a
+              href="https://doi.org/10.1016/j.apacoust.2017.12.016">DOI</a>
+      - year: 2017
+        items:
+          - text: >-
+              J.Y. Hong, J.Y. Jeon†, Relationship between spatiotemporal
+              variability of soundscape and urban morphology in a
+              multifunctional urban area: A case study in Seoul, Korea,
+              <i>Building and Environment</i>, Vol. 126, pp.382-395, Dec./2017.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2017.10.021">DOI</a>
+          - text: >-
+              J.Y. Hong†, J. He, B. Lam, G. Rishabh, W.S. Gan, Spatial audio for
+              soundscape design: recording and reproduction, <i>Applied
+              Science</i>, Vol. 7(627), pp.1-22, Jun./2017. (SCIE). <a
+              href="https://doi.org/10.3390/app7060627">DOI</a>
+          - text: >-
+              J.Y. Hong, J.Y. Jeon†, Exploring spatial relationships among
+              soundscape variables in urban areas: A spatial statistical
+              modelling approach, <i>Landscape and Urban Planning,</i> Vol. 157,
+              pp.352–364, Jan./2017. (SCIE/SSCI). <a
+              href="https://doi.org/10.1016/j.landurbplan.2016.08.006">DOI</a>
+      - year: 2015
+        items:
+          - text: >-
+              J.Y. Jeon, J.Y. Hong†, H.S. Jang, J.H. Kim, Speech privacy and
+              annoyance considerations in the acoustic environment of passenger
+              cars of high-speed trains, <i>Journal of the Acoustical Society of
+              America</i>, Vol.138(6), pp.3976-3984, Dec./2015. (SCI). <a
+              href="https://doi.org/10.1121/1.4938223">DOI</a>
+          - text: >-
+              J.Y. Hong, Y. W. Cha, J. Y. Jeon†, Noise in the passenger cars of
+              high-speed trains, <i>Journal of the Acoustical Society of
+              America</i>, Vol.138(6), pp.3513-3521, Dec./2015. (SCI). <a
+              href="https://doi.org/10.1121/1.4936900">DOI</a>
+          - text: >-
+              J.Y. Jeon, J.Y. Hong†, S. M. Kim, P. J. Lee, Classification of
+              heavy-weight floor impact sounds in multi-dwelling houses using an
+              equal-appearing interval scale, <i>Building and Environment</i>,
+              Vol.94, pp.821-828, Dec./2015. (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2015.07.021">DOI</a>
+          - text: >-
+              S.C. Lee, J.Y. Hong, J.Y. Jeon†, Effects of acoustic
+              characteristics of combined construction noise on annoyance,
+              <i>Building and Environment</i>, Vol.92, pp.657-667, Oct./2015.
+              (SCIE). <a
+              href="https://doi.org/10.1016/j.buildenv.2015.05.037">DOI</a>
+          - text: >-
+              J.Y. Jeon, J.Y. Hong†, Classification of urban park soundscapes
+              through perceptions of the acoustical environments, <i>Landscape
+              and Urban Planning</i>, Vol.141, pp. 100-111, Sep./2015.
+              (SCIE/SSCI). <a
+              href="https://doi.org/10.1016/j.landurbplan.2015.05.005">DOI</a>
+          - text: >-
+              J.Y. Hong, J.Y. Jeon†, Influence of urban contexts on soundscape
+              perceptions: A structural equation modeling approach,<i> Landscape
+              and Urban Planning</i>, Vol.141, pp. 78-87, Sep./2015.
+              (SCIE/SSCI). <a
+              href="https://doi.org/10.1016/j.landurbplan.2015.05.004">DOI</a>
+      - year: 2014
+        items:
+          - text: >-
+              J.Y. Jeon, H.S. Jang†, J.Y. Hong, Evaluation of speech privacy in
+              passenger cars of high-speed trains based on room acoustic
+              parameters, <i>Acta Acustica United with Acustica</i>, Vol.100(4),
+              pp.649-658, Jul./2014. (SCI). <a
+              href="https://doi.org/10.3813/aaa.918744">DOI</a>
+          - text: >-
+              P.J. Lee, J.Y. Hong, J. Y. Jeon†, Assessment of rural soundscape
+              with high speed train noise, <i>Science of the Total
+              Environment</i>, Vol. 482-483, pp.432-439, Jun./2014. (SCIE). <a
+              href="https://doi.org/10.1016/j.scitotenv.2013.07.026">DOI</a>
+          - text: >-
+              J.Y. Hong, J.Y. Jeon†, The effects of audio–visual factors on
+              perceptions of environmental noise barrier performance,
+              <i>Landscape and Urban Planning</i>, Vol.125, pp.28-37, May/2014.
+              (SCIE/SSCI). <a
+              href="https://doi.org/10.1016/j.landurbplan.2014.02.001">DOI</a>
+          - text: >-
+              J.Y. Jeon, I. H. Hwang†, J.Y. Hong, Soundscape evaluation in
+              Catholic cathedral and Buddhist temple precincts through social
+              surveys and soundwalks, <i>Journal of the Acoustical Society of
+              America</i>, Vol. 135(4), pp. 1863–1874, Apr./2014. (SCI). <a
+              href="https://doi.org/10.1121/1.4866239">DOI</a>
+      - year: 2013
+        items:
+          - text: >-
+              J.Y. Jeon, J.Y. Hong†, P. J. Lee, Soundwalk approach to identify
+              urban soundscapes individually, <i>Journal of the Acoustical
+              Society of America</i>, Vol.134(1), pp.803-812, Jul./2013. (SCI).
+              <a href="https://doi.org/10.1121/1.4807801">DOI</a>
+          - text: >-
+              J.Y. Hong, J.Y. Jeon†, Designing sound and visual components for
+              enhancement of urban soundscapes, <i>Journal of the Acoustical
+              Society of America</i>, Vol. 134(3), pp.2026-2036, Sep./2013.
+              (SCI). <a href="https://doi.org/10.1121/1.4817924">DOI</a>
+      - year: 2011
+        items:
+          - text: >-
+              J.Y. Jeon, P.J. Lee†, J.Y. Hong, D. Cabrera, Non-auditory factors
+              affecting urban soundscape evaluation, <i>Journal of the
+              Acoustical Society of America</i>, Vol. 130(6), pp.3761-3770,
+              Dec./2011. (SCI). <a
+              href="https://doi.org/10.1121/1.3652902">DOI</a>
+    title: International Journal Articles (SCIE)
+    page_title: SCIE Journal Papers
+    button: SCI
+    slug: int-journals
+    note: † denotes a corresponding author
+    main: true
+  - years:
+      - year: 2026
+        items:
+          - text: >-
+              조현인, 전재윤, 홍주영†, 차량 실내 로드노이즈의 음향 특징 표현에 따른 비지도 군집화 영향도 분석,
+              <i>한국음향학회,</i> Vol. 45, no.6, pp. 779-790, Nov./2026. (SCOPUS).
+          - text: >-
+              김호준, 홍주영†, 실시설계 단계 잔향시간 예측을 위한 무대 플라이타워 그리드 플로어 복합구조의 흡음계수 적용 방안에
+              관한 연구, <i>한국음향학회,</i> Vol. 45, no.6, pp. 669-682, Nov./2026.
+              (SCOPUS).
+          - text: >-
+              필명화, 김건희, 홍주영†, 오피스 음환경 연구에 관한 주제범위 문헌고찰: 재실자 반응,음향 자극 및 음향 마스킹 제어
+              전략을 중심으로, <i>한국생활환경학회,</i> Vol. 33, no.4, pp. 477-488, Aug./2026.
+              (KCI). <a
+              href="https://journal.ksles.org/articles/article/Zva5/"><b>Link</b></a>
+          - text: >-
+              김수비, 김건희, 이병권, 홍주영†, 도로교통소음 기반 소음 심혈관 건강 영향지수의 공간적 군집 분석,
+              <i>대한건축학회논문집,</i> Vol. 42, no.5, pp. 283-290, May./2026. (SCOPUS).
+              <a
+              href="https://www.aik.or.kr/pages_archive/aik_journal_list.vm?ncode=p002d"><b>Link</b></a>
+          - text: >-
+              박태호, 유하민, 김규용, 홍주영†, 폐유리 골재 기반 포러스 콘크리트의 음향 성능 및 카페 공간 시뮬레이션을 통한
+              적용 가능성 평가, <i>한국생활환경학회,</i> Vol. 33, no.2, pp. 176-187, Apr./2026.
+              (KCI). <a
+              href="https://journal.ksles.org/articles/article/e9zz/#Information"><b>Link</b></a>
+          - text: >-
+              김건희, 김수비, 문완기, 홍주영†, 지각 기반 음환경 감각지표 연구: 주제범위 문헌고찰, <i>한국음향학회,</i>
+              Vol. 45, no.1, pp. 41-54, Jan./2026. (SCOPUS). <a
+              href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003302262"><b>Link</b></a>
+      - year: 2025
+        items:
+          - text: >-
+              문완기, 김건희, 전재윤, 홍주영†, 타공형 천장 복사 냉방 패널 설계요소에 따른 실내 음향성능 영향,
+              <i>한국생활환경학회,</i> Vol. 32, no.1, pp. 34-44, Feb./2025. (KCI). <a
+              href="https://journal.ksles.org/articles/xml/dbJQ/"><b>Link</b></a>
+          - text: >-
+              이헌민, 신예빈, 최원종, 홍주영, 김민휘†, 공동주택 에너지 자립을 위한 건물일체형 태양광 ‧ 열시스템 적용성 분석,
+              <i>한국생활환경학회,</i> Vol. 32, no.1, pp. 45-53, Feb./2025. (KCI). <a
+              href="https://journal.ksles.org/articles/article/vRmR/"><b>Link</b></a>
+      - year: 2024
+        items:
+          - text: >-
+              문완기, 김건희, 전재윤, 홍주영†, 사운드스케이프 연구를 위한 바이노럴 마이크로폰 및 측정자 간 측정 결과 비교,
+              <i>한국음향학회,</i> Vol. 43, no. 6, pp. 109-119, Nov./2024. (SCOPUS).
+              <a
+              href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003141588"><b>Link</b></a>
+          - text: >-
+              박경은, 최원종, 홍주영, 김민휘†, 제로에너지 커뮤니티 구현을 위한 태양광 열시스템 적용성 분석,
+              <i>한국생태환경건축학회,</i> Vol. 24, no. 2, pp. 71-78, Apr./2024. (KCI). <a
+              href="https://doi.org/10.12813/kieae.2024.24.2.071">DOI</a>
+      - year: 2023
+        items:
+          - text: >-
+              최원종, 박경은, 강소형, 홍주영, 김민휘†, 제로에너지 커뮤니티 구현을 위한 동시냉난방 히트펌프기반 지역냉난방
+              시스템의 에너지 저감 효과 분석, <i>한국건축친환경설비학회,</i> Vol. 17, no. 6, pp.
+              434-455, Dec./2023. (KCI). <a
+              href="https://www.jkiaebs.org/articles/article/vZdW/"><b>Link</b></a>
+          - text: >-
+              김태희, 이상현, 윤채현, 심효원, 홍주영†, 소규모 개방형 사무실 배경 소음 레벨에 따른 소리 마스킹 레벨,
+              <i>한국음향학회지,</i> Vol. 42, no. 6, pp. 617-626, Nov./2023. (SCOPUS).
+              <a
+              href="https://www.jask.or.kr/articles/article/d0D0/"><b>Link</b></a>
+          - text: >-
+              김건희, 문완기, 안수경, 장서진, 홍주영†, 반구형 천장 흡음재 형상 및 흡음률 변화에 따른 오픈 플랜 오피스의
+              스피치 프라이버시 영향, <i>대한건축학회논문집,</i> Vol. 39, no. 10, 통권 420호, pp.
+              207-215, Oct./2023. (SCOPUS). <a
+              href="https://www.aik.or.kr/board/?_0000_method=view&ncode=a001&num=2704"><b>Link</b></a>
+    title: Korean Journal Articles (KCI)
+    page_title: KCI Journal Papers
+    button: KCI
+    slug: korean-journals
+    note: † denotes a corresponding author
+    main: true
+  - years:
+      - year: 2026
+        items:
+          - text: >-
+              전재윤, 홍주영, 김민재, 홍영민, 도시 사운드스케이프의 지각적 품질에 대한 음향·시각적 컨텍스트 요인 영향 분석,
+              한국소음진동공학회 추계 학술발표대회, 여수, 2026.
+          - text: >-
+              김건희, 홍주영, 도시 사운드스케이프의 지각적 품질에 대한 음향·시각적 컨텍스트 요인 영향 분석, 한국소음진동공학회
+              추계 학술발표대회, 여수, 2026.
+          - text: >-
+              김호준, 홍주영, 다목적 공연장 플라이타워 그리드 플로어의 흡음조건 적용에 따른 객석 잔향시간 예측 정확도 분석,
+              한국음향학회 추계 학술발표대회, 부산, 2026.
+          - text: >-
+              J.Y. Jeon, G.H. Lee, S.H. Kim, M.W. Park, J.Y. Hong, A Web-based
+              Soundscape Mapping Platform for Urban Acoustic Environment
+              Evaluation and Analysis, ISAIA2026, Daejeon, Korea, 2026.
+          - text: >-
+              J.Y. Hong, Exploring the preferred level range of natural maskers
+              in VR-based urban soundscapes, EKC 2026, Toulouse, France, 2026.
+          - text: >-
+              G.H. Kim, S.B. Kim, J.Y. Hong, Assessment and prediction of
+              annoyance response to road traffic noise in urban areas, ICSV32,
+              Istanbul, Türkiye, 2026.
+          - text: >-
+              S.B. Kim, J.Y. Hong, J.K. Ryu, Subjective and objective evaluation
+              of cafés soundscape, ICSV32, Istanbul, Turkiye, 2026.
+          - text: >-
+              T.H. Park, J.Y. Hong, Evaluating floor impact sound insulation
+              grades through conjoint analysis of willingness to pay, ICSV32,
+              Istanbul, Türkiye, 2026.
+          - text: >-
+              M.H. Bi, G.H. Kim, J.Y. Hong, User-adjusted water-based sound
+              masking in offices: preferred levels across task and rest
+              contexts, ICSV32, Istanbul, Türkiye, 2026.
+          - text: >-
+              J.Y. Jeon, H.I. Jo, J.Y. Hong, Perceptual classification of road
+              noise using cluster analysis and multidimensional scaling, ICSV32,
+              Istanbul, Türkiye, 2026.
+          - text: >-
+              전재윤, 조현인, 홍주영, 다차원 척도법 기반 로드노이즈 인지 맵 구축 및 군집화, 한국음향학회 춘계 학술발표대회,
+              제주, 2026.
+          - text: >-
+              필명화, 김건희, 홍주영, 개방형 사무공간에서 사용자 맞춤형 물소리 마스킹의 적용효과에 관한 연구, 한국음향학회 춘계
+              학술발표대회, 제주, 2026.
+          - text: >-
+              김수비, 홍주영, 카페 사운드스케이프에서 음원 인지와 음환경 평가 및 음향 특성 간의 관계, 한국음향학회 춘계
+              학술발표대회, 제주, 2026.
+          - text: >-
+              김건희, 이병권, 홍주영, 3차원 도시 모델 기반 물리 중심 도시 소음 예측 및 공간 시각화, 한국생활환경학회 춘계
+              학술발표대회, 세종대, 2026.
+          - text: >-
+              전재윤, 박태호, 홍주영, YAMNet 기반 음원 분류와 현장 평가 기반 사운드스케이프 분석, 한국생활환경학회 춘계
+              학술발표대회, 세종대, 2026.
+          - text: >-
+              박태호, 홍주영, 김건희, 음원 기반 이산 선택 실험을 활용한 층간 소음 개선 지불의사추정 (WTP),
+              한국소음진동공학회 춘계 학술발표대회, 삼척, 2026.
+          - text: >-
+              김건희, 박태호, 홍주영, 도시 음환경의 컨텍스트 기반 예측 모델 및 공간 지도화, 한국소음진동공학회 춘계
+              학술발표대회, 삼척, 2026.
+      - year: 2025
+        items:
+          - text: >-
+              J.Y. Hong, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, Clustering analysis
+              of human perceptual responses to birdsongs, Forum Acousticum
+              Euronoise 2025, Malaga, Spain, 2025.
+          - text: >-
+              G.H. Kim, J.Y. Jeon, J.Y. Hong, Comparison between perceived
+              acoustic and visual elements in urban environments through mental
+              mapping approach, Forum Acousticum Euronoise 2025, Malaga, Spain,
+              2025.
+          - text: >-
+              J.Y. Jeon, G.H. Kim, J.Y. Hong, Effects of audio-visual
+              interactions on the soundscape in urban shopping streets, Forum
+              Acousticum Euronoise 2025, Malaga, Spain, 2025.
+          - text: >-
+              J.Y. Jeon, J.Y. Hong, S.B. Kim, H.I. Jo, Evaluation of electric
+              vehicle AVAS based on the soundscape approach, ICSV31, Incheon,
+              Korea, 2025.
+          - text: >-
+              T.H. Park, J.Y. Hong, Willingness to pay as a measure of the
+              effects of floor impact noise in multi-storey residential
+              buildings, ICSV31, Incheon, Korea, 2025.
+          - text: >-
+              M.H. Bi, G.H. Kim, J.Y. Hong, Adaptive sound masking for enhancing
+              cognitive performance in workspaces, ICSV31, Incheon, Korea, 2025.
+          - text: >-
+              홍주영, ISO 12913 시리즈에 따른 사운드스케이프의 표준화된 연구방법론, 한국소음진동공학회 춘계 학술발표대회,
+              제주, 2025.
+          - text: >-
+              홍주영, 자연소리를 이용한 도로교통 소음 마스킹: 심리음향 평가 기법 기반 최적 레벨 범위 평가, 한국소음진동공학회
+              춘계 학술발표대회, 제주, 2025.
+          - text: >-
+              김건희, 필명화, 홍주영, 사운드스케이프 매핑 기반 도시 공간별 음환경 특성 및 청각적 쾌적성 분석, 한국소음진동공학회
+              춘계 학술발표대회, 제주, 2025.
+          - text: >-
+              전재윤, 홍주영, 조현인, 김건희, 사운드스케이프 기반 전기자동차(EV) AVAS 평가, 한국소음진동공학회 춘계
+              학술발표대회, 제주, 2025.
+          - text: >-
+              박태호, 홍주영, 음원을 활용한 층간소음 차단 성능 개선에 대한 거주자의 지불의사(WTP) 분석, 한국소음진동공학회
+              춘계 학술발표대회, 제주, 2025.
+          - text: >-
+              문완기, 홍주영, 바닥충격음 가진 지점과 수음 지점 차이에 따른 결과 비교, 한국소음진동공학회 춘계 학술발표대회,
+              제주, 2025.
+          - text: >-
+              전재윤, 홍주영, 사운드스케이프 평가 품질 향상을 위한 바이노럴 변환, 한국생활환경학회 춘계 학술발표대회, 서울시립대,
+              2025.
+          - text: >-
+              김수비, 홍주영, 소리 크기와 공간 어울림 인지가 카페 음향 만족도에 미치는 영향, 한국생활환경학회 춘계 학술발표대회,
+              서울시립대, 2025.
+          - text: >-
+              필명화, 홍주영, 작업 공간에서 인지 능력 향상을 위한 적응형 사운드 마스킹, 한국생활환경학회 춘계 학술발표대회,
+              서울시립대, 2025.
+          - text: >-
+              박태호, 필명화, 홍주영,표준 충격원 음원을 이용한 바닥충격음 성능등급 간 WTP 평가, 대한건축학회 춘계
+              학술발표대회, 서울대, 2025.
+          - text: >-
+              김건희, 김수비, 홍주영, 주거공간의 시청각 디자인 요소가 생리적 반응 및 업무 수행에 미치는 영향, 대한건축학회 춘계
+              학술발표대회, 서울대, 2025.
+          - text: >-
+              문완기, 전재윤, 홍주영, 열분해 부산물(WPB) 혼입 콘크리트의 흡음 성능 평가 및 건축 자재로서의 활용 가능성
+              연구, 대한건축학회 춘계 학술발표대회, 서울대, 2025.
+          - text: >-
+              김건희, 홍주영, 김수비, 소음 인지 특성을 반영한 감각기반 지표 개발 및 평가, 한국소음진동공학회 추계 학술발표대회,
+              경주, 2025.
+          - text: >-
+              박태호, 홍주영, 컨조인트 분석을 이용한 바닥충격음 차단 성능 개선에 따른 지불의사 추정, 한국소음진동공학회 추계
+              학술발표대회, 경주, 2025.
+          - text: >-
+              필명화, 홍주영, 김건희, 사무실 소음 환경에서 개인 맞춤형 마스킹 사운드가 작업 능력에 미치는 영향,
+              한국소음진동공학회 추계 학술발표대회, 경주, 2025.
+          - text: >-
+              김수비, 홍주영, 전재윤, 카페 공간 인지 음원 및 사운드스케이프 요인 조사, 한국소음진동공학회 추계 학술발표대회,
+              경주, 2025.
+          - text: >-
+              박태호, 유하민, 김규용, 홍주영, 폐유리 골재 형태에 따른 콘크리트의 휨강도, 압축강도 및 흡음 특성 분석,
+              한국시공학회 추계 학술발표대회, 익산, 2025.
+          - text: >-
+              전재윤, 김건희, 조현인, 홍주영, 전기자동차 로드노이즈에 따른 실내 음환경 소비자 쾌적 요인 평가, 한국음향학회 추계
+              학술발표대회, 여수, 2025.
+          - text: >-
+              김건희, 홍주영, 공동주택 층간소음 민원 데이터에 대한 토픽모델링 기반 컨텍스트 요인 분석, 한국건축친환경설비학회
+              추계학술발표대회, 충북대, 2025.
+          - text: >-
+              필명화, 김건희, 홍주영, 업무 공간 음향환경 개선을 위한 개인 맞춤형 물소리 마스킹 사운드의 효과,
+              한국건축친환경설비학회 추계학술발표대회, 충북대, 2025.
+          - text: >-
+              김수비, 박태호, 홍주영, 이용자 인식 기반의 카페 사운드스케이프 인식 및 음원별 특성 분석, 한국건축친환경설비학회
+              추계학술발표대회, 충북대, 2025.
+          - text: >-
+              박태호, 홍주영, AI 기반 건물 에너지 수요관리 시스템의 사용자 체감 평가를 위한 재실 활동 기반 실험 연구,
+              한국생활환경학회 추계학술발표대회, 가천대, 2025.
+          - text: >-
+              김수비, 홍주영, 도시 소음노출과 심혈관 질환 위험의 공간적 연계 분석, 한국생활환경학회 추계학술발표대회, 가천대,
+              2025.
+      - year: 2024
+        items:
+          - text: >-
+              J.Y. Jeon, J.Y. Hong, Assessment of soundscape in urban commercial
+              streets using virtual reality-based soundwalks, Proc. ICEE2024,
+              Jeju, Korea, 2024.
+          - text: >-
+              G.H. Kim, W.K. Moon, J.Y. Jeon, J.Y. Hong, A mental mapping
+              technique for urban soundscape representation, ICSV30, Amsterdam,
+              Netherland, 2024.
+          - text: >-
+              W.K. Moon, G.H. Kim, J.Y. Jeon, J.Y. Hong, Evaluation of indoor
+              soundscapes of cafe environments, ICSV30, Amsterdam, Netherland,
+              2024.
+          - text: >-
+              J.Y. Jeon, G.H. Kim, W.K. Moon, J.Y. Hong, The influence of visual
+              elements on commercial space soundscape evaluation, ICSV30,
+              Amsterdam, Netherland, 2024.
+          - text: >-
+              G.H. Kim, J.Y. Hong, W.K. Moon, J.Y. Jeon, Exploring Inter-floor
+              Noise Complaints: Customized Resolution Strategies Using Text
+              Mining Analysis, IEA 2024, Jeju, Korea, 2024.
+          - text: >-
+              W.K. Moon, G.H. Kim, J.Y. Jeon, J.Y. Hong, Effects of Soundscapes
+              on Indoor Environmental Quality and User Satisfaction in Cafés,
+              IEA 2024, Jeju, Korea, 2024.
+          - text: >-
+              J.Y. Jeon, J.Y. Hong, G.H. Kim, W.K. Moon, Soundscape Assessment
+              for Indoor Acoustic Environments in Electric Vehicle Cabins, IEA
+              2024, Jeju, Korea, 2024.
+          - text: >-
+              김건희, 문완기, 전재윤, 홍주영, 텍스트마이닝 기법을 이용한 도시 주거공간 층간소음 분쟁 요인 분석, 대한건축학회
+              춘계 학술발표대회, 서울, 2024.
+          - text: >-
+              문완기, 전재윤, 김건희, 박태호, 홍주영, 카페 공간의 사운드스케이프와 실내 환경 품질의 영향 요인 분석,
+              대한건축학회 춘계 학술발표대회, 서울, 2024.
+          - text: >-
+              전재윤, 김건희, 문완기, 홍주영,VR을 이용한 상점가의 시각 환경에 따른 사운드스케이프 평가 결과, 대한건축학회 춘계
+              학술발표대회, 서울, 2024.
+          - text: >-
+              김건희, 홍주영, 문완기, 전재윤, 웨어러블 디바이스를 활용한 생체 신호 기반 음환경 컨텍스트 분석, 한국소음진동공학회
+              춘계 학술발표대회, 제주, 2024.
+          - text: >-
+              문완기, 홍주영, 전재윤, 김건희, 다양한 음원을 활용한 바이노럴 마이크 간의 소리 특성 비교 분석, 한국소음진동공학회
+              춘계 학술발표대회, 제주, 2024.
+          - text: >-
+              전재윤, 홍주영, 상점가 사운드스케이프 VR 환경 평가 및 시청각 요소의 상호작용, 한국소음진동공학회 춘계
+              학술발표대회, 제주, 2024.
+          - text: >-
+              김건희, 유의상, 오현아, 문완기, 전재윤, 홍주영, 시청각 자극의 생리적 및 심리적 반응 분석을 통한 최적 자극원
+              도출, 한국음향학회 춘계 학술발표대회, 부산, 2024.
+          - text: >-
+              전재윤, 홍주영, 조현인, 김건희, 문완기, 전기차(EV)의 주행 조건에 따른 AVAS 사운드스케이프 평가,
+              한국음향학회 춘계 학술발표대회, 부산, 2024.
+          - text: >-
+              문완기, 전재윤, 김건희, 홍주영, 카페 사운드스케이프 영향 요인 평가, 한국음향학회 춘계 학술발표대회, 부산,
+              2024.
+          - text: >-
+              김건희, 문완기, 전재윤, 유의상, 오현아, 홍주영, 야외 복합 문화 공간의 소음 저감을 위한 모듈형 방음벽,
+              대한건축학회 추계 학술발표대회, 경주, 2024.
+          - text: >-
+              문완기, 김건희, 전재윤, 박태호, 홍주영, 바닥충격음 등급 기준 설정을 위한 Wilingnes to pay 적용 방법
+              고찰, 대한건축학회 추계 학술발표대회, 경주, 2024.
+          - text: >-
+              전재윤, 홍주영, 김건희, 문완기, 김수비, 김예원, 정이랑, 대형 카페 공간 모델링을 통한 음향 성능 시뮬레이션,
+              대한건축학회 추계 학술발표대회, 경주, 2024.
+          - text: >-
+              서수정, 김건희, 홍주영, 주거 공간에서의 시청각 요인에 따른 생체신호 영향, 한국생활환경학회, 추계 학술발표대회,
+              서울, 2024.
+          - text: >-
+              문완기, 김건희, 홍주영, 타공 천장형 냉방 복사패널의 음향 성능 평가, 한국생활환경학회, 추계 학술발표대회, 서울,
+              2024.
+          - text: >-
+              전재윤, 홍주영, 대형 카페 음향 특성 개선을 위한 3D 모델링 및 시뮬레이션 결과 분석, 한국생활환경학회, 추계
+              학술발표대회, 서울, 2024.
+          - text: >-
+              신예빈, 최원종, 이헌민, 김민휘, 홍주영, PCM이 적용된 BIPVT에 대한 실험적 성능 분석, 대한건축학회
+              대전세종충남지회 학술대회, 대전, 2024.
+          - text: >-
+              이헌민, 최원종, 신예빈, 김민휘, 홍주영, 공동주택 에너지 자립을 위한 BIPVT 적용성 분석, 대한건축학회
+              대전세종충남지회 학술대회, 대전, 2024.
+          - text: >-
+              정범희, 이정현, 홍주영, 복사 패널의 미세 타공 직경에 따른 냉난방 및 흡음 성능 효과 분석, 대한건축학회
+              대전세종충남지회 학술대회, 대전, 2024.
+          - text: >-
+              강민구, 정한주, 홍주영, 스피치 프라이버시 확보를 위한 오픈 플랜 오피스 배치 알고리즘 제안, 대한건축학회
+              대전세종충남지회 학술대회, 대전, 2024.
+          - text: >-
+              김수비, 김예원, 정이랑, 홍주영, 대형 카페의 사용자 음환경 개선을 위한 Origami 패널 디자인에 따른 설치 효과
+              분석, 대한건축학회 대전세종충남지회 학술대회, 대전, 2024.
+          - text: >-
+              오현아, 유의상, 홍주영, 야외 복합 문화 공간을 위한 모듈형 방음 패널설계 및 시뮬레이션 분석, 대한건축학회
+              대전세종충남지회 학술대회, 대전, 2024.
+      - year: 2023
+        items:
+          - text: >-
+              G.H. Kim, T.H. Kim, J.Y. Hong, Identifying contextual factors of
+              soundscape based on mental mapping and caption evaluation methods,
+              Proc. Internoise, Chiba, Japan, 2023.
+          - text: >-
+              T.H. Kim, G.H. Kim, J.Y. Hong, Translating the soundscape
+              attributes into Korean, Proc. Internoise, Chiba, Japan, 2023.
+          - text: >-
+              J.Y. Hong, Identifying perceptual components of birdsongs for
+              soundscape design, Proc. 10th International Symposium on Temporal
+              Design, Seoul, Korea, 2023.
+          - text: >-
+              G.H. Kim, J.Y. Hong, Exploring contexts of urban soundscapes
+              through text mining techniques, Proc. 10th International Symposium
+              on Temporal Design, Seoul, Korea, 2023.
+          - text: >-
+              T.H. Kim, J.Y. Hong, Difference limen of the preferred range of
+              natural sounds level for enhancing noisy urban environments, Proc.
+              10th International Symposium on Temporal Design, Seoul, Korea,
+              2023.
+          - text: >-
+              김건희, 홍주영, 사운드스케이프 디자인을 위한 캡션평가법 활용반안에 대한 고찰, 한국음향학회 춘계 학술발표대회, 제주,
+              2023.
+          - text: >-
+              김태희, 홍주영, 사운드스케이프 평가를 위한 사운드스케이프 감성 어휘의 한국어 번역 연구, 한국음향학회 춘계
+              학술발표대회, 제주, 2023.
+          - text: 김건희, 홍주영, 연관분석을 이용한 도시 환경 평가, 한국생태환경건축학회 춘계 학술발표대회, 서울, 2023.
+          - text: >-
+              김태희, 홍주영, 도로교통 소음레벨에 따른 자연소리의 최적 마스킹 레벨 범위 고찰, 한국생태환경건축학회 춘계
+              학술발표대회, 서울, 2023.
+          - text: >-
+              김건희, 홍주영, 오픈플랜오피스에서 스피치 프라이버시를 위한 최적 음향 우산시스템 개발, 대한건축학회 춘계
+              학술발표대회, 부산, 2023.
+          - text: >-
+              김태희, 홍주영, 정량적 평가법을 활용한 다양한 레벨의 개방형 사무실 음환경에서의 최적 물소리 레벨 고찰, 대한건축학회
+              춘계 학술발표대회, 부산, 2023.
+          - text: >-
+              김건희, 문완기, 홍주영, 공동주택 층간소음 개선 위한 갈등 요인 파악 층간소음 민원 사례를 중심으로, 한국음향학회
+              추계 학술발표대회, 부산, 2023.
+          - text: >-
+              김태희, 홍주영, 시각환경에 따른 자연소리의 도로교통 소음 최적 마스킹 레벨 범위 평가, 한국음향학회 추계
+              학술발표대회, 부산, 2023.
+          - text: 전재윤, 홍주영, VR 기반 상점가 사운드워크 평가, 한국음향학회 추계 학술발표대회, 부산, 2023.
+          - text: >-
+              문완기, 김건희, 정나영, 홍주영, 도시별 도로교통 소음의 심혈관 건강 영향 평가 지표, 한국생활환경학회 추계
+              학술발표대회, 서울, 2023.
+          - text: >-
+              전재윤, 홍주영, 시각적 요소가 상점가 사운드스케이프 평가에 미치는 영향, 한국생활환경학회 추계 학술발표대회, 서울,
+              2023.
+          - text: >-
+              김건희, 홍주영, 문완기, 텍스트 마이닝 기법을 활용한 공동주택 층간소음 실태 분석, 한국소음진동공학회 추계
+              학술발표대회, 여수, 2023.
+          - text: >-
+              정나영, 홍주영, 윤채현, 이가은, 생체신호를 활용한 음원에 따른 생리적·심리적 영향 분석, 한국소음진동공학회 추계
+              학술발표대회, 여수, 2023.
+          - text: >-
+              김태희, 홍주영, ISO TS 12913-2 사운드스케이프 감성 평가어휘 한국어 부합화, 추계 한국소음진동공학회,
+              여수, 2023.
+          - text: >-
+              박태호, 이지원, 김건형, 홍주영, 설문조사를 통한 다양한 카페 공간의 음환경 분석, 대한건축학회 대전 세종 충남 지회
+              학술발표대회, 천안, 2023.
+          - text: >-
+              최제우, 이가은, 안덕규, 신윤수, 정나영, 홍주영, 음원 종류에 따른 생체신호 및 심리 반응 영향, 대한건축학회 대전
+              세종 충남 지회 학술발표대회, 천안, 2023.
+          - text: >-
+              최원종, 박경은, 강소형, 김민휘, 홍주영, 제로에너지 커뮤니티 구현을 위한 차세대 지역냉난방 시스템의 에너지 저감
+              효과 분석, 대한건축학회 대전 세종 충남 지회 학술발표대회, 천안, 2023.
+          - text: >-
+              박경은, 최원종, 강소형, 김민휘, 홍주영, 차세대 지역냉난방 기반 태양광·열시스템 적용성 분석, 대한건축학회 대전
+              세종 충남 지회 학술발표대회, 천안, 2023.
+      - year: 2022
+        items:
+          - text: >-
+              G.H. Kim, J.Y. Hong, Mental mapping as a qualitative approach for
+              identifying urban soundscapes, Proc. 24th International Congress
+              on Acoustics (ICA), Gyeongju, Korea, 2022.
+          - text: >-
+              T.H. Kim, J.Y. Hong, Determining preferable levels of natural
+              sounds for enhancing noisy urban environments, Proc. 24th
+              International Congress on Acoustics (ICA), Gyeongju, Korea, 2022.
+          - text: 홍주영, 도시 공공공간 사운드스케이프 설계, 한국소음진동공학회 춘계 소음진동학술대회, 창원, 2022.
+          - text: 김건희, 홍주영, 심상지도를 활용한 사운드스케이프 평가, 한국소음진동공학회 춘계 학술발표대회, 창원, 2022.
+          - text: >-
+              김태희, 홍주영, 도시소음 마스킹을 위한 VR 기반 최적 자연소리 레벨 평가, 한국소음진동공학회 춘계 학술발표대회,
+              창원, 2022.
+          - text: 홍주영, 자연음을 이용한 도로교통 소음 마스킹 효과의 정량적 평가, 대한건축학회 춘계 학술발표대회, 창원, 2022.
+          - text: >-
+              문완기, 안수경, 장서진, 김건희, 홍주영, 음반사를 활용한 오픈 플랜 오피스에서의 스피치 프라이버시 확보
+              방안,대한건축학회 대전-세종-충남지회 학술대회, 대전, 2022.
+          - text: >-
+              이상현, 윤채현, 심효원, 김태희, 홍주영, 개방형 사무실에서 물소리 사운드마스킹의 음환경 평가 및 인지 기능 영향
+              분석,대한건축학회 대전-세종-충남지회 학술대회, 대전, 2022.
+          - text: >-
+              홍주영,김건희, 김태희, 이상현, 윤채현, 사운드스케이프 디자인 유형 분류 및 사례 조사, 한국소음진동공학회 추계
+              학술발표대회, 제주, 2022.
+          - text: >-
+              김건희, 홍주영, 텍스트마이닝 기법을 활용한 사운드스케이프 분석, 한국소음진동공학회 추계 학술발표대회, 제주,
+              2022.
+          - text: >-
+              김태희, 홍주영, 도로교통 소음 마스킹을 위한 최적 자연소리 레벨 차이역, 한국소음진동공학회 추계 학술발표대회, 제주,
+              2022.
+          - text: 김건희, 홍주영, 인지지도를 활용한 도시 음환경의 정성적 평가, 대한건축학회 추계 학술발표대회, 제주, 2022.
+          - text: >-
+              김태희, 홍주영, 도로교통 소음레벨 변화에 따른 최적 자연소리 마스킹 레벨, 대한건축학회 추계 학술발표대회, 제주,
+              2022.
+      - year: 2021
+        items:
+          - text: >-
+              S.C. Lee, J.Y. Hong, Characterizing acoustic features of machinery
+              noises on construction sites, Proc. the 12th International
+              Symposium on Heating, Ventilation and Air Conditioning (ISHVAC
+              2021), Seoul, Korea, 2021.
+          - text: >-
+              J.Y. Hong, B. Lam, Z.T. Ong, K. Ooi, W.S. Gan, S.C. Lee,
+              Perceptual assessment of operation noises of equipment on
+              construction sites, Proc. Euronoise, Maderia, Portugal, 2021.
+          - text: >-
+              T. Wong, B. Lam, K. Watcharasupat, K. Ooi, Z.T. Ong, F. A.
+              Karnapi, W.S. Gan, J.Y. Hong, S. Yeong, I. Lee, Assessment of
+              inter-IC sound microelectromechanical systems microphones for
+              soundscape reporting, Proc. Internoise, Washington DC, USA, 2021.
+          - text: >-
+              F. A. Karnapi, B. Lam, K. Ooi, Y.T. Lau, K. Watcharasupat, Z.T.
+              Ong, T. Wong, W.S. Gan, J.Y. Hong, S. Yeong, I. Lee, Development
+              of a feedback interface for in-situ soundscape evaluation, Proc.
+              Internoise, Washington DC, USA, 2021.
+          - text: >-
+              김용희, 이장원, 이성찬, 홍주영, 서로사, PA스피커 배치간격에 따른 지하철 승강장 내 음장분포 영향,
+              한국소음진동공학회 추계 학술발표대회, 2021.
+          - text: 홍주영, 증강현실 기술 기반 자연소리를 이용한 사운드스케이프 디자인, 한국소음진동공학회 추계 학술발표대회, 2021.
+          - text: >-
+              이찬, 조재희, 고정현, 김수빈, 이승준, 홍주영, 코로나 시대 가림막이 교실 내 음성명료도에 미치는 영향, 2021년
+              대한건축학회 대전세종충남지회 학술대회, 2021.
+      - year: 2020
+        items:
+          - text: >-
+              B. Lam, Y.X. Tan, J. Heng, J.Y. Hong, Z.T. Ong, W.S. Gan, Virtual,
+              augmented and mixed reality tools in soundscape evaluation and
+              design, Proc. Internoise, Seoul, Korea, 2020.
+          - text: >-
+              K. Ooi, J.Y. Hong, B. Lam, Z.T. Ong, W.S. Gan, A deep learning
+              approach for modelling perceptual attributes of soundscapes, Proc.
+              Internoise, Seoul, Korea, 2020.
+      - year: 2019
+        items:
+          - text: >-
+              Z.T. Ong, J.Y. Hong, B. Lam, K. Ooi, W.S. Gan, J. Kang, S. Yeong,
+              I Lee, S.T. Tan, Prediction models of desirable levels of birdsong
+              and water sound in a noisy environment: A laboratory experiment
+              based on virtual reality, Proc. International Congress on
+              Acoustics (ICA), Aachen, Germany, 2019.
+          - text: >-
+              B. Lam, J.Y. Hong, Z.T. Ong, K. Ooi, W.S. Gan, J. Kang, S. Yeong,
+              I Lee, S.T. Tan, Evaluation of preferred levels of natural sounds
+              in situ environment through an augmented reality device, Proc.
+              International Congress on Acoustics (ICA), Aachen, Germany, 2019.
+          - text: >-
+              J.Y. Hong, B. Lam, Z.T. Ong, W.S. Gan, J. Feng, S.T Tan, Effect of
+              spatial separation between traffic noise and water sound on
+              soundscape assessment, Proc. Internoise, Madrid, Spain, 2019.
+          - text: >-
+              B. Lam, J.Y. Hong, Z.T. Ong, W.S. Gan, J. Kang, J. Feng, S.T Tan,
+              Influence of parametrically-decoded First-order ambisonics
+              reproduction in cinematic virtual-reality-based soundscape
+              evaluation, Proc. Internoise, Madrid, Spain, 2019.
+      - year: 2018
+        items:
+          - text: >-
+              S.C. Lee, J.H. Kim, J.Y. Hong, Survey on adverse impacts of
+              construction noises through construction stages, Proc.Internoise,
+              Chicago, USA, 2018.
+          - text: >-
+              B. Lam, J.Y. Hong, Z.T. Ong, W.S. Gan, Reliability of wrist-worn
+              sensors for measuring physiological responses in soundscape
+              assessments, Proc. Internoise, Chicago, USA, 2018.
+          - text: >-
+              J.Y. Hong, B. Lam, Z.T. Ong, W.S Gan, Effect of apparent source
+              width of fountain sounds on masking traffic noise, Proc.
+              International Congress on Sound and Vibration 2018, Hiroshima,
+              Japan, 2018.
+          - text: >-
+              Z.T. Ong, B. Lam, J.Y. Hong, K. Ooi, W.S Gan, Selecting birdsongs
+              for auditory masking: a clustering approach based on
+              psychoacoustic parameters, Proc. International Congress on Sound
+              and Vibration 2018, Hiroshima, Japan, 2018.
+          - text: >-
+              S.C. Lee, J.Y. Hong, J.H. Lee, Characterization of construction
+              noises based on spectra-temporal acoustic parameters, Proc.
+              International Congress on Sound and Vibration 2018, Hiroshima,
+              Japan, 2018.
+      - year: 2017
+        items:
+          - text: >-
+              J.Y. Hong, B. Lam, Z.T. Ong, R. Gupta, W.S. Gan, S.H. Chong, J.
+              Feng, Appropriate levels of natural sounds to enhance soundscapes
+              in urban areas, Proc. Internoise, Hong Kong, 2017.
+          - text: >-
+              Z.T. Ong, J.Y. Hong, B. Lam, K. Ooi, R. Gupta, W.S. Gan, S.H.
+              Chong, J. Feng, Effect of masker orientation on masking efficacy
+              in soundscape applications, Proc. Internoise, Hong Kong, 2017.
+          - text: >-
+              K. OoI, J.Y. Hong, B. Lam, Z.T. Ong, W.S. Gan, Validation of
+              binaural recordings with head tracking for use in soundscape
+              evaluation, Proc. Internoise, Hong Kong, 2017.
+          - text: >-
+              S.M. Kim, J.Y. Hong, J.Y. Jeon, The relation between particle
+              number concentration and high frequency sound level of traffic
+              noise, Proc. Internoise, Hong Kong, 2017.
+          - text: >-
+              J.Y. Hong, B. Lam, Z.T. Ong, R. Gupta, W.S Gan, Suitability of
+              natural sounds to enhance soundscape quality in urban residential
+              areas, Proc. International Congress on Sound and Vibration 2017,
+              London, UK, 2017.
+      - year: 2016
+        items:
+          - text: >-
+              J.Y. Hong, J.Y. Jeon, Relationship between soundscapes and
+              landscape factors in urban commercial spaces, Proc. Internoise,
+              Hamburg, Germany, 2016.
+          - text: >-
+              S.M. Kim, J.Y. Hong, J.Y. Jeon, Investigating the relationship
+              between particulate matter and traffic sound levels, Proc. DAGA,
+              Aachen, Germany, 2016.
+      - year: 2015
+        items:
+          - text: >-
+              J.Y. Hong, J.Y. Jeon, Assessing the relationships between
+              soundscape and landscape in urban environment, Proc. Internoise,
+              San Francisco, USA, 2015.
+          - text: >-
+              H.S. Lim, J.Y. Hong, J.Y. Jeon, Uncertainty of measuring
+              reverberation time at low frequency in a residential building,
+              Proc. Internoise, San Francisco, USA, 2015.
+          - text: >-
+              S.M. Kim, J.Y. Hong, J.Y. Jeon, Landscape factors affecting
+              soundscape in urban environments, Proc. International Congress on
+              Sound and Vibration (ICSV), Florence, Italy, 2015.
+          - text: >-
+              S.M. Kim, J.Y. Hong, J.Y. Jeon, Classification of heavy-weight
+              floor impact sounds based on perceptual noise levels and
+              annoyance, Proc. Euronoise 2015, Maastricht, Netherland, 2015.
+          - text: >-
+              J.Y. Jeon, J.Y. Hong, H. S. Jang, Appropriate background noise
+              level regarding speech privacy and annoyance in a train cabin,
+              Proc. Euronoise 2015, Maastricht, Netherland, 2015.
+      - year: 2014
+        items:
+          - text: >-
+              J.Y. Hong, J.Y. Jeon, Soundscape mapping in urban contexts using
+              GIS techniques, Proc. Internoise 2014, Melbourne, Australia, 2014.
+          - text: >-
+              J.Y. Hong, J. Y. Jeon, Enhancement of acoustic environment with
+              regard to speech privacy and annoyance in passenger cars of
+              high-speed trains, Proc. ICBEN, Nara, Japan, 2014.
+          - text: >-
+              S.M. Oh, J.Y. Hong, J. Y. Jeon, Effect of the room acoustical
+              characteristics on the annoyance of floor impact sounds, Proc.
+              Forum Acusticum, Krakow, Poland, 2014.
+          - text: >-
+              S.M. Oh, J.Y. Hong, J.Y. Jeon, Laboratory experiments for speech
+              intelligibility and speech privacy in passenger cars of high speed
+              trains, Proc. Meeting of the Acoustical Society of America, Rhode
+              Island, USA, 2014.
+          - text: >-
+              J. Forssén, M. Hornikx, B.V.D. Aa, M. Nilsson, M. Rådsten-Ekman,
+              J. Defrance, P. Jean, F. Koussa, J. Maillard, D. V. Maercke, K.
+              Attenborough, I. Bashir, S. Taherzadeh, H. Benkreira, K.
+              Horoshenkov, A. Khan, J. Kang, Y. Smyrnova, D. Botteldooren, B.D.
+              Coensel, T.V. Renterghem, R. Klæboe, M. Mosslemi, K. Veisten, M.
+              Männel, B. Vincent, J.Y. Hong, J.Y. Jeon, Toolbox from the EC FP7
+              HOSANNA project for the reduction of road and rail traffic noise
+              in the outdoor environment, Proc. Transport Research Arena 2014,
+              Paris, France, 2014.
+      - year: 2013
+        items:
+          - text: >-
+              J.Y. Jeon, J.Y. Hong, Structural equation modeling of soundscape
+              perception based on urban contexts, Proc. Meeting of the
+              Acoustical Society of America, San Francisco, USA, 2013.
+          - text: >-
+              J.Y. Hong, J.Y. Jeon, Structural equation modelling of urban
+              soundscape based on subjective and objective characteristics of
+              urban environment, Proc. International Symposium on Temporal
+              Design (ISTD), Taipei, Taiwan, 2013.
+          - text: >-
+              I.H. Hwang, J.Y. Hong, J.Y. Jeon, Soundscape evaluation in urban
+              religious spaces through social surveys and soundwalk, Proc.
+              AIA-DAGA, Merano, Italy, 2013.
+          - text: >-
+              H.S. Jang, J.Y. Hong, J.Y. Jeon, Objective and subjective
+              assessment of sound environments in urban parks for soundscape
+              design, Proc. AIA-DAGA, Merano, Italy, 2013.
+          - text: >-
+              J.Y. Hong, J.Y. Jeon, Factors affecting perception of noise
+              barriers' performance, Proc. AIA-DAGA, Merano, Italy, 2013.
+      - year: 2012
+        items:
+          - text: >-
+              J.Y. Hong, H.S. Jang, J.Y. Jeon, Evaluation of noise barriers for
+              sound scape perception through laboratory experiments, Acoustics,
+              Nantes, France, 2012.
+          - text: >-
+              J.Y. Jeon, I.H. Hwang, J.Y. Hong, Assessment of tranquility in an
+              urban church garden, Proc. Meeting of the Acoustical Society of
+              America, Hong Kong, 2012.
+          - text: >-
+              J.Y. Hong, J.Y. Jeon, Enhancement of soundscapes using natural
+              sounds in urban spaces, Proc. Meeting of the Acoustical Society of
+              America, Hong Kong, 2012.
+          - text: >-
+              M.E. Nilsson, J.Y. Jeon, J.Y. Hong, H.S. Jang, A soundwalk study
+              on the relationship between soundscape and overall quality of
+              urban outdoor place, Proc. Meeting of the Acoustical Society of
+              America, Hong Kong, 2012.
+          - text: >-
+              J.Y. Hong, J.Y. Jeon, Application of soundscape design elements in
+              urban streetscape design, AESOP, Ankara, Turkey, 2012.
+          - text: >-
+              J.Y. Jeon, I.H. Hwang, J.Y. Hong, Soundscapes in urban church
+              gardens, Euronoise, Prague, 2012.
+          - text: >-
+              I.H. Hwang, J.Y. Hong, J.Y. Jeon, Investigation of tranquility in
+              urban religious places, Proc. Meeting of the Acoustical Society of
+              America, Kansas City, USA, 2012.
+          - text: >-
+              H.S. Jang, J.Y. Hong, J.Y. Jeon, The role of acoustical
+              characteristics for enhancement of acoustic comfort in high-speed
+              train passenger cars, Proc. Meeting of the Acoustical Society of
+              America, Kansas City, USA, 2012.
+      - year: 2011
+        items:
+          - text: >-
+              J.Y. Jeon, P.J. Lee, J.Y. Hong, Design elements of urban
+              soundscape derived from individual soundwalk, Proc. Internoise,
+              Osaka, Japan, 2011.
+          - text: >-
+              P.J. Lee, J.Y. Hong, J.Y. Jeon, Assessment of high speed train
+              noise as a concept of soundscape, Proc. Internoise, Osaka, Japan,
+              2011.
+          - text: >-
+              J.Y. Jeon, P.J. Lee, J.Y. Hong, Effects of contexts on perception
+              of urban soundscape, Proc. Meeting of the Acoustical Society of
+              America, Seattle, USA, 2011.
+          - text: >-
+              J.Y. Hong, P.J. Lee, J.Y. Jeon, Individual soundwalk methodology
+              for assessment of urban soundscape, Proc. Meeting of the
+              Acoustical Society of America, Seattle, USA, 2011.
+      - year: 2010
+        items:
+          - text: >-
+              J.Y. Hong, P.J. Lee, B.K. Lee, J.Y. Jeon, Assessing the measures
+              for speech privacy in open plan offices, Proc. International
+              Symposium on Room Acoustics, Melbourne, Australia, 2010.
+          - text: >-
+              J.Y. Hong, P.J. Lee, J.Y. Jeon, Evaluation of urban soundscape
+              using soundwalking, Proc. International Congress on Acoustics,
+              Sydney, Australia, 2010.
+          - text: >-
+              P. J. Lee, J.Y. Hong, J.Y. Jeon, H.I. Koh, Perception of
+              soundscape with rail way in Korea, Proc. Internoise 2010, Lisbon,
+              Portugal, 2010.
+          - text: >-
+              J.Y. Hong, P.J. Lee, J.Y. Jeon, Measures for speech privacy in
+              open plan office, Proc. Internoise 2010, Lisbon, Portugal, 2010.
+    title: Conference Proceedings
+    page_title: Conference Proceedings
+    button: Proc.
+    slug: proceedings
+    main: false
+  - years:
+      - items:
+          - text: >-
+              G.H. Kim, T.H. Kim, J.Y. Hong, Soundscape Across Languages:
+              Theories and Applications of Survey Translations (Chapter 11
+              Soundscape Attributes Translation: Case study of Korean),
+              Springer, Feb./2027. (ISBN: 978-981-92-4991-6 ).
+            image: /images/publications/book-1.jpg
+          - text: >-
+              홍주영, KGBC 건축환경학 (11장 음환경), 한국그린빌딩협의회, Sep./2026. (ISBN:
+              979-11-994427-1-9).
+            image: /images/publications/book-2.png
+          - text: >-
+              홍주영, 시대의 결 건축의 겹 (15장 감정을 읽는 미래건축 공간: 뇌과학과 건축 공간이 만나다.), 기문당,
+              Dec./2025. (ISBN: 9791194504740 ).
+            image: /images/publications/book-3.jpg
+          - text: >-
+              J.Y. Hong, P.J. Lee, J.Y. Jeon, Handbook of Research on
+              Perception-Driven Approaches to Urban Assessment and Design:
+              Chapter 3. Assessments of urban soundscape: Case studies in Seoul,
+              Korea, IGI Global, pp. 46-72, Jan./2018. (ISBN:
+              978-1-5225-3637-6).
+            image: /images/publications/book-4.jpg
+          - text: >-
+              J.Y. Jeon, J.Y. Hong, 도시 사운드스케이프 디자인(Urban Soundscape Design),
+              Jipmoondang (집문당), pp.1-225, Apr./2016. (ISBN 978-89-303-1720-7).
+              2017 세종 우수 학술도서
+            image: /images/publications/book-5.jpg
+          - text: >-
+              M.E. Nilsson, D. Botteldooren, J.Y. Jeon, M. Rådsten-Ekman, B.D.
+              Coensel, J.Y. Hong, J. Maillard, and B. Vincent, Environmental
+              Methods for Transport Noise Reduction: Chapter 9. Perceptual
+              effects of noise mitigation, Taylor & Francis Group, pp.195-219,
+              Sep./2014. (ISBN 978-1-4822-8877-3).
+            image: /images/publications/book-6.jpg
+    title: Books and Chapters
+    page_title: Books and Chapters
+    button: Books
+    slug: books-and-chapters
+    main: true
+covers:
+  - /images/publications/cover-1.jpg
+  - /images/publications/cover-2.jpg
+  - /images/publications/cover-3.jpg
+  - /images/publications/cover-4.jpg
+  - /images/publications/cover-5.jpg
+  - /images/publications/cover-6.jpg
