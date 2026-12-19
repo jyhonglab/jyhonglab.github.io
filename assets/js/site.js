@@ -59,3 +59,26 @@ document.querySelectorAll('.hcar').forEach(function (car) {
   window.addEventListener('resize', draw);
   draw();
 });
+
+// Professor / Members: Google Scholar · ResearchGate · ORCID 링크를 아이콘으로 표시
+(function () {
+  var ICONS = [
+    { test: /scholar\.google/, label: 'Google Scholar', cls: 'gs',
+      svg: '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6.8 9.2v4.1L12 20l6.8-3.7v-4.1L12 16l-6.8-3.8z"/></svg>' },
+    { test: /researchgate\.net/, label: 'ResearchGate', cls: 'rg',
+      svg: '<svg viewBox="0 0 24 24"><text x="12" y="16.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="currentColor">R<tspan font-size="9" dy="-3">G</tspan></text></svg>' },
+    { test: /orcid\.org/, label: 'ORCID', cls: 'orcid',
+      svg: '<svg viewBox="0 0 24 24"><text x="12" y="16.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="currentColor">iD</text></svg>' }
+  ];
+  document.querySelectorAll('.prof-info p, .person-info li').forEach(function (el) {
+    if (!/Google Scholar|ResearchGate|ORCID/.test(el.textContent)) return;
+    var html = '';
+    el.querySelectorAll('a').forEach(function (a) {
+      var ic = ICONS.filter(function (i) { return i.test.test(a.href); })[0];
+      if (ic) html += '<a class="sns ' + ic.cls + '" href="' + a.href + '" target="_blank" rel="noopener" title="' + ic.label + '" aria-label="' + ic.label + '">' + ic.svg + '</a>';
+    });
+    if (!html) { el.remove(); return; }          // 주소가 없는 줄은 숨김
+    el.innerHTML = html;
+    el.classList.add('sns-row');
+  });
+})();

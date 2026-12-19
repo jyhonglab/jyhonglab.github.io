@@ -389,3 +389,14 @@ p { margin: 0 0 12px; }
 .px-top { margin-left: auto; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: #5f6368; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
 .px-top:hover { background: #202124; border-color: #202124; color: #fff; }
 .px-top svg { width: 16px; height: 16px; }
+
+/* ── Google Scholar · ResearchGate · ORCID 아이콘 ── */
+.sns-row { display: flex; gap: 8px; align-items: center; }
+.person-info li.sns-row { list-style: none; margin-left: -20px; margin-top: 4px; }
+.sns, .person-info li a.sns, .prof-info a.sns { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 6px; color: #fff; text-decoration: none; transition: transform .15s, opacity .15s; }
+.sns:hover { transform: translateY(-2px); opacity: .85; }
+.sns svg { width: 20px; height: 20px; }
+.sns.gs { background: #4285f4; }
+.sns.rg { background: #00ccbb; }
+.sns.orcid { background: #a6ce39; border-radius: 50%; }
+.sns-row a.sns { color: #fff !important; }
