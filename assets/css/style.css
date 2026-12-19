@@ -416,8 +416,8 @@ p { margin: 0 0 12px; }
 .hero2-title { margin: 0 0 30px; font-size: 64px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
 .hero2-title em { font-style: normal; color: #D4ED91; }
 .hero2-desc { margin: 0 0 42px; font-size: 19px; line-height: 1.75; font-weight: 400; color: rgba(255,255,255,.88); max-width: 680px; }
-.hero2-btns { display: flex; gap: 16px; flex-wrap: wrap; }
-.hero2-btns a { display: inline-block; padding: 14px 30px; border-radius: 3px; font-size: 18px; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
+.hero2-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero2-btns a { display: inline-block; padding: 8px 20px; border-radius: 3px; font-size: 16px; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
 .hero2-btns a.solid { background: #fff; color: #1b2c4f; border: 1px solid #fff; }
 .hero2-btns a.solid:hover { background: #e8eef8; }
 .hero2-btns a.line { color: #fff; border: 1px solid rgba(255,255,255,.75); }
@@ -430,7 +430,7 @@ p { margin: 0 0 12px; }
   .hero2-kicker { font-size: 14px; margin-bottom: 18px; }
   .hero2-title { font-size: 38px; }
   .hero2-desc { font-size: 16px; margin-bottom: 30px; }
-  .hero2-btns a { padding: 11px 22px; font-size: 16px; }
+  .hero2-btns a { padding: 7px 16px; font-size: 15px; }
   .intro2 { margin-top: 36px; text-align: left; }
 }
 .home-sec { scroll-margin-top: 16px; }
@@ -439,20 +439,3 @@ p { margin: 0 0 12px; }
 #sec-news { margin-top: 64px; }
 .home-sec .block-title .px-top { margin-left: auto; align-self: center; }
 .hero2-title { text-shadow: 0 2px 12px rgba(0,0,0,.25); }
-/* Home: 아래 내용을 사진 좌우 끝에 맞춤, 화면 폭에 따라 한 줄 게시물 수 조정 */
-.page.home { max-width: none; padding: 0; }
-.page.home .block-title { padding-left: 0; }
-.page.home .hcar-btn { top: 38%; }
-.page.home .hcar-btn.prev { left: 10px; }
-.page.home .hcar-btn.next { right: 10px; }
-.page.home #sec-news .hcar, .page.home #sec-pubs .hcar { --per: 3; }
-.page.home #sec-seminars .hcar { --per: 4; }
-@media (min-width: 1280px) {
-  .page.home #sec-news .hcar, .page.home #sec-pubs .hcar { --per: 4; }
-  .page.home #sec-seminars .hcar { --per: 5; }
-}
-@media (min-width: 1700px) {
-  .page.home #sec-news .hcar, .page.home #sec-pubs .hcar { --per: 5; }
-  .page.home #sec-seminars .hcar { --per: 6; }
-}
-@media (max-width: 860px) { .page.home { padding: 0 20px; } }

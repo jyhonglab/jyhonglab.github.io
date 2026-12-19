@@ -65,4 +65,4 @@ permalink: /publications/
   window.PUB_KEYWORDS = {{ site.data.keywords | jsonify }};
 </script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script src="{{ '/assets/js/pubs.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/pubs.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
