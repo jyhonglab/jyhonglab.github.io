@@ -3,9 +3,15 @@ layout: page
 title: Members
 permalink: /members/
 ---
+{% comment %} 제목이 "| " 뒤에 Lab Members / Undergraduate research assistants / Undergraduate students (Final year projects) / Alumni 로 끝나는 그룹에 바로가기 버튼과 ↑ 버튼이 붙습니다 {% endcomment %}
+<div class="pub-buttons mem-buttons">
+  {% for g in site.data.members.groups %}{% assign t = g.title | split: "| " | last %}{% assign lbl = "" %}{% case t %}{% when "Lab Members" %}{% assign lbl = "Lab Members" %}{% when "Undergraduate research assistants" %}{% assign lbl = "Research Assistants" %}{% when "Undergraduate students (Final year projects)" %}{% assign lbl = "FYP Students" %}{% when "Alumni" %}{% assign lbl = "Alumni" %}{% endcase %}{% if lbl != "" %}<a href="#g{{ forloop.index }}">{{ lbl }}</a>{% endif %}{% endfor %}
+</div>
 {% for g in site.data.members.groups %}
-<section class="member-group">
-  <h2 class="sec-title">{{ g.title }}</h2>
+{% assign t = g.title | split: "| " | last %}
+{% assign jump = false %}{% if t == "Lab Members" or t == "Undergraduate research assistants" or t == "Undergraduate students (Final year projects)" or t == "Alumni" %}{% assign jump = true %}{% endif %}
+<section class="member-group" id="g{{ forloop.index }}">
+  <h2 class="sec-title{% if jump %} with-top{% endif %}">{{ g.title }}{% if jump %}<button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button>{% endif %}</h2>
   {% for m in g.people %}
   <div class="person">
     <div class="person-photo">{% if m.photo and m.photo != "" %}<img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}</div>
@@ -18,3 +24,8 @@ permalink: /members/
   {% if g.list and g.list.size > 0 %}<ul class="name-list">{% for it in g.list %}<li>{{ it }}</li>{% endfor %}</ul>{% endif %}
 </section>
 {% endfor %}
+<script>
+  document.querySelectorAll('.mem-buttons a').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); var t = document.querySelector(a.getAttribute('href')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  });
+</script>

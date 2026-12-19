@@ -133,7 +133,7 @@ p { margin: 0 0 12px; }
 .album-index { text-align: center; margin-top: -40px; }
 .years-title { font-size: 21.33px; margin-bottom: 40px; }
 .year-link { font-size: 21.33px; margin-bottom: 26px; }
-.year-link a { font-weight: 300; text-decoration: underline; }
+.year-link a { font-weight: 300; text-decoration: none; }
 .photo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 23px; }
 .photo-grid figure { margin: 0; }
 .photo-grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
@@ -392,11 +392,17 @@ p { margin: 0 0 12px; }
 
 /* ── Google Scholar · ResearchGate · ORCID 아이콘 ── */
 .sns-row { display: flex; gap: 8px; align-items: center; }
-.person-info li.sns-row { list-style: none; margin-left: -20px; margin-top: 4px; }
+.person-info li.sns-row { list-style: none; margin-left: 0; margin-top: 4px; }
 .sns, .person-info li a.sns, .prof-info a.sns { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 6px; color: #fff; text-decoration: none; transition: transform .15s, opacity .15s; }
 .sns:hover { transform: translateY(-2px); opacity: .85; }
 .sns svg { width: 20px; height: 20px; }
-.sns.gs { background: #4285f4; }
-.sns.rg { background: #00ccbb; }
-.sns.orcid { background: #a6ce39; border-radius: 50%; }
+.sns.gs { background: #8fb0ec; }
+.sns.rg { background: #7fcfc6; }
+.sns.orcid { background: #c3dc86; border-radius: 50%; }
 .sns-row a.sns { color: #fff !important; }
+
+/* ── Members 바로가기 · 위로가기 ── */
+.mem-buttons { grid-template-columns: repeat(4, 1fr); }
+.member-group { scroll-margin-top: 16px; }
+.sec-title.with-top { display: flex; align-items: center; }
+.sec-title.with-top .px-top { margin-left: auto; }
