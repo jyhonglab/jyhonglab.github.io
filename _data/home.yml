@@ -4,11 +4,21 @@
 # - Seminar Series: _data/seminars.yml 의 세미나가 자동으로 나옵니다.
 
 hero: /images/home/hero.jpg
+hero_title1: Human-centered
+hero_title2: Architectural-Urban Acoustics
+hero_title3: Laboratory
+hero_desc: We explore human-centered architectural and urban environments for sustainable cities, designing comfortable and eco-friendly soundscapes through holistic analyses of psycho-physical environmental data.
+hero_buttons:
+- label: News
+  url: '#sec-news'
+- label: Publication
+  url: '#sec-pubs'
+- label: Seminar
+  url: '#sec-seminars'
 logo: /images/home/logo.png
 intro:
 - '충남대학교 인간 중심 건축-도시 환경 음향 연구실 (Human-centered Architectural-Urban Acoustics Lab: HAUA) 방문을 환영합니다.  HAUA는 지속가능한 도시를 위한 인간 중심의 건축 도시 환경이 무엇인지 고민하고 상상합니다. 특히, 인지-물리적 환경 데이터 분석을 통해서 친환경적이고 쾌적한 건축 도시 음환경을 구현할 수 있는 방법을 연구하고 있습니다.'
 - Welcome to the Human-centered Architectural-Urban Acoustics Lab (HAUA). The HAUA Lab is dedicated to research for human perception-driven acoustic design solutions for sustainable cities through a multi-disciplinary approach. Particularly, we aim to design sustainable buildings and urban environments based on holistic analyses of psycho-physical environmental data.
-links: <a href="/professor/">Professor</a> | <a href="/research/">Research</a> | <a href="/publications/">Publication</a> | <a href="/news/">News</a>
 recent_news_count: 9
 publications:
 - image: /images/home/pub-01.png

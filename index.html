@@ -4,21 +4,19 @@ title: Home
 permalink: /
 ---
 {% assign h = site.data.home %}
-<div class="hero" style="background-image:url('{{ h.hero | relative_url }}')"></div>
+<section class="hero2">
+  <div class="hero2-bg" style="background-image:url('{{ h.hero | relative_url }}')"></div>
+  <div class="hero2-inner">
+    <h1 class="hero2-title">{{ h.hero_title1 }}<br><em>{{ h.hero_title2 }}</em><br>{{ h.hero_title3 }}</h1>
+    <p class="hero2-desc">{{ h.hero_desc }}</p>
+    <div class="hero2-btns">{% for b in h.hero_buttons %}<a class="{% if forloop.first %}solid{% else %}line{% endif %}" href="{{ b.url }}">{{ b.label }}</a>{% endfor %}</div>
+  </div>
+</section>
 <div class="page home">
-  <section class="intro">
-    <div class="intro-logo"><img src="{{ h.logo | relative_url }}" alt="HAUA Lab"></div>
-    <div class="intro-text">
-      {% for p in h.intro %}<p>{{ p }}</p>{% endfor %}
-      <p class="quick-links">{{ h.links }}</p>
-    </div>
-  </section>
-
-  <hr class="divider">
 
   {% comment %} ── Recent News: news.yml 의 최신 소식이 자동으로 나옵니다 ── {% endcomment %}
-  <section>
-    <p class="block-title"><b>Recent News</b> <span class="sep">|</span> <a href="{{ '/news/' | relative_url }}">+ read more</a></p>
+  <section id="sec-news" class="home-sec">
+    <p class="block-title"><b>Recent News</b> <span class="sep">|</span> <a href="{{ '/news/' | relative_url }}">+ read more</a><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
     <div class="hcar" data-per="3">
       <div class="hcar-track">
         {% assign count = 0 %}
@@ -37,8 +35,8 @@ permalink: /
 
   <hr class="divider">
 
-  <section>
-    <p class="block-title"><b>Recent Publications</b> <span class="sep">|</span> <a href="{{ '/publications/' | relative_url }}">+ read more</a></p>
+  <section id="sec-pubs" class="home-sec">
+    <p class="block-title"><b>Recent Publications</b> <span class="sep">|</span> <a href="{{ '/publications/' | relative_url }}">+ read more</a><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
     <div class="hcar" data-per="3">
       <div class="hcar-track">
         {% for p in h.publications %}
@@ -54,8 +52,8 @@ permalink: /
   <hr class="divider">
 
   {% comment %} ── Seminar Series: seminars.yml 의 세미나가 최신순으로 자동으로 나옵니다 ── {% endcomment %}
-  <section>
-    <p class="block-title"><b>Seminar Series</b> <span class="sep">|</span> <a href="{{ '/seminars/' | relative_url }}">+ read more</a></p>
+  <section id="sec-seminars" class="home-sec">
+    <p class="block-title"><b>Seminar Series</b> <span class="sep">|</span> <a href="{{ '/seminars/' | relative_url }}">+ read more</a><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
     <div class="hcar" data-per="4">
       <div class="hcar-track">
         {% for y in site.data.seminars %}{% for s in y.items %}
@@ -68,3 +66,8 @@ permalink: /
     </div>
   </section>
 </div>
+<script>
+  document.querySelectorAll('.hero2-btns a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) { var t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
+  });
+</script>

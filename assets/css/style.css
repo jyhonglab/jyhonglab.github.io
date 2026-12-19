@@ -406,3 +406,53 @@ p { margin: 0 0 12px; }
 .member-group { scroll-margin-top: 16px; }
 .sec-title.with-top { display: flex; align-items: center; }
 .sec-title.with-top .px-top { margin-left: auto; }
+
+/* ── Home hero (dark overlay style) ── */
+.hero2 { position: relative; min-height: 620px; display: flex; align-items: center; overflow: hidden; color: #fff; font-family: "Source Sans 3", Roboto, "Malgun Gothic", sans-serif; }
+.hero2-bg { position: absolute; inset: 0; background: #555 center/cover no-repeat; }
+.hero2::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.66) 0%, rgba(0,0,0,.5) 50%, rgba(0,0,0,.1) 100%); }
+.hero2-inner { position: relative; z-index: 1; padding: 80px 60px 80px 64px; max-width: 1000px; }
+.hero2-kicker { display: flex; align-items: center; gap: 14px; margin: 0 0 26px; font-size: 17px; font-weight: 600; letter-spacing: .01em; }
+.hero2-title { margin: 0 0 30px; font-size: 64px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
+.hero2-title em { font-style: normal; color: #D4ED91; }
+.hero2-desc { margin: 0 0 42px; font-size: 19px; line-height: 1.75; font-weight: 400; color: rgba(255,255,255,.88); max-width: 680px; }
+.hero2-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+.hero2-btns a { display: inline-block; padding: 14px 30px; border-radius: 3px; font-size: 18px; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
+.hero2-btns a.solid { background: #fff; color: #1b2c4f; border: 1px solid #fff; }
+.hero2-btns a.solid:hover { background: #e8eef8; }
+.hero2-btns a.line { color: #fff; border: 1px solid rgba(255,255,255,.75); }
+.hero2-btns a.line:hover { background: rgba(255,255,255,.12); }
+.intro2 { max-width: 900px; margin: 56px auto 8px; text-align: center; }
+.intro2 p { line-height: 1.9; margin: 0 0 14px; color: #444; }
+@media (max-width: 860px) {
+  .hero2 { min-height: 0; }
+  .hero2-inner { padding: 56px 22px; }
+  .hero2-kicker { font-size: 14px; margin-bottom: 18px; }
+  .hero2-title { font-size: 38px; }
+  .hero2-desc { font-size: 16px; margin-bottom: 30px; }
+  .hero2-btns a { padding: 11px 22px; font-size: 16px; }
+  .intro2 { margin-top: 36px; text-align: left; }
+}
+.home-sec { scroll-margin-top: 16px; }
+.home-sec .block-title { display: flex; align-items: baseline; gap: 8px; }
+.home-sec .block-title .sep { margin: 0; }
+#sec-news { margin-top: 64px; }
+.home-sec .block-title .px-top { margin-left: auto; align-self: center; }
+.hero2-title { text-shadow: 0 2px 12px rgba(0,0,0,.25); }
+/* Home: 아래 내용을 사진 좌우 끝에 맞춤, 화면 폭에 따라 한 줄 게시물 수 조정 */
+.page.home { max-width: none; padding: 0; }
+.page.home .block-title { padding-left: 0; }
+.page.home .hcar-btn { top: 38%; }
+.page.home .hcar-btn.prev { left: 10px; }
+.page.home .hcar-btn.next { right: 10px; }
+.page.home #sec-news .hcar, .page.home #sec-pubs .hcar { --per: 3; }
+.page.home #sec-seminars .hcar { --per: 4; }
+@media (min-width: 1280px) {
+  .page.home #sec-news .hcar, .page.home #sec-pubs .hcar { --per: 4; }
+  .page.home #sec-seminars .hcar { --per: 5; }
+}
+@media (min-width: 1700px) {
+  .page.home #sec-news .hcar, .page.home #sec-pubs .hcar { --per: 5; }
+  .page.home #sec-seminars .hcar { --per: 6; }
+}
+@media (max-width: 860px) { .page.home { padding: 0 20px; } }
