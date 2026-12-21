@@ -439,3 +439,14 @@ p { margin: 0 0 12px; }
 #sec-news { margin-top: 64px; }
 .home-sec .block-title .px-top { margin-left: auto; align-self: center; }
 .hero2-title { text-shadow: 0 2px 12px rgba(0,0,0,.25); }
+
+/* Album 연도 페이지 맨 아래: 연도 선택 버튼 */
+.album-nav { position: relative; width: max-content; margin: 64px auto 0; }
+.album-nav summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 4px; user-select: none; }
+.album-nav summary::-webkit-details-marker { display: none; }
+.album-nav summary svg { width: 18px; height: 18px; transition: transform .15s; }
+.album-nav[open] summary svg { transform: rotate(180deg); }
+.album-nav ul { position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%); min-width: 170px; margin: 0; padding: 6px 0; list-style: none; background: #fff; border: 1px solid #dadce0; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.12); z-index: 20; }
+.album-nav li a { display: block; padding: 8px 18px; font-size: 14px; color: #1c1c1c; text-decoration: none; white-space: nowrap; }
+.album-nav li a:hover { background: #f1f3f4; }
+.album-nav li a.on { font-weight: 700; background: #f1f3f4; }

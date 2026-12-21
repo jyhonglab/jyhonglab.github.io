@@ -5,7 +5,7 @@ permalink: /members/
 ---
 {% comment %} 제목이 "| " 뒤에 Lab Members / Undergraduate research assistants / Undergraduate students (Final year projects) / Alumni 로 끝나는 그룹에 바로가기 버튼과 ↑ 버튼이 붙습니다 {% endcomment %}
 <div class="pub-buttons mem-buttons">
-  {% for g in site.data.members.groups %}{% assign t = g.title | split: "| " | last %}{% assign lbl = "" %}{% case t %}{% when "Lab Members" %}{% assign lbl = "Lab Members" %}{% when "Undergraduate research assistants" %}{% assign lbl = "Research Assistants" %}{% when "Undergraduate students (Final year projects)" %}{% assign lbl = "FYP Students" %}{% when "Alumni" %}{% assign lbl = "Alumni" %}{% endcase %}{% if lbl != "" %}<a href="#g{{ forloop.index }}">{{ lbl }}</a>{% endif %}{% endfor %}
+  {% for g in site.data.members.groups %}{% assign t = g.title | split: "| " | last %}{% assign lbl = "" %}{% case t %}{% when "Lab Members" %}{% assign lbl = "Current" %}{% when "Undergraduate research assistants" %}{% assign lbl = "RA" %}{% when "Undergraduate students (Final year projects)" %}{% assign lbl = "FYP" %}{% when "Alumni" %}{% assign lbl = "Alumni" %}{% endcase %}{% if lbl != "" %}<a href="#g{{ forloop.index }}">{{ lbl }}</a>{% endif %}{% endfor %}
 </div>
 {% for g in site.data.members.groups %}
 {% assign t = g.title | split: "| " | last %}

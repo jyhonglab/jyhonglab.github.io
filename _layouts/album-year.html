@@ -14,4 +14,14 @@ layout: page
     {% endfor %}
   </div>
 </section>
+{% comment %} 맨 아래: 버튼을 누르면 연도 목록이 열리고, 연도를 고르면 그 연도 사진으로 이동 (album.yml 의 연도가 자동으로 나옵니다) {% endcomment %}
+<details class="album-nav">
+  <summary class="gbtn">Years <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 10l5 5 5-5z"/></svg></summary>
+  <ul>
+    {% for y in site.data.album %}<li><a{% if y.year == page.year %} class="on" aria-current="page"{% endif %} href="{{ '/album/' | append: y.year | append: '/' | relative_url }}">{{ y.year }}: {{ y.theme }}</a></li>{% endfor %}
+  </ul>
+</details>
+<script>
+  document.addEventListener('click', function (e) { var d = document.querySelector('.album-nav'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script>
 <div id="lb" class="lb" hidden><img alt=""><p></p></div>
