@@ -7,6 +7,7 @@ permalink: /
 <section class="hero2">
   <div class="hero2-bg" style="background-image:url('{{ h.hero | relative_url }}')"></div>
   <div class="hero2-inner">
+    <div class="hero2-kicker"><img src="{{ h.hero_icon | relative_url }}" alt="HAUA"></div>
     <h1 class="hero2-title">{{ h.hero_title1 }}<br><em>{{ h.hero_title2 }}</em><br>{{ h.hero_title3 }}</h1>
     <p class="hero2-desc">{{ h.hero_desc }}</p>
     <div class="hero2-btns">{% for b in h.hero_buttons %}<a class="{% if forloop.first %}solid{% else %}line{% endif %}" href="{{ b.url }}">{{ b.label }}</a>{% endfor %}</div>

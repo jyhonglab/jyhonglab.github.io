@@ -438,7 +438,11 @@ p { margin: 0 0 12px; }
 .home-sec .block-title .sep { margin: 0; }
 #sec-news { margin-top: 64px; }
 .home-sec .block-title .px-top { margin-left: auto; align-self: center; }
-.hero2-title { text-shadow: 0 2px 12px rgba(0,0,0,.25); }
+.hero2-title { text-shadow: 0 2px 6px rgba(0,0,0,.45), 0 8px 28px rgba(0,0,0,.55); }
+.hero2-kicker { margin-bottom: 10px; }
+.hero2-kicker img { width: 46px; height: 46px; display: block; }
+.hero2-kicker span { font-size: 26px; font-weight: 400; letter-spacing: .03em; }
+@media (max-width: 860px) { .hero2-kicker img { width: 34px; height: 34px; } .hero2-kicker span { font-size: 20px; } }
 
 /* Album 연도 페이지 맨 아래: 연도 선택 버튼 */
 .album-nav { position: relative; width: max-content; margin: 64px auto 0; }
