@@ -4,6 +4,7 @@
 # - Seminar Series: _data/seminars.yml 의 세미나가 자동으로 나옵니다.
 
 hero: /images/home/hero.jpg
+hero_video: /images/home/hero.mp4
 hero_icon: /images/home/haua-icon.svg
 hero_title1: Human-centered
 hero_title2: Architectural-Urban Acoustics

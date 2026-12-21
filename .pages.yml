@@ -185,6 +185,10 @@ content:
         label: 상단 배경 사진
         type: image
         options: { path: images/home }
+      - name: hero_video
+        label: 상단 배경 영상 (mp4, 비우면 위 사진만 보임)
+        type: file
+        options: { path: images/home, extensions: [mp4] }
       - { name: hero_title1, label: 큰 제목 1줄 (흰색), type: string }
       - { name: hero_title2, label: 큰 제목 2줄 (연두색), type: string }
       - { name: hero_title3, label: 큰 제목 3줄 (흰색), type: string }

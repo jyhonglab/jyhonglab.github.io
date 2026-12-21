@@ -5,7 +5,7 @@ permalink: /
 ---
 {% assign h = site.data.home %}
 <section class="hero2">
-  <div class="hero2-bg" style="background-image:url('{{ h.hero | relative_url }}')"></div>
+  <div class="hero2-bg" style="background-image:url('{{ h.hero | relative_url }}')">{% if h.hero_video and h.hero_video != "" %}<video class="hero2-video" autoplay muted loop playsinline preload="auto" poster="{{ h.hero | relative_url }}" aria-hidden="true"><source src="{{ h.hero_video | relative_url }}" type="video/mp4"></video>{% endif %}</div>
   <div class="hero2-inner">
     <div class="hero2-kicker"><img src="{{ h.hero_icon | relative_url }}" alt="HAUA"></div>
     <h1 class="hero2-title">{{ h.hero_title1 }}<br><em>{{ h.hero_title2 }}</em><br>{{ h.hero_title3 }}</h1>
@@ -71,4 +71,8 @@ permalink: /
   document.querySelectorAll('.hero2-btns a[href^="#"]').forEach(function (a) {
     a.addEventListener('click', function (e) { var t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
   });
+</script>
+<script>
+  /* "동작 줄이기"를 켠 사용자에게는 배경 영상을 멈추고 사진만 보여줌 */
+  (function () { var v = document.querySelector('.hero2-video'); if (v && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.style.display = 'none'; } })();
 </script>
