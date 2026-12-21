@@ -4,7 +4,6 @@ title: Album
 permalink: /album/
 ---
 <section class="album-index">
-  <p class="years-title"><b>YEARS</b></p>
   {% for a in site.data.album %}
   <p class="year-link"><b>{{ a.year }}: </b><a href="{{ '/album/' | append: a.year | append: '/' | relative_url }}">{{ a.theme }}</a></p>
   {% endfor %}
