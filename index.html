@@ -17,7 +17,7 @@ permalink: /
 
   {% comment %} ── Recent News: news.yml 의 최신 소식이 자동으로 나옵니다 ── {% endcomment %}
   <section id="sec-news" class="home-sec">
-    <p class="block-title"><b>Recent News</b> <span class="sep">|</span> <a href="{{ '/news/' | relative_url }}">+ read more</a><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
+    <p class="block-title"><b>Recent News</b><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
     <div class="hcar" data-per="3">
       <div class="hcar-track">
         {% assign count = 0 %}
@@ -37,7 +37,7 @@ permalink: /
   <hr class="divider">
 
   <section id="sec-pubs" class="home-sec">
-    <p class="block-title"><b>Recent Publications</b> <span class="sep">|</span> <a href="{{ '/publications/' | relative_url }}">+ read more</a><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
+    <p class="block-title"><b>Recent Publications</b><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
     <div class="hcar" data-per="3">
       <div class="hcar-track">
         {% for p in h.publications %}
@@ -54,7 +54,7 @@ permalink: /
 
   {% comment %} ── Seminar Series: seminars.yml 의 세미나가 최신순으로 자동으로 나옵니다 ── {% endcomment %}
   <section id="sec-seminars" class="home-sec">
-    <p class="block-title"><b>Seminar Series</b> <span class="sep">|</span> <a href="{{ '/seminars/' | relative_url }}">+ read more</a><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
+    <p class="block-title"><b>Seminar Series</b><button type="button" class="px-top" title="맨 위로" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></p>
     <div class="hcar" data-per="4">
       <div class="hcar-track">
         {% for y in site.data.seminars %}{% for s in y.items %}
