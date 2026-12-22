@@ -152,9 +152,12 @@ p { margin: 0 0 12px; }
 
 /* ── teaching ── */
 .teach-group { margin-bottom: 40px; }
-.teach-title { font-size: 16px; }
-.teach-list { padding-left: 24px; font-size: 13.33px; line-height: 22px; }
-.teach-list ul { padding-left: 24px; margin: 6px 0 12px; list-style: circle; }
+.teach-title { font-size: 18.67px; }
+.teach-list { padding-left: 24px; font-size: 16px; line-height: 26px; }
+.teach-list ul { padding-left: 24px; margin: 8px 0 16px; list-style: circle; }
+.teach-list li { margin-bottom: 8px; }
+.course-ko { display: block; }
+.course-en { display: block; font-size: 14px; line-height: 20px; color: #666; }
 
 /* ── essays ── */
 .essay-index { columns: 2; padding-left: 20px; font-size: 14px; line-height: 28px; margin-top: -40px; }
