@@ -11,15 +11,22 @@ info:
 sections:
 - title: 학력 | Education
   items:
-  - text: 공학박사, 한양대학교 건축환경공학과, Ph.D. Architectural Environmental Engineering, Hanyang University, Korea, 2015
-  - text: 공학사, 한양대학교 건축공학과, B.Sc. Architectural Engineering, Hanyang University, Korea, 2010 (Graduation Summa Cum Laude)
+  - text: 공학박사, 한양대학교 건축환경공학과 (2015)
+    sub: Ph.D. Architectural Environmental Engineering, Hanyang University, Korea
+  - text: 공학사, 한양대학교 건축공학과 (2010)
+    sub: B.Sc. Architectural Engineering, Hanyang University, Korea (Graduation Summa Cum Laude)
 - title: 경력 | Employment Records
   items:
-  - text: 부교수, 충남대학교 스마트시티건축공학과, Associate Professor, Chungnam National University, Korea (2026.03 - Present)
-  - text: 조교수, 충남대학교 스마트시티건축공학과, Assistant Professor, Chungnam National University, Korea (2021.03 - 2026.02)
-  - text: 조교수, 싱가포르기술디자인대학교 건축학과, Assistant Professor, Singapore University of Technology and Design, Singapore (2020.04 - 2021.02)
-  - text: 리콴유 리서치 펠로우, 난양이공대학교 전기전자공학과, Lee Kuan Yew Research Fellow, Nanyang Technological University, Singapore (2016.11 - 2020.03)
-  - text: 박사후 연구원, 한양대학교 건축공학과, Post-doc Researcher, Hanyang University, Korea (2015.03 - 2016.10)
+  - text: 부교수, 충남대학교 스마트시티건축공학과 (2026.03 - Present)
+    sub: Associate Professor, Chungnam National University, Korea
+  - text: 조교수, 충남대학교 스마트시티건축공학과 (2021.03 - 2026.02)
+    sub: Assistant Professor, Chungnam National University, Korea
+  - text: 조교수, 싱가포르기술디자인대학교 건축학과 (2020.04 - 2021.02)
+    sub: Assistant Professor, Singapore University of Technology and Design, Singapore
+  - text: 리콴유 리서치 펠로우, 난양이공대학교 전기전자공학과 (2016.11 - 2020.03)
+    sub: Lee Kuan Yew Research Fellow, Nanyang Technological University, Singapore
+  - text: 박사후 연구원, 한양대학교 건축공학과 (2015.03 - 2016.10)
+    sub: Post-doc Researcher, Hanyang University, Korea
 - title: 수상 | Awards
   items:
   - text: 충남대학교 공과대학 우수연구자상 (2025)
@@ -40,19 +47,30 @@ sections:
     sub: Prize of Excellent Ph.D. Thesis, Hanyang University, Korea
 - title: 학회활동 | Membership
   items:
-  - text: 미국 음향학회 회원, Member of the Acoustical Society of America (ASA)
-  - text: 국제 음향학회 회원, Member of the International Institute of Noise Control Engineering of the USA (I-INCE)
-  - text: 한국 건축친환경설비학회 회원, Member of Korean Institute of Architectural Sustainable Environment and Building System (KIAEBS)
-  - text: 한국 소음진동공학회 회원, Member of the Korean Society for Noise and Vibration Engineering (KSNVE)
-  - text: 대한건축학회 회원, Member of the Architectural Institute of Korea (AIK)
-  - text: 한국생활환경학회 회원, Member of the Architectural Institute of Korea (AIK)
+  - text: 미국 음향학회 회원
+    sub: Member of the Acoustical Society of America (ASA)
+  - text: 국제 음향학회 회원
+    sub: Member of the International Institute of Noise Control Engineering of the USA (I-INCE)
+  - text: 한국 건축친환경설비학회 회원
+    sub: Member of Korean Institute of Architectural Sustainable Environment and Building System (KIAEBS)
+  - text: 한국 소음진동공학회 회원
+    sub: Member of the Korean Society for Noise and Vibration Engineering (KSNVE)
+  - text: 대한건축학회 회원
+    sub: Member of the Architectural Institute of Korea (AIK)
+  - text: 한국생활환경학회 회원
+    sub: Member of the Architectural Institute of Korea (AIK)
 - title: 학술활동 | Academic Activities
   items:
-  - text: 대한건축학회 학회지 논문 편집위원 (2024.05.01-2026.04.30), Member of Editorial Board, Journal of AIK
-  - text: 대한건축학회 건축음향위원회 위원 (2024.05.01-2026.04.30), Member of Architectural Acoustics Committee, AIK
-  - text: 한국건축친환경설비학회 학회지 편집위원, Associate Editor, Journal of KIAEBS
-  - text: 한국소음진동공학회 학회지 편집위원, Associate Editor, Journal of KSNVE
-  - text: Frontiers in Psychology 부편집위원, Associate Editor, Frontiers in Psychology
+  - text: 대한건축학회 학회지 논문 편집위원 (2024.05.01-2026.04.30)
+    sub: Member of Editorial Board, Journal of AIK
+  - text: 대한건축학회 건축음향위원회 위원 (2024.05.01-2026.04.30)
+    sub: Member of Architectural Acoustics Committee, AIK
+  - text: 한국건축친환경설비학회 학회지 편집위원
+    sub: Associate Editor, Journal of KIAEBS
+  - text: 한국소음진동공학회 학회지 편집위원
+    sub: Associate Editor, Journal of KSNVE
+  - text: Frontiers in Psychology 부편집위원
+    sub: Associate Editor, Frontiers in Psychology
 - title: 국제 저널 심사위원 | Journal Reviewers
   items:
   - text: Environmental Impact Assessment (SCIE)
