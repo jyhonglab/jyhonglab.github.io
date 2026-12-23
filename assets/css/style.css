@@ -461,7 +461,9 @@ p { margin: 0 0 12px; }
 /* Home 상단 배경 영상 */
 .hero2-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 
-/* Home Recent Publications: 그림을 누르면 Publications 페이지로 이동 */
-a.thumb-img { cursor: pointer; }
+/* Home Recent Publications: 그림을 누르면 크게 보기, 제목을 누르면 Publications 페이지로 이동 */
+a.thumb-img { cursor: zoom-in; }
+.block-title a.block-link { color: inherit; text-decoration: none; }
+.block-title a.block-link:hover { text-decoration: underline; }
 a.thumb-img img { transition: transform .3s; }
 a.thumb-img:hover img { transform: scale(1.03); }
