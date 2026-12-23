@@ -288,20 +288,26 @@
   }
 
   /* ---------- 9. 연도별 논문 수 막대그래프 ---------- */
-  var chartSel = 'all';
+  /* 버튼마다 켜고 끌 수 있음(중복 선택). 모두 끌 수는 없게 마지막 하나는 남김 */
+  var chartSel = {}; cats.forEach(function (c) { chartSel[c] = true; });
   function buildSeries() {
     var box = $('px-series');
-    var opts = [['all', '전체']].concat(cats.map(function (c) { return [c, CAT_LABEL[c]]; }));
-    box.innerHTML = opts.map(function (o) {
-      return '<button type="button" data-s="' + o[0] + '" class="' + (o[0] === chartSel ? 'on' : '') + '">' + (o[0] === 'all' ? '' : '<i class="sq" style="background:' + CAT_COLOR[o[0]] + '"></i>') + o[1] + '</button>';
+    box.innerHTML = cats.map(function (c) {
+      return '<button type="button" data-s="' + c + '" aria-pressed="' + !!chartSel[c] + '" class="' + (chartSel[c] ? 'on' : '') + '"><i class="sq" style="background:' + CAT_COLOR[c] + '"></i>' + CAT_LABEL[c] + '</button>';
     }).join('');
-    box.querySelectorAll('button').forEach(function (b) { b.onclick = function () { chartSel = b.dataset.s; buildSeries(); drawChart(); }; });
+    box.querySelectorAll('button').forEach(function (b) {
+      b.onclick = function () {
+        var c = b.dataset.s, n = cats.filter(function (k) { return chartSel[k]; }).length;
+        if (chartSel[c] && n === 1) return;
+        chartSel[c] = !chartSel[c]; buildSeries(); drawChart();
+      };
+    });
   }
   function drawChart() {
     var el = $('px-chart');
     el.innerHTML = '';
     if (!window.d3) { el.innerHTML = '<p class="px-empty">그래프를 불러오지 못했습니다 (인터넷 연결 필요).</p>'; return; }
-    var show = chartSel === 'all' ? cats : [chartSel];
+    var show = cats.filter(function (c) { return chartSel[c]; });
     var yrs = []; for (var y = minY; y <= maxY; y++) yrs.push(y);
     var rows = yrs.map(function (y) {
       var r = { year: y };
