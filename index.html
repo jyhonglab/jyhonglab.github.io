@@ -42,7 +42,7 @@ permalink: /
       <div class="hcar-track">
         {% for p in h.publications %}
         <figure class="thumb">
-          <div class="thumb-img"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"></div>
+          <a class="thumb-img" href="{{ '/publications/' | relative_url }}" title="Publications 보기"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"></a>
           <figcaption>{{ p.text }}</figcaption>
         </figure>
         {% endfor %}
