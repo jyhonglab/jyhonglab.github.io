@@ -253,7 +253,7 @@ p { margin: 0 0 12px; }
 .px-cats { display: flex; gap: 8px; flex-wrap: wrap; }
 .px-cat { border: 1px solid var(--line); background: #fff; color: #5f6368; border-radius: 16px; padding: 5px 14px; font: inherit; font-size: 13px; font-weight: 400; cursor: pointer; }
 .px-cat span { font-size: 11px; color: #80868b; margin-left: 2px; }
-.px-cat.on { background: #e8f0fe; border-color: #1a73e8; color: #1967d2; }
+.px-cat.on { background: #F1F3F4; border-color: #dadce0; color: #202124; }
 .px-year { font-size: 13px; color: #5f6368; display: flex; align-items: center; gap: 6px; }
 .px-year select { padding: 5px 8px; font-size: 13px; }
 .px-mapbox { border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px 20px; margin-bottom: 36px; }
@@ -327,7 +327,7 @@ p { margin: 0 0 12px; }
 .px-chart-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 .px-series { display: flex; gap: 6px; flex-wrap: wrap; }
 .px-series button { border: 1px solid var(--line); background: #fff; border-radius: 16px; padding: 4px 12px; font: inherit; font-size: 12.5px; font-weight: 400; cursor: pointer; color: #3c4043; }
-.px-series button.on { background: #e8eaed; border-color: #dadce0; color: #202124; }
+.px-series button.on { background: #F1F3F4; border-color: #dadce0; color: #202124; }
 .sq { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
 .px-chart { width: 100%; min-height: 300px; margin-bottom: 26px; }
 .px-chart .grid line { stroke: #eceff1; }
@@ -367,7 +367,7 @@ p { margin: 0 0 12px; }
 .px-toggle-wrap { text-align: right; margin: -38px 0 24px; }
 .px-toggle { border: 1px solid #202124; background: #fff; color: #202124; border-radius: 16px; padding: 6px 16px; font: inherit; font-size: 11.33px; font-weight: 400; cursor: pointer; }
 .px-toggle:hover { background: #f1f3f4; }
-.px-toggle.open { background: #202124; color: #fff; }
+.px-toggle.open { background: #F1F3F4; color: #202124; }
 .px-toggle .arr { display: inline-block; transition: transform .2s; margin-left: 4px; }
 .px-toggle.open .arr { transform: rotate(180deg); }
 .px-item.num { display: grid; grid-template-columns: 30px 1fr; column-gap: 4px; }
