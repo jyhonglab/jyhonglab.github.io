@@ -23,6 +23,8 @@ intro:
 - Welcome to the Human-centered Architectural-Urban Acoustics Lab (HAUA). The HAUA Lab is dedicated to research for human perception-driven acoustic design solutions for sustainable cities through a multi-disciplinary approach. Particularly, we aim to design sustainable buildings and urban environments based on holistic analyses of psycho-physical environmental data.
 recent_news_count: 9
 publications:
+- image: /images/home/pub-18.jpg
+  text: 'Kim et al., Assessing road-traffic noise annoyance based on background-to-event noise characteristics, <i>Transportation Research Part D</i>, Vol. 164, 105807, Mar./2027. (SCIE). <a href="https://doi.org/10.1016/j.trd.2026.105807">DOI</a>'
 - image: /images/home/pub-17.png
   text: 'Jo et al., Acoustic and perceptual predictors of occupant pleasantness in the cabin acoustic environment of electric-vehicle alerting sounds, <i>Building and Environment</i>, Vol. 307, 115392, Jan./2027. (SCIE). <a href="https://doi.org/10.1016/j.buildenv.2026.115392">DOI</a>'
 - image: /images/home/pub-16.png
