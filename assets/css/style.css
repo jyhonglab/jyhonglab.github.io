@@ -327,7 +327,7 @@ p { margin: 0 0 12px; }
 .px-chart-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 .px-series { display: flex; gap: 6px; flex-wrap: wrap; }
 .px-series button { border: 1px solid var(--line); background: #fff; border-radius: 16px; padding: 4px 12px; font: inherit; font-size: 12.5px; font-weight: 400; cursor: pointer; color: #3c4043; }
-.px-series button.on { background: #202124; border-color: #202124; color: #fff; }
+.px-series button.on { background: #e8eaed; border-color: #dadce0; color: #202124; }
 .sq { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
 .px-chart { width: 100%; min-height: 300px; margin-bottom: 26px; }
 .px-chart .grid line { stroke: #eceff1; }
