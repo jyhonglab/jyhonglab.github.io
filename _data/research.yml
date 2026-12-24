@@ -1,4 +1,4 @@
-- image: /images/research/research-1.jpg
+- image: /images/research/research-1.svg
   title: Soundscape
   text: >-
     Soundscape, the acoustic analogy to landscape, is a new paradigm to rethink
@@ -7,7 +7,7 @@
     seek to holistically understand how people perceive sounds and interact with
     the acoustic environment. The key objectives are to develop simulation and
     auralization tools for sustainable soundscape design and planning.
-- image: /images/research/research-2.jpg
+- image: /images/research/research-2.svg
   title: Psycho-physiology
   text: >-
     Psycho-physiology links psychological states with physiological responses
@@ -15,7 +15,7 @@
     objective way to understand how people experience their environments. We
     applies psycho-physiological measurements to evaluate human responses to
     architectural and urban acoustic environments.
-- image: /images/research/research-3.png
+- image: /images/research/research-3.svg
   title: Environmental Noise Control
   text: >-
     Environmental noise is a pervasive environmental pollutant that causes
@@ -24,7 +24,7 @@
     road, rail, and aircraft), industrial noise, and construction noise. The
     primary goals are to provide innovative solutions for creating tranquil and
     healthy sound environments.
-- image: /images/research/research-4.png
+- image: /images/research/research-4.svg
   title: Building Noise Control
   text: >-
     Building acoustics usually aims to reduce or control air-borne or
@@ -32,7 +32,7 @@
     on the topics of sound insulation walls and floors. Particularly, we are
     interested in controlling and monitoring noise qualities in buildings using
     IoT technologies.
-- image: /images/research/research-5.jpg
+- image: /images/research/research-5.svg
   title: Room Acoustic Design
   text: >-
     Room Acoustics is the field of acoustics that describes how sound behaves in
