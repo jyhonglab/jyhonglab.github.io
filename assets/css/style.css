@@ -467,3 +467,10 @@ a.thumb-img { cursor: zoom-in; }
 .block-title a.block-link:hover { text-decoration: underline; }
 a.thumb-img img { transition: transform .3s; }
 a.thumb-img:hover img { transform: scale(1.03); }
+
+/* Home 왼쪽 위 소리 버튼 (HAUA 아이콘) */
+.hero2-sound { padding: 0; border: 0; background: none; cursor: pointer; display: block; line-height: 0; transition: transform .15s; }
+.hero2-sound img { width: 46px; height: 46px; display: block; }
+.hero2-sound:hover { transform: scale(1.08); }
+.hero2-sound:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 50%; }
+@media (max-width: 860px) { .hero2-sound img { width: 34px; height: 34px; } }
