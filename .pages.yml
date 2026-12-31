@@ -267,14 +267,14 @@ content:
       - { name: title, label: 구분, type: string }
       - name: items
         label: 항목
-        description: 학부는 "학기 + 과목 목록", 대학원은 "과목 하나"만 채웁니다.
+        description: '학기 또는 분류(예: 1학기, 건축환경, 데이터 분석)와 과목 목록을 채웁니다. 분류 없이 과목 하나만 넣을 때는 맨 아래 칸을 씁니다.'
         type: object
         list:
           collapsible: { collapsed: true, summary: '{semester}{course}' }
         fields:
-          - { name: semester, label: 학기, type: string }
+          - { name: semester, label: 학기 / 분류 (굵은 글씨), type: string }
           - { name: courses, label: 과목 목록, type: string, list: true }
-          - { name: course, label: 과목 (대학원), type: string }
+          - { name: course, label: 과목 하나 (분류 없이), type: string }
 
   - name: contact
     label: Contact (연락처)
